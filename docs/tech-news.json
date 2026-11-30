@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-29T16:49:39.431137",
+  "lastUpdate": "2026-11-30T20:59:20.094700",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -14,16 +14,16 @@
       "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
     },
     {
-      "title": "Formation Power BI #1 — La Business Intelligence, c&#39;est quoi ?",
-      "description": "Transformer les données en décisions Formation Power BI par Bitdyne. Cas concrets d'entreprise, contexte marocain.",
-      "url": "https://www.youtube.com/watch?v=WUzHvB7FICc",
-      "source": "Bitdyne",
-      "publishedAt": "2026-10-10T12:06:06Z",
+      "title": "Power BI &amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français",
+      "description": "Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...",
+      "url": "https://www.youtube.com/watch?v=c1HvPzunIug",
+      "source": "Entrepreneur 3.0",
+      "publishedAt": "2026-11-06T07:08:51Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "WUzHvB7FICc",
-      "thumbnail": "https://i.ytimg.com/vi/WUzHvB7FICc/hqdefault.jpg"
+      "videoId": "c1HvPzunIug",
+      "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
     },
     {
       "title": "Formation IA complète pour débutants : ChatGPT, Claude, Gemini (édition 2026)",
@@ -60,6 +60,18 @@
       "isYouTube": true,
       "videoId": "QUQlcUQk5EM",
       "thumbnail": "https://i.ytimg.com/vi/QUQlcUQk5EM/hqdefault.jpg"
+    },
+    {
+      "title": "C&#39;est quoi le machine learning ? La réponse en dessin | L&#39;IA en 90 sec et quelques",
+      "description": "C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...",
+      "url": "https://www.youtube.com/watch?v=mYdU6WlPmn8",
+      "source": "IACTOI - IA",
+      "publishedAt": "2026-10-29T15:16:06Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "mYdU6WlPmn8",
+      "thumbnail": "https://i.ytimg.com/vi/mYdU6WlPmn8/hqdefault.jpg"
     },
     {
       "title": "Formation Power BI #5 — Le modèle de données et le schéma en étoile",
@@ -108,18 +120,6 @@
       "isYouTube": true,
       "videoId": "-XbgqgnDQSo",
       "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
-    },
-    {
-      "title": "Clustering de variables avec le package « clustvartools » pour Python",
-      "description": "Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...",
-      "url": "https://www.youtube.com/watch?v=feIiOQVPPuM",
-      "source": "MASTER 2 SISE DATA SCIENCE",
-      "publishedAt": "2026-10-15T14:33:41Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "feIiOQVPPuM",
-      "thumbnail": "https://i.ytimg.com/vi/feIiOQVPPuM/hqdefault.jpg"
     },
     {
       "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
@@ -192,18 +192,6 @@
       "isYouTube": true,
       "videoId": "F7X0rCwCOiA",
       "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
-    },
-    {
-      "title": "Épisode 1 d’Apprendre SQL en 30 jours ! Tenez bon pendant 1 mois 👍👍",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=Yfbb0q7Mi5E",
-      "source": "LaDataFacile",
-      "publishedAt": "2026-10-04T22:23:54Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Yfbb0q7Mi5E",
-      "thumbnail": "https://i.ytimg.com/vi/Yfbb0q7Mi5E/hqdefault.jpg"
     },
     {
       "title": "Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?",
