@@ -1,30 +1,6 @@
 {
-  "lastUpdate": "2026-11-30T20:59:20.094700",
+  "lastUpdate": "2026-12-02T05:33:04.284098",
   "articles": [
-    {
-      "title": "La révolution de l&#39;IA. Machine et Deep Learning",
-      "description": "Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...",
-      "url": "https://www.youtube.com/watch?v=pnC7CRD4WyY",
-      "source": "tpdemain - La chaine",
-      "publishedAt": "2026-11-19T09:19:03Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "pnC7CRD4WyY",
-      "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
-    },
-    {
-      "title": "Power BI &amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français",
-      "description": "Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...",
-      "url": "https://www.youtube.com/watch?v=c1HvPzunIug",
-      "source": "Entrepreneur 3.0",
-      "publishedAt": "2026-11-06T07:08:51Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "c1HvPzunIug",
-      "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
-    },
     {
       "title": "Formation IA complète pour débutants : ChatGPT, Claude, Gemini (édition 2026)",
       "description": "Tu veux être accompagné pour passer à l'action ? Réserve 30 minutes avec un coach Alegria ...",
@@ -36,18 +12,6 @@
       "isYouTube": true,
       "videoId": "1ynUnP7VHsE",
       "thumbnail": "https://i.ytimg.com/vi/1ynUnP7VHsE/hqdefault.jpg"
-    },
-    {
-      "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
-      "description": "Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...",
-      "url": "https://www.youtube.com/watch?v=C0wcMnJXUSY",
-      "source": "SkillHub Ai",
-      "publishedAt": "2026-10-27T20:02:31Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "C0wcMnJXUSY",
-      "thumbnail": "https://i.ytimg.com/vi/C0wcMnJXUSY/hqdefault.jpg"
     },
     {
       "title": "C&#39;est quoi le SQL ? | SQL, simplement #1",
@@ -62,30 +26,6 @@
       "thumbnail": "https://i.ytimg.com/vi/QUQlcUQk5EM/hqdefault.jpg"
     },
     {
-      "title": "C&#39;est quoi le machine learning ? La réponse en dessin | L&#39;IA en 90 sec et quelques",
-      "description": "C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...",
-      "url": "https://www.youtube.com/watch?v=mYdU6WlPmn8",
-      "source": "IACTOI - IA",
-      "publishedAt": "2026-10-29T15:16:06Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "mYdU6WlPmn8",
-      "thumbnail": "https://i.ytimg.com/vi/mYdU6WlPmn8/hqdefault.jpg"
-    },
-    {
-      "title": "Formation Power BI #5 — Le modèle de données et le schéma en étoile",
-      "description": "Faits, dimensions, relations : la charpente qui rend tous les calculs justes Formation Power BI par Bitdyne. Cas concrets ...",
-      "url": "https://www.youtube.com/watch?v=EpQJRHme6-w",
-      "source": "Bitdyne",
-      "publishedAt": "2026-10-10T12:18:08Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "EpQJRHme6-w",
-      "thumbnail": "https://i.ytimg.com/vi/EpQJRHme6-w/hqdefault.jpg"
-    },
-    {
       "title": "Ton premier projet Data &amp; Machine Learning en Python — projet complet 34 min (débutant, avec code)",
       "description": "Ton premier projet complet de Data & Machine Learning en Python, de bout en bout : on charge les données de 398 vraies ...",
       "url": "https://www.youtube.com/watch?v=t9dIU3Od0SE",
@@ -98,100 +38,100 @@
       "thumbnail": "https://i.ytimg.com/vi/t9dIU3Od0SE/hqdefault.jpg"
     },
     {
-      "title": "IA, Machine Learning &amp; LLM expliqués en 8 minutes",
-      "description": "Pour en savoir plus sur AMD EPYC ...",
-      "url": "https://www.youtube.com/watch?v=XZDaI0YOaCM",
-      "source": "Cookie connecté",
-      "publishedAt": "2026-10-18T13:00:02Z",
+      "title": "Apprendre SQL : ta première requête (épisode 1)",
+      "description": "Apprendre SQL, épisode 1 : ta première requête SQL sur un vrai fichier de 724 645 lignes, dans un onglet de navigateur, sans ...",
+      "url": "https://www.youtube.com/watch?v=u7pk1GS7CIU",
+      "source": "Panda Data",
+      "publishedAt": "2026-11-29T19:54:29Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "XZDaI0YOaCM",
-      "thumbnail": "https://i.ytimg.com/vi/XZDaI0YOaCM/hqdefault.jpg"
+      "videoId": "u7pk1GS7CIU",
+      "thumbnail": "https://i.ytimg.com/vi/u7pk1GS7CIU/hqdefault.jpg"
     },
     {
-      "title": "Machine Learning #1 Introducaion",
-      "description": "MACHINE LEARNING DE A À Z — FORMATION COMPLÈTE ET GRATUITE EN FRANÇAIS | ÉPISODE 1** Tu souhaites ...",
-      "url": "https://www.youtube.com/watch?v=-XbgqgnDQSo",
-      "source": "Eline Math",
-      "publishedAt": "2026-11-13T11:39:50Z",
+      "title": "Data scientist : c&#39;est quoi, concrètement ?",
+      "description": "Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données & Modèles, épisode 1/12. Chiffres et sources ...",
+      "url": "https://www.youtube.com/watch?v=Tt9evTUerTs",
+      "source": "metiers et ia",
+      "publishedAt": "2026-11-27T11:00:32Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "-XbgqgnDQSo",
-      "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
+      "videoId": "Tt9evTUerTs",
+      "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
     },
     {
-      "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
-      "description": "PYTHON POUR L'ANALYSE DE DONNÉES — ÉPISODE 3 : PANDAS (PARTIE 1/2) Apprenez à importer, explorer et ...",
-      "url": "https://www.youtube.com/watch?v=_7fKqP1cbKI",
-      "source": "Ceemtic Analytics",
-      "publishedAt": "2026-10-11T22:56:13Z",
+      "title": "Les sous-requêtes SQL : WHERE, FROM, SELECT et le mot IN (cas concret)",
+      "description": "Septième épisode de la Formation SQL Bitdyne. Certaines questions se posent en deux temps : « quelles commandes dépassent ...",
+      "url": "https://www.youtube.com/watch?v=Q_B9IIMD4IY",
+      "source": "Bitdyne",
+      "publishedAt": "2026-10-09T12:46:19Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "Q_B9IIMD4IY",
+      "thumbnail": "https://i.ytimg.com/vi/Q_B9IIMD4IY/hqdefault.jpg"
+    },
+    {
+      "title": "CS50x en français — Semaine 7 : SQL",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=2soubRuIBxA",
+      "source": "moon2 studio.serveur",
+      "publishedAt": "2026-10-13T02:27:25Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "2soubRuIBxA",
+      "thumbnail": "https://i.ytimg.com/vi/2soubRuIBxA/hqdefault.jpg"
+    },
+    {
+      "title": "Mot à Mot I Profession I Data scientist expert en mégadonnées",
+      "description": "APPRENEZ LE FRANÇAIS AVEC VINCENT — FORMATION COMPLÈTE DE A0 À C1 **UNE FORMATION PROGRESSIVE ...",
+      "url": "https://www.youtube.com/watch?v=aTPregW3tbQ",
+      "source": "LEARN FRENCH WITH VINCENT & FRIENDS",
+      "publishedAt": "2026-11-10T13:04:36Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "aTPregW3tbQ",
+      "thumbnail": "https://i.ytimg.com/vi/aTPregW3tbQ/hqdefault.jpg"
+    },
+    {
+      "title": "Profession I Data scientist expert en mégadonnées",
+      "description": "APPRENEZ LE FRANÇAIS AVEC VINCENT — FORMATION COMPLÈTE DE A0 À C1 **UNE FORMATION PROGRESSIVE ...",
+      "url": "https://www.youtube.com/watch?v=Hl3NmKkFpBM",
+      "source": "LEARN FRENCH WITH VINCENT & FRIENDS",
+      "publishedAt": "2026-11-10T13:05:15Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "Hl3NmKkFpBM",
+      "thumbnail": "https://i.ytimg.com/vi/Hl3NmKkFpBM/hqdefault.jpg"
+    },
+    {
+      "title": "FORMATION IA COMPLÈTE pour Débutants (MOOC)",
+      "description": "Apprenez gratuitement toutes les bases de l'IA à partir de zéro avec cette formation IA (MOOC) de près de 7h. ⏬ Cliquez ...",
+      "url": "https://www.youtube.com/watch?v=mnFPSMwHleM",
+      "source": "Michel Kartner",
+      "publishedAt": "2026-10-18T12:30:05Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "mnFPSMwHleM",
+      "thumbnail": "https://i.ytimg.com/vi/mnFPSMwHleM/hqdefault.jpg"
+    },
+    {
+      "title": "Épisode 1 d’Apprendre SQL en 30 jours ! Tenez bon pendant 1 mois 👍👍",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=Yfbb0q7Mi5E",
+      "source": "LaDataFacile",
+      "publishedAt": "2026-10-04T22:23:54Z",
       "category": "data",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "_7fKqP1cbKI",
-      "thumbnail": "https://i.ytimg.com/vi/_7fKqP1cbKI/hqdefault.jpg"
-    },
-    {
-      "title": "Filtrer une table avec Filter dans Power BI",
-      "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
-      "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
-      "source": "Devenir Expert Data",
-      "publishedAt": "2026-10-18T18:54:42Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Tmz4jXuBGdI",
-      "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
-    },
-    {
-      "title": "Power BI : créer son premier graphique à partir d’Excel",
-      "description": "Découvrez comment importer un fichier Excel dans Power BI et créer votre première visualisation. Dans cet exemple consacré au ...",
-      "url": "https://www.youtube.com/watch?v=qbqaSlk3fho",
-      "source": "Youmout Cours",
-      "publishedAt": "2026-10-11T19:30:25Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "qbqaSlk3fho",
-      "thumbnail": "https://i.ytimg.com/vi/qbqaSlk3fho/hqdefault.jpg"
-    },
-    {
-      "title": "Power BI : automatisez vos données avec Power Query ! #5/5",
-      "description": "Testez votre niveau sur PowerBI et recevez des ressources exclusives ...",
-      "url": "https://www.youtube.com/watch?v=zLnR5aZNlog",
-      "source": "Morpheus Formation | Excel, Power BI, Data",
-      "publishedAt": "2026-10-22T09:00:30Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "zLnR5aZNlog",
-      "thumbnail": "https://i.ytimg.com/vi/zLnR5aZNlog/hqdefault.jpg"
-    },
-    {
-      "title": "SQL pour débutants : comprends ta première requête SELECT | Partie 1",
-      "description": "Ton application a la mémoire d'un poisson rouge ? Découvre où sont stockées les données et comment SQL permet de les ...",
-      "url": "https://www.youtube.com/watch?v=ApeM-42SN5E",
-      "source": "dev-yeo",
-      "publishedAt": "2026-10-30T08:02:40Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "ApeM-42SN5E",
-      "thumbnail": "https://i.ytimg.com/vi/ApeM-42SN5E/hqdefault.jpg"
-    },
-    {
-      "title": "Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾",
-      "description": "Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !",
-      "url": "https://www.youtube.com/watch?v=F7X0rCwCOiA",
-      "source": "informatique, technologie, autocad ...",
-      "publishedAt": "2026-11-03T08:51:34Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "F7X0rCwCOiA",
-      "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
+      "videoId": "Yfbb0q7Mi5E",
+      "thumbnail": "https://i.ytimg.com/vi/Yfbb0q7Mi5E/hqdefault.jpg"
     },
     {
       "title": "Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?",
@@ -204,18 +144,6 @@
       "isYouTube": true,
       "videoId": "aR81ELiQ7iw",
       "thumbnail": "https://i.ytimg.com/vi/aR81ELiQ7iw/hqdefault.jpg"
-    },
-    {
-      "title": "Comment Coder en Python Sans Rien Installer [utiliser Google Colab]",
-      "description": "Comment débuter sur Google Colab et coder en Python sans rien installer sur son ordinateur ? Dans ce tutoriel complet pour ...",
-      "url": "https://www.youtube.com/watch?v=7Hmx6FRMows",
-      "source": "Gab JPM",
-      "publishedAt": "2026-10-27T16:15:31Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "7Hmx6FRMows",
-      "thumbnail": "https://i.ytimg.com/vi/7Hmx6FRMows/hqdefault.jpg"
     }
   ]
 }
