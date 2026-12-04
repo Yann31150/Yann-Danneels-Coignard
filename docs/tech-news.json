@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-03T09:59:37.163149",
+  "lastUpdate": "2026-12-04T16:43:57.344013",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -110,16 +110,16 @@
       "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
     },
     {
-      "title": "Clustering de variables avec le package « clustvartools » pour Python",
-      "description": "Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...",
-      "url": "https://www.youtube.com/watch?v=feIiOQVPPuM",
-      "source": "MASTER 2 SISE DATA SCIENCE",
-      "publishedAt": "2026-10-15T14:33:41Z",
+      "title": "Data scientist : c&#39;est quoi, concrètement ?",
+      "description": "Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données & Modèles, épisode 1/12. Chiffres et sources ...",
+      "url": "https://www.youtube.com/watch?v=Tt9evTUerTs",
+      "source": "metiers et ia",
+      "publishedAt": "2026-11-27T11:00:32Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "feIiOQVPPuM",
-      "thumbnail": "https://i.ytimg.com/vi/feIiOQVPPuM/hqdefault.jpg"
+      "videoId": "Tt9evTUerTs",
+      "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
     },
     {
       "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
@@ -132,18 +132,6 @@
       "isYouTube": true,
       "videoId": "_7fKqP1cbKI",
       "thumbnail": "https://i.ytimg.com/vi/_7fKqP1cbKI/hqdefault.jpg"
-    },
-    {
-      "title": "Filtrer une table avec Filter dans Power BI",
-      "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
-      "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
-      "source": "Devenir Expert Data",
-      "publishedAt": "2026-10-18T18:54:42Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Tmz4jXuBGdI",
-      "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
     },
     {
       "title": "Power BI : créer son premier graphique à partir d’Excel",
@@ -170,6 +158,30 @@
       "thumbnail": "https://i.ytimg.com/vi/zLnR5aZNlog/hqdefault.jpg"
     },
     {
+      "title": "Les 4 Types d&#39;Analyse de Données en Python Avec Projets",
+      "description": "Découvrez les 4 types d'analyse de données en Python à travers des projets concrets et pratiques ! De l'analyse descriptive à ...",
+      "url": "https://www.youtube.com/watch?v=mxXyviELh0s",
+      "source": "RifOudka",
+      "publishedAt": "2026-10-30T00:15:20Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "mxXyviELh0s",
+      "thumbnail": "https://i.ytimg.com/vi/mxXyviELh0s/hqdefault.jpg"
+    },
+    {
+      "title": "COURS 1 : LES BASES DE SQLITE 3",
+      "description": "SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...",
+      "url": "https://www.youtube.com/watch?v=sOQjzP7u6sM",
+      "source": "python Lite Fr",
+      "publishedAt": "2026-11-01T11:21:05Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "sOQjzP7u6sM",
+      "thumbnail": "https://i.ytimg.com/vi/sOQjzP7u6sM/hqdefault.jpg"
+    },
+    {
       "title": "SQL pour débutants : comprends ta première requête SELECT | Partie 1",
       "description": "Ton application a la mémoire d'un poisson rouge ? Découvre où sont stockées les données et comment SQL permet de les ...",
       "url": "https://www.youtube.com/watch?v=ApeM-42SN5E",
@@ -192,18 +204,6 @@
       "isYouTube": true,
       "videoId": "F7X0rCwCOiA",
       "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
-    },
-    {
-      "title": "Épisode 1 d’Apprendre SQL en 30 jours ! Tenez bon pendant 1 mois 👍👍",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=Yfbb0q7Mi5E",
-      "source": "LaDataFacile",
-      "publishedAt": "2026-10-04T22:23:54Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Yfbb0q7Mi5E",
-      "thumbnail": "https://i.ytimg.com/vi/Yfbb0q7Mi5E/hqdefault.jpg"
     },
     {
       "title": "Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?",
