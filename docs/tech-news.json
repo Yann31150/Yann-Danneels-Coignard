@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-04T16:43:57.344013",
+  "lastUpdate": "2026-12-05T16:54:45.596084",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -14,6 +14,18 @@
       "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
     },
     {
+      "title": "Vidéo LONGUE avec l&#39;IA : le tuto complet GRATUIT (ChatGPT + Google)",
+      "description": "Le prompt complet du script et le tableau des quotas gratuits que j'ai mesurés ...",
+      "url": "https://www.youtube.com/watch?v=-3fftN_kmfY",
+      "source": "Grégory Beyrouti",
+      "publishedAt": "2026-12-05T11:00:40Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "-3fftN_kmfY",
+      "thumbnail": "https://i.ytimg.com/vi/-3fftN_kmfY/hqdefault.jpg"
+    },
+    {
       "title": "Power BI &amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français",
       "description": "Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...",
       "url": "https://www.youtube.com/watch?v=c1HvPzunIug",
@@ -24,18 +36,6 @@
       "isYouTube": true,
       "videoId": "c1HvPzunIug",
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
-    },
-    {
-      "title": "Formation IA complète pour débutants : ChatGPT, Claude, Gemini (édition 2026)",
-      "description": "Tu veux être accompagné pour passer à l'action ? Réserve 30 minutes avec un coach Alegria ...",
-      "url": "https://www.youtube.com/watch?v=1ynUnP7VHsE",
-      "source": "Alegria Group",
-      "publishedAt": "2026-10-06T14:04:51Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "1ynUnP7VHsE",
-      "thumbnail": "https://i.ytimg.com/vi/1ynUnP7VHsE/hqdefault.jpg"
     },
     {
       "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
@@ -60,18 +60,6 @@
       "isYouTube": true,
       "videoId": "QUQlcUQk5EM",
       "thumbnail": "https://i.ytimg.com/vi/QUQlcUQk5EM/hqdefault.jpg"
-    },
-    {
-      "title": "Formation Power BI #5 — Le modèle de données et le schéma en étoile",
-      "description": "Faits, dimensions, relations : la charpente qui rend tous les calculs justes Formation Power BI par Bitdyne. Cas concrets ...",
-      "url": "https://www.youtube.com/watch?v=EpQJRHme6-w",
-      "source": "Bitdyne",
-      "publishedAt": "2026-10-10T12:18:08Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "EpQJRHme6-w",
-      "thumbnail": "https://i.ytimg.com/vi/EpQJRHme6-w/hqdefault.jpg"
     },
     {
       "title": "Ton premier projet Data &amp; Machine Learning en Python — projet complet 34 min (débutant, avec code)",
@@ -122,6 +110,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
     },
     {
+      "title": "Les sous-requêtes SQL : WHERE, FROM, SELECT et le mot IN (cas concret)",
+      "description": "Septième épisode de la Formation SQL Bitdyne. Certaines questions se posent en deux temps : « quelles commandes dépassent ...",
+      "url": "https://www.youtube.com/watch?v=Q_B9IIMD4IY",
+      "source": "Bitdyne",
+      "publishedAt": "2026-10-09T12:46:19Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "Q_B9IIMD4IY",
+      "thumbnail": "https://i.ytimg.com/vi/Q_B9IIMD4IY/hqdefault.jpg"
+    },
+    {
       "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
       "description": "PYTHON POUR L'ANALYSE DE DONNÉES — ÉPISODE 3 : PANDAS (PARTIE 1/2) Apprenez à importer, explorer et ...",
       "url": "https://www.youtube.com/watch?v=_7fKqP1cbKI",
@@ -132,6 +132,18 @@
       "isYouTube": true,
       "videoId": "_7fKqP1cbKI",
       "thumbnail": "https://i.ytimg.com/vi/_7fKqP1cbKI/hqdefault.jpg"
+    },
+    {
+      "title": "Filtrer une table avec Filter dans Power BI",
+      "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
+      "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
+      "source": "Devenir Expert Data",
+      "publishedAt": "2026-10-18T18:54:42Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "Tmz4jXuBGdI",
+      "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
     },
     {
       "title": "Power BI : créer son premier graphique à partir d’Excel",

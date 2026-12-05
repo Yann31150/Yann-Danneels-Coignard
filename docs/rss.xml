@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Fri, 04 Dec 2026 16:43:57 -0000</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:54:45 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -21,20 +21,20 @@
             <source>tpdemain - La chaine</source>
         </item>
         <item>
+            <title>Vidéo LONGUE avec l&amp;#39;IA : le tuto complet GRATUIT (ChatGPT + Google)</title>
+            <link>https://www.youtube.com/watch?v=-3fftN_kmfY</link>
+            <description><![CDATA[Le prompt complet du script et le tableau des quotas gratuits que j'ai mesurés ...]]></description>
+            <pubDate>Sat, 05 Dec 2026 11:00:40 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=-3fftN_kmfY</guid>
+            <source>Grégory Beyrouti</source>
+        </item>
+        <item>
             <title>Power BI &amp;amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français</title>
             <link>https://www.youtube.com/watch?v=c1HvPzunIug</link>
             <description><![CDATA[Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...]]></description>
             <pubDate>Fri, 06 Nov 2026 07:08:51 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=c1HvPzunIug</guid>
             <source>Entrepreneur 3.0</source>
-        </item>
-        <item>
-            <title>Formation IA complète pour débutants : ChatGPT, Claude, Gemini (édition 2026)</title>
-            <link>https://www.youtube.com/watch?v=1ynUnP7VHsE</link>
-            <description><![CDATA[Tu veux être accompagné pour passer à l'action ? Réserve 30 minutes avec un coach Alegria ...]]></description>
-            <pubDate>Tue, 06 Oct 2026 14:04:51 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=1ynUnP7VHsE</guid>
-            <source>Alegria Group</source>
         </item>
         <item>
             <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
@@ -51,14 +51,6 @@
             <pubDate>Tue, 17 Nov 2026 21:02:59 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=QUQlcUQk5EM</guid>
             <source>datasimplement</source>
-        </item>
-        <item>
-            <title>Formation Power BI #5 — Le modèle de données et le schéma en étoile</title>
-            <link>https://www.youtube.com/watch?v=EpQJRHme6-w</link>
-            <description><![CDATA[Faits, dimensions, relations : la charpente qui rend tous les calculs justes Formation Power BI par Bitdyne. Cas concrets ...]]></description>
-            <pubDate>Sat, 10 Oct 2026 12:18:08 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=EpQJRHme6-w</guid>
-            <source>Bitdyne</source>
         </item>
         <item>
             <title>Ton premier projet Data &amp;amp; Machine Learning en Python — projet complet 34 min (débutant, avec code)</title>
@@ -93,12 +85,28 @@
             <source>metiers et ia</source>
         </item>
         <item>
+            <title>Les sous-requêtes SQL : WHERE, FROM, SELECT et le mot IN (cas concret)</title>
+            <link>https://www.youtube.com/watch?v=Q_B9IIMD4IY</link>
+            <description><![CDATA[Septième épisode de la Formation SQL Bitdyne. Certaines questions se posent en deux temps : « quelles commandes dépassent ...]]></description>
+            <pubDate>Fri, 09 Oct 2026 12:46:19 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Q_B9IIMD4IY</guid>
+            <source>Bitdyne</source>
+        </item>
+        <item>
             <title>PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&amp;#39;analyse de données en Python</title>
             <link>https://www.youtube.com/watch?v=_7fKqP1cbKI</link>
             <description><![CDATA[PYTHON POUR L'ANALYSE DE DONNÉES — ÉPISODE 3 : PANDAS (PARTIE 1/2) Apprenez à importer, explorer et ...]]></description>
             <pubDate>Sun, 11 Oct 2026 22:56:13 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=_7fKqP1cbKI</guid>
             <source>Ceemtic Analytics</source>
+        </item>
+        <item>
+            <title>Filtrer une table avec Filter dans Power BI</title>
+            <link>https://www.youtube.com/watch?v=Tmz4jXuBGdI</link>
+            <description><![CDATA[Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...]]></description>
+            <pubDate>Sun, 18 Oct 2026 18:54:42 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tmz4jXuBGdI</guid>
+            <source>Devenir Expert Data</source>
         </item>
         <item>
             <title>Power BI : créer son premier graphique à partir d’Excel</title>
