@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-05T16:54:45.596084",
+  "lastUpdate": "2026-12-06T16:53:59.597427",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -86,18 +86,6 @@
       "thumbnail": "https://i.ytimg.com/vi/XZDaI0YOaCM/hqdefault.jpg"
     },
     {
-      "title": "Machine Learning #1 Introducaion",
-      "description": "MACHINE LEARNING DE A À Z — FORMATION COMPLÈTE ET GRATUITE EN FRANÇAIS | ÉPISODE 1** Tu souhaites ...",
-      "url": "https://www.youtube.com/watch?v=-XbgqgnDQSo",
-      "source": "Eline Math",
-      "publishedAt": "2026-11-13T11:39:50Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "-XbgqgnDQSo",
-      "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
-    },
-    {
       "title": "Data scientist : c&#39;est quoi, concrètement ?",
       "description": "Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données & Modèles, épisode 1/12. Chiffres et sources ...",
       "url": "https://www.youtube.com/watch?v=Tt9evTUerTs",
@@ -122,6 +110,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Q_B9IIMD4IY/hqdefault.jpg"
     },
     {
+      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
+      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
+      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
+      "source": "Oscar Aksanti",
+      "publishedAt": "2026-10-23T21:54:45Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "U91pdTu-pzQ",
+      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
+    },
+    {
       "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
       "description": "PYTHON POUR L'ANALYSE DE DONNÉES — ÉPISODE 3 : PANDAS (PARTIE 1/2) Apprenez à importer, explorer et ...",
       "url": "https://www.youtube.com/watch?v=_7fKqP1cbKI",
@@ -132,18 +132,6 @@
       "isYouTube": true,
       "videoId": "_7fKqP1cbKI",
       "thumbnail": "https://i.ytimg.com/vi/_7fKqP1cbKI/hqdefault.jpg"
-    },
-    {
-      "title": "Filtrer une table avec Filter dans Power BI",
-      "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
-      "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
-      "source": "Devenir Expert Data",
-      "publishedAt": "2026-10-18T18:54:42Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Tmz4jXuBGdI",
-      "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
     },
     {
       "title": "Power BI : créer son premier graphique à partir d’Excel",
@@ -192,6 +180,18 @@
       "isYouTube": true,
       "videoId": "sOQjzP7u6sM",
       "thumbnail": "https://i.ytimg.com/vi/sOQjzP7u6sM/hqdefault.jpg"
+    },
+    {
+      "title": "CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥",
+      "description": "Testez votre niveau sur PowerBI et recevez des ressources exclusives ...",
+      "url": "https://www.youtube.com/watch?v=xBBe42pkYEI",
+      "source": "Morpheus Formation | Excel, Power BI, Data",
+      "publishedAt": "2026-11-19T10:00:03Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "xBBe42pkYEI",
+      "thumbnail": "https://i.ytimg.com/vi/xBBe42pkYEI/hqdefault.jpg"
     },
     {
       "title": "SQL pour débutants : comprends ta première requête SELECT | Partie 1",
