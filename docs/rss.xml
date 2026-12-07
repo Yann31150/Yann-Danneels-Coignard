@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Sun, 06 Dec 2026 16:53:59 -0000</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 21:33:53 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -69,28 +69,28 @@
             <source>Cookie connecté</source>
         </item>
         <item>
+            <title>L’intelligence artificielle pourrait-elle nous permettre de réécrire les fins décevantes de séries ?</title>
+            <link>https://www.20minutes.fr/arts-stars/serie/4266873-20261206-intelligence-artificielle-pourrait-permettre-reecrire-fins-decevantes-series</link>
+            <description><![CDATA[Grâce à l’intelligence artificielle, les fans peuvent désormais mettre en images les dénouements dont ils rêvaient. Mais à vouloir effacer nos frustrations de spectateurs, ne risque-t-on pas de perdre...]]></description>
+            <pubDate>Sun, 06 Dec 2026 07:02:36 -0000</pubDate>
+            <guid isPermaLink="true">https://www.20minutes.fr/arts-stars/serie/4266873-20261206-intelligence-artificielle-pourrait-permettre-reecrire-fins-decevantes-series</guid>
+            <source>20 Minutes</source>
+        </item>
+        <item>
+            <title>Clustering de variables avec le package « clustvartools » pour Python</title>
+            <link>https://www.youtube.com/watch?v=feIiOQVPPuM</link>
+            <description><![CDATA[Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...]]></description>
+            <pubDate>Thu, 15 Oct 2026 14:33:41 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=feIiOQVPPuM</guid>
+            <source>MASTER 2 SISE DATA SCIENCE</source>
+        </item>
+        <item>
             <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
             <link>https://www.youtube.com/watch?v=Tt9evTUerTs</link>
             <description><![CDATA[Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données &amp; Modèles, épisode 1/12. Chiffres et sources ...]]></description>
             <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
             <source>metiers et ia</source>
-        </item>
-        <item>
-            <title>Les sous-requêtes SQL : WHERE, FROM, SELECT et le mot IN (cas concret)</title>
-            <link>https://www.youtube.com/watch?v=Q_B9IIMD4IY</link>
-            <description><![CDATA[Septième épisode de la Formation SQL Bitdyne. Certaines questions se posent en deux temps : « quelles commandes dépassent ...]]></description>
-            <pubDate>Fri, 09 Oct 2026 12:46:19 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Q_B9IIMD4IY</guid>
-            <source>Bitdyne</source>
-        </item>
-        <item>
-            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
-            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
-            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
-            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
-            <source>Oscar Aksanti</source>
         </item>
         <item>
             <title>PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&amp;#39;analyse de données en Python</title>
@@ -117,22 +117,6 @@
             <source>Morpheus Formation | Excel, Power BI, Data</source>
         </item>
         <item>
-            <title>Les 4 Types d&amp;#39;Analyse de Données en Python Avec Projets</title>
-            <link>https://www.youtube.com/watch?v=mxXyviELh0s</link>
-            <description><![CDATA[Découvrez les 4 types d'analyse de données en Python à travers des projets concrets et pratiques ! De l'analyse descriptive à ...]]></description>
-            <pubDate>Fri, 30 Oct 2026 00:15:20 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=mxXyviELh0s</guid>
-            <source>RifOudka</source>
-        </item>
-        <item>
-            <title>COURS 1 : LES BASES DE SQLITE 3</title>
-            <link>https://www.youtube.com/watch?v=sOQjzP7u6sM</link>
-            <description><![CDATA[SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...]]></description>
-            <pubDate>Sun, 01 Nov 2026 11:21:05 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=sOQjzP7u6sM</guid>
-            <source>python Lite Fr</source>
-        </item>
-        <item>
             <title>CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥</title>
             <link>https://www.youtube.com/watch?v=xBBe42pkYEI</link>
             <description><![CDATA[Testez votre niveau sur PowerBI et recevez des ressources exclusives ...]]></description>
@@ -149,6 +133,14 @@
             <source>dev-yeo</source>
         </item>
         <item>
+            <title>Guide complet pour apprendre SQL de A à Z | Formation Complète</title>
+            <link>https://www.youtube.com/watch?v=ReY_m8MUks0</link>
+            <description><![CDATA[Mes ressources DATA : https://linktr.ee/ledecodeur ​ Maîtrise SQL de A à Z : https://store.ledecodeur.fr/programme-sql ...]]></description>
+            <pubDate>Sun, 01 Nov 2026 17:00:27 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=ReY_m8MUks0</guid>
+            <source>Le Decodeur</source>
+        </item>
+        <item>
             <title>Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾</title>
             <link>https://www.youtube.com/watch?v=F7X0rCwCOiA</link>
             <description><![CDATA[Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !]]></description>
@@ -157,20 +149,28 @@
             <source>informatique, technologie, autocad ...</source>
         </item>
         <item>
-            <title>Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?</title>
-            <link>https://www.youtube.com/watch?v=aR81ELiQ7iw</link>
-            <description><![CDATA[]]></description>
-            <pubDate>Thu, 12 Nov 2026 11:45:07 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=aR81ELiQ7iw</guid>
-            <source>Thotis</source>
+            <title>Même lorsque la publicité personnalisée est désactivée, des téléviseurs analysent ce que vous regardez toutes les 2,7 secondes</title>
+            <link>https://www.lesnumeriques.com/societe-numerique/meme-lorsque-la-publicite-personnalisee-est-desactivee-des-televiseurs-analysent-ce-que-vous-regardez-toutes-les-2-7-secondes-n269280.html</link>
+            <description><![CDATA[Désactiver les publicités personnalisées sur votre téléviseur ne suffit pas forcément à empêcher la collecte de vos données. Gabriel Werneck, spécialiste, a découvert que son téléviseur Hisense envoya...]]></description>
+            <pubDate>Sun, 06 Dec 2026 18:45:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.lesnumeriques.com/societe-numerique/meme-lorsque-la-publicite-personnalisee-est-desactivee-des-televiseurs-analysent-ce-que-vous-regardez-toutes-les-2-7-secondes-n269280.html</guid>
+            <source>Les Numériques</source>
         </item>
         <item>
-            <title>Comment Coder en Python Sans Rien Installer [utiliser Google Colab]</title>
-            <link>https://www.youtube.com/watch?v=7Hmx6FRMows</link>
-            <description><![CDATA[Comment débuter sur Google Colab et coder en Python sans rien installer sur son ordinateur ? Dans ce tutoriel complet pour ...]]></description>
-            <pubDate>Tue, 27 Oct 2026 16:15:31 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=7Hmx6FRMows</guid>
-            <source>Gab JPM</source>
+            <title>L'IA vient au secours de la bière sans alcool</title>
+            <link>https://www.generation-nt.com/actualites/intelligence-artificielle-biere-sans-alcool-saveur-2085366</link>
+            <description><![CDATA[La suppression de l'alcool dans les boissons emporte avec elle une symphonie de saveurs et de textures. Grâce à l'IA, des chercheurs belges promettent de recréer cette expérience sensorielle perdue.]]></description>
+            <pubDate>Sat, 05 Dec 2026 15:10:01 -0000</pubDate>
+            <guid isPermaLink="true">https://www.generation-nt.com/actualites/intelligence-artificielle-biere-sans-alcool-saveur-2085366</guid>
+            <source>Génération NT</source>
+        </item>
+        <item>
+            <title>Grâce à des billes d’or invisibles à l’œil nu, le solaire pourrait franchir un cap jamais atteint</title>
+            <link>https://www.futura-sciences.com/tech/actualites/technologie-grace-billes-or-invisibles-oeil-nu-solaire-pourrait-franchir-cap-jamais-atteint-g6r7-139892/</link>
+            <description><![CDATA[À Séoul, des scientifiques ont mis au point une technologie qui permet d'absorber la quasi-totalité des longueurs d'onde du rayonnement solaire, y compris ce qu'il n'est pas possible de capter actuell...]]></description>
+            <pubDate>Sun, 06 Dec 2026 08:00:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.futura-sciences.com/tech/actualites/technologie-grace-billes-or-invisibles-oeil-nu-solaire-pourrait-franchir-cap-jamais-atteint-g6r7-139892/</guid>
+            <source>Futura</source>
         </item>
     </channel>
 </rss>
