@@ -1,30 +1,6 @@
 {
-  "lastUpdate": "2026-12-08T20:07:20.637952",
+  "lastUpdate": "2026-12-09T23:13:40.378341",
   "articles": [
-    {
-      "title": "“Nous sommes à la veille de la singularité” : le patron de ChatGPT ne sait plus ce qui nous attend dans trois ans",
-      "description": "L'homme qui a lancé ChatGPT ne sait plus où il nous emmène. À trois ans, l'avenir lui échappe. Pire, il doute que l'humanité sorte indemne d'une IA capable de s'améliorer seule. Et pourtant, il contin...",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/nous-sommes-a-la-veille-de-la-singularite-le-patron-de-chatgpt-ne-sait-plus-ce-qui-nous-attend-dans-trois-ans-n269347.html",
-      "source": "Les Numériques",
-      "publishedAt": "2026-12-07T18:15:00Z",
-      "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "L’Apple HomeView va avoir ChatGPT, Claude et d’autres IA",
-      "description": "Apple prépare l’arrivée de ChatGPT, Claude et d’autres chatbots IA sur son écran connecté HomeView. La release candidate d’iOS 27.3, disponible aujourd’hui, active une…\nLire la suite…\nFacebook · X · i...",
-      "url": "https://iphoneaddict.fr/post/news-440806-lapple-homeview-chatgpt-claude-dautres-ia",
-      "source": "Iphoneaddict.fr",
-      "publishedAt": "2026-12-07T19:48:18Z",
-      "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
       "description": "Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...",
@@ -98,6 +74,18 @@
       "thumbnail": "https://i.ytimg.com/vi/XZDaI0YOaCM/hqdefault.jpg"
     },
     {
+      "title": "Le créateur de l'outil de dé-censure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser les prompts sensibles",
+      "description": "Le créateur de l'outil de décensure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser les prompts sensiblesPh...",
+      "url": "https://intelligence-artificielle.developpez.com/actu/389877/Le-createur-de-l-outil-de-de-censure-de-l-IA-Heretic-a-ete-retrouve-mort-son-outil-automatisait-la-methode-d-abliteration-pour-supprimer-les-garde-fous-des-LLM-et-autoriser-les-prompts-sensibles/",
+      "source": "Developpez.com",
+      "publishedAt": "2026-12-08T14:41:00Z",
+      "category": "ai",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
       "title": "Data scientist : c&#39;est quoi, concrètement ?",
       "description": "Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données & Modèles, épisode 1/12. Chiffres et sources ...",
       "url": "https://www.youtube.com/watch?v=Tt9evTUerTs",
@@ -122,6 +110,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Pl28YwBs4mQ/hqdefault.jpg"
     },
     {
+      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
+      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
+      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
+      "source": "Oscar Aksanti",
+      "publishedAt": "2026-10-23T21:54:45Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "U91pdTu-pzQ",
+      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
+    },
+    {
       "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
       "description": "PYTHON POUR L'ANALYSE DE DONNÉES — ÉPISODE 3 : PANDAS (PARTIE 1/2) Apprenez à importer, explorer et ...",
       "url": "https://www.youtube.com/watch?v=_7fKqP1cbKI",
@@ -134,16 +134,16 @@
       "thumbnail": "https://i.ytimg.com/vi/_7fKqP1cbKI/hqdefault.jpg"
     },
     {
-      "title": "Power BI, vous savez à quoi ça sert ?",
-      "description": "Il rassemble vos chiffres éparpillés en un seul tableau de bord, à jour en un clic. Découvrez Power BI simplement, gratuitement, ...",
-      "url": "https://www.youtube.com/watch?v=-BcSczBI0J8",
-      "source": "Bitdyne",
-      "publishedAt": "2026-10-15T14:42:16Z",
+      "title": "Filtrer une table avec Filter dans Power BI",
+      "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
+      "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
+      "source": "Devenir Expert Data",
+      "publishedAt": "2026-10-18T18:54:42Z",
       "category": "data",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "-BcSczBI0J8",
-      "thumbnail": "https://i.ytimg.com/vi/-BcSczBI0J8/hqdefault.jpg"
+      "videoId": "Tmz4jXuBGdI",
+      "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
     },
     {
       "title": "Power BI : automatisez vos données avec Power Query ! #5/5",
@@ -230,11 +230,11 @@
       "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
     },
     {
-      "title": "Sur le papier, la nouvelle Skoda Octavia HEV est la meilleure voiture hybride du groupe Volkswagen",
-      "description": "On connaît enfin le prix des versions « full hybride » de la Skoda Octavia et sans surprise, elles sont moins chères que les Volkswagen utilisant la même technologie. Avec une habitabilité intérieure ...",
-      "url": "https://www.caradisiac.com/sur-le-papier-la-nouvelle-skoda-octavia-hev-est-la-meilleure-voiture-hybride-du-groupe-volkswagen-225452.htm",
-      "source": "Caradisiac.com",
-      "publishedAt": "2026-12-07T18:00:00Z",
+      "title": "Les résumés IA de Google peuvent être masqués en une minute : l'astuce qui ramène les résultats classiques",
+      "description": "Les aperçus IA de Google ont débarqué en France en juillet 2026, et l'accueil est mitigé. Ces blocs de texte générés par Gemini occupent le haut des pages de résultats, reléguant les liens classiques ...",
+      "url": "https://www.futura-sciences.com/tech/actualites/google-resumes-ia-google-peuvent-etre-masques-minute-astuce-ramene-resultats-classiques-k8p9-139931/",
+      "source": "Futura",
+      "publishedAt": "2026-12-08T17:00:00Z",
       "category": "data",
       "hasVideo": false,
       "isYouTube": false,
@@ -242,59 +242,59 @@
       "thumbnail": ""
     },
     {
-      "title": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
-      "description": "Face à l'accélération des progrès de l'intelligence artificielle, Sam Altman plaide pour des limites communes entre les principaux laboratoires. Le directeur général d'OpenAI s'inquiète notamment de l...",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
+      "title": "Apple Watch : les fonctions d’écoute IA inquiètent les autorités américaines",
+      "description": "Les nouvelles fonctions d’écoute permanente se reposant sur l’intelligence artificielle de l’Apple Watch font l’objet d’un examen par les autorités de l’État du New…\nLire la suite…\nFacebook · X · iAdd...",
+      "url": "https://iphoneaddict.fr/post/news-440847-apple-watch-fonctions-decoute-ia-inquietent-autorites-americaines",
+      "source": "Iphoneaddict.fr",
+      "publishedAt": "2026-12-08T14:22:23Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "L’identité éditoriale à l’ère de l’IA : comment structurer un récit de marque singulier même avec une petite équipe ?",
+      "description": "Produire dix publications en une heure est devenu possible. Trouver dix façons différentes de raconter ce qui rend une organisation unique reste beaucoup plus difficile. L'intelligence artificielle a ...",
+      "url": "https://www.webmarketing-com.com/identite-editoriale-recit-marque-ia",
+      "source": "Webmarketing-com.com",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Vibe coding : Anything ferme sa plateforme de création d’applications par IA après son conflit avec Apple",
+      "description": "La startup américaine Anything abandonne son activité de création d’applications par intelligence artificielle. Moins de deux ans après son lancement, la plateforme de vibe…\nLire la suite…\nFacebook · ...",
+      "url": "https://iphoneaddict.fr/post/news-440838-vibe-coding-anything-ferme-plateforme-creation-dapplications-ia-apres-conflit-apple",
+      "source": "Iphoneaddict.fr",
+      "publishedAt": "2026-12-08T15:50:15Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Marchés de Noël : ces affiches générées par IA qui commencent sérieusement à agacer",
+      "description": "Des petits chalets enneigés, de jolies guirlandes lumineuses, quelques sapins, un Père Noël et une bonne dose d’intelligence artificielle ! Après les brocantes estivales et les vides-greniers de l'aut...",
+      "url": "https://www.mac4ever.com/ia/199535-marches-de-noel-ces-affiches-generees-par-ia-qui-commencent-serieusement-a-agacer",
+      "source": "Mac4ever",
+      "publishedAt": "2026-12-08T17:15:00Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+      "description": "Le World Economic Forum anticipe une profonde recomposition du marché mondial de l’emploi à l’horizon 2032. Si 217 millions de postes devraient être créés, 128 millions pourraient disparaître.",
+      "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
       "source": "Lemondeinformatique.fr",
-      "publishedAt": "2026-12-07T15:14:02Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "« Personne n’a réellement les moyens de déployer l’IA pour toutes les tâches » : productivité, coûts, sécurité… Le casse-tête de l’adoption de l’IA par les entreprises",
-      "description": "Si elle excite toutes les passions, c’est précisément parce qu’on est incapable d’en prédire les retombées. Le secteur professionnel attend de voir à quel point l’intelligence artificielle sera disrup...",
-      "url": "https://www.challenges.fr/entreprise/tech-numerique/personne-na-reellement-les-moyens-de-deployer-lia-pour-toutes-les-taches-productivite-couts-securite-le-casse-tete-de-ladoption-de-lia-par-les-entreprises_647455",
-      "source": "Challenges",
-      "publishedAt": "2026-12-07T18:00:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
-      "description": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entreprise française veut ac...",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
-      "source": "Lemondeinformatique.fr",
-      "publishedAt": "2026-12-07T16:36:52Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Les laboratoires d'IA comme OpenAI et Anthropic pourraient détenir des découvertes susceptibles de fragiliser les systèmes de chiffrement actuels, selon le chercheur en informatique théorique Scott Aaronson",
-      "description": "Les laboratoires d'IA comme OpenAI et Anthropic pourraient détenir des découvertes susceptibles de fragiliser les systèmes de chiffrement actuels\nselon le chercheur en informatique théorique Scott Aar...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/389839/Les-laboratoires-d-IA-comme-OpenAI-et-Anthropic-pourraient-detenir-des-decouvertes-susceptibles-de-fragiliser-les-systemes-de-chiffrement-actuels-selon-le-chercheur-en-informatique-theorique-Scott-Aaronson/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-07T20:01:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Une consommation électrique \"égale à un réacteur nucléaire\" : à quoi va ressembler le projet d'usine à IA hors norme qui arrive en Auvergne ?",
-      "description": "Le groupe Tellos veut bâtir entre Bayet et Saint-Pourçain-sur-Sioule, une \"IA factory\" de plusieurs milliards d'euros. Les élus y voient une chance \"historique\" pendant que les associations et ONG ale...",
-      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/allier/une-consommation-electrique-egale-a-un-reacteur-nucleaire-a-quoi-va-ressembler-le-projet-d-usine-a-ia-hors-norme-qui-arrive-en-auvergne-3462431.html",
-      "source": "Franceinfo.fr",
-      "publishedAt": "2026-12-07T17:38:26Z",
+      "publishedAt": "2026-12-08T14:13:21Z",
       "category": "tech",
       "hasVideo": false,
       "isYouTube": false,
