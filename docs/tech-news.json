@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09T23:13:40.378341",
+  "lastUpdate": "2026-12-11T01:17:32.387592",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -62,6 +62,30 @@
       "thumbnail": "https://i.ytimg.com/vi/QUQlcUQk5EM/hqdefault.jpg"
     },
     {
+      "title": "Mollie et Nvidia développent Chopper, une IA pour mieux détecter la fraude aux paiements",
+      "description": "Le spécialiste européen des paiements Mollie a développé, avec Nvidia, un modèle d'intelligence artificielle capable d'analyser les transactions à l'échelle des marchands plutôt que des seuls acheteur...",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/mollie-et-nvidia-developpent-chopper-une-ia-pour-mieux-detecter-la-fraude-aux-paiements",
+      "source": "Lemondeinformatique.fr",
+      "publishedAt": "2026-12-09T09:30:01Z",
+      "category": "ai",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Avec Chopper, Mollie affine la détection des fraudes aux paiements",
+      "description": "Le spécialiste européen des paiements Mollie a développé, avec Nvidia, un modèle d'intelligence artificielle capable d'analyser les transactions à l'échelle des marchands plutôt que des seuls acheteur...",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements",
+      "source": "Lemondeinformatique.fr",
+      "publishedAt": "2026-12-09T09:30:01Z",
+      "category": "ai",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
       "title": "IA, Machine Learning &amp; LLM expliqués en 8 minutes",
       "description": "Pour en savoir plus sur AMD EPYC ...",
       "url": "https://www.youtube.com/watch?v=XZDaI0YOaCM",
@@ -74,11 +98,11 @@
       "thumbnail": "https://i.ytimg.com/vi/XZDaI0YOaCM/hqdefault.jpg"
     },
     {
-      "title": "Le créateur de l'outil de dé-censure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser les prompts sensibles",
-      "description": "Le créateur de l'outil de décensure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser les prompts sensiblesPh...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/389877/Le-createur-de-l-outil-de-de-censure-de-l-IA-Heretic-a-ete-retrouve-mort-son-outil-automatisait-la-methode-d-abliteration-pour-supprimer-les-garde-fous-des-LLM-et-autoriser-les-prompts-sensibles/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-08T14:41:00Z",
+      "title": "Intelligence artificielle : la CIA prête à mettre ses secrets au service des géants américains",
+      "description": "Pour freiner Pékin dans la course à l’intelligence artificielle, l’agence de renseignement américaine envisagerait de transmettre des informations confidentielles sur leurs concurrents chinois à certa...",
+      "url": "https://www.lexpress.fr/economie/high-tech/intelligence-artificielle-la-cia-prete-a-mettre-ses-secrets-au-service-des-geants-americains-BWAINUNVRNHEVLKTVZASYLCK34/",
+      "source": "L'Express",
+      "publishedAt": "2026-12-09T16:45:59Z",
       "category": "ai",
       "hasVideo": false,
       "isYouTube": false,
@@ -86,52 +110,16 @@
       "thumbnail": ""
     },
     {
-      "title": "Data scientist : c&#39;est quoi, concrètement ?",
-      "description": "Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données & Modèles, épisode 1/12. Chiffres et sources ...",
-      "url": "https://www.youtube.com/watch?v=Tt9evTUerTs",
-      "source": "metiers et ia",
-      "publishedAt": "2026-11-27T11:00:32Z",
+      "title": "Clustering de variables avec le package « clustvartools » pour Python",
+      "description": "Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...",
+      "url": "https://www.youtube.com/watch?v=feIiOQVPPuM",
+      "source": "MASTER 2 SISE DATA SCIENCE",
+      "publishedAt": "2026-10-15T14:33:41Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "Tt9evTUerTs",
-      "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
-    },
-    {
-      "title": "Créer sa propre IA en Python, pas à pas : le cours complet pour débutants (scikit-learn)",
-      "description": "Créer sa propre intelligence artificielle qui analyse des données, pas à pas, en Python. Un cours pour débutants : on part de zéro ...",
-      "url": "https://www.youtube.com/watch?v=Pl28YwBs4mQ",
-      "source": "lioncode",
-      "publishedAt": "2026-11-14T14:03:44Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Pl28YwBs4mQ",
-      "thumbnail": "https://i.ytimg.com/vi/Pl28YwBs4mQ/hqdefault.jpg"
-    },
-    {
-      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
-      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
-      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
-      "source": "Oscar Aksanti",
-      "publishedAt": "2026-10-23T21:54:45Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "U91pdTu-pzQ",
-      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
-    },
-    {
-      "title": "PANDAS DE A À Z (Partie 1/2)  : la formation complète pour maîtriser l&#39;analyse de données en Python",
-      "description": "PYTHON POUR L'ANALYSE DE DONNÉES — ÉPISODE 3 : PANDAS (PARTIE 1/2) Apprenez à importer, explorer et ...",
-      "url": "https://www.youtube.com/watch?v=_7fKqP1cbKI",
-      "source": "Ceemtic Analytics",
-      "publishedAt": "2026-10-11T22:56:13Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "_7fKqP1cbKI",
-      "thumbnail": "https://i.ytimg.com/vi/_7fKqP1cbKI/hqdefault.jpg"
+      "videoId": "feIiOQVPPuM",
+      "thumbnail": "https://i.ytimg.com/vi/feIiOQVPPuM/hqdefault.jpg"
     },
     {
       "title": "Filtrer une table avec Filter dans Power BI",
@@ -146,6 +134,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
     },
     {
+      "title": "Les bases de SQL — Leçon 1: Votre première requête SQL",
+      "description": "Les bases de SQL, leçon 1: Votre première requête SQL. Dans cette leçon : • Base de données, table, ligne et colonne • Ouvrir la ...",
+      "url": "https://www.youtube.com/watch?v=0NqAvWPGLgk",
+      "source": "BitByStep Français",
+      "publishedAt": "2026-11-27T12:38:16Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "0NqAvWPGLgk",
+      "thumbnail": "https://i.ytimg.com/vi/0NqAvWPGLgk/hqdefault.jpg"
+    },
+    {
       "title": "Power BI : automatisez vos données avec Power Query ! #5/5",
       "description": "Testez votre niveau sur PowerBI et recevez des ressources exclusives ...",
       "url": "https://www.youtube.com/watch?v=zLnR5aZNlog",
@@ -156,30 +156,6 @@
       "isYouTube": true,
       "videoId": "zLnR5aZNlog",
       "thumbnail": "https://i.ytimg.com/vi/zLnR5aZNlog/hqdefault.jpg"
-    },
-    {
-      "title": "Les 4 Types d&#39;Analyse de Données en Python Avec Projets",
-      "description": "Découvrez les 4 types d'analyse de données en Python à travers des projets concrets et pratiques ! De l'analyse descriptive à ...",
-      "url": "https://www.youtube.com/watch?v=mxXyviELh0s",
-      "source": "RifOudka",
-      "publishedAt": "2026-10-30T00:15:20Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "mxXyviELh0s",
-      "thumbnail": "https://i.ytimg.com/vi/mxXyviELh0s/hqdefault.jpg"
-    },
-    {
-      "title": "COURS 1 : LES BASES DE SQLITE 3",
-      "description": "SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...",
-      "url": "https://www.youtube.com/watch?v=sOQjzP7u6sM",
-      "source": "python Lite Fr",
-      "publishedAt": "2026-11-01T11:21:05Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "sOQjzP7u6sM",
-      "thumbnail": "https://i.ytimg.com/vi/sOQjzP7u6sM/hqdefault.jpg"
     },
     {
       "title": "CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥",
@@ -230,11 +206,23 @@
       "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
     },
     {
-      "title": "Les résumés IA de Google peuvent être masqués en une minute : l'astuce qui ramène les résultats classiques",
-      "description": "Les aperçus IA de Google ont débarqué en France en juillet 2026, et l'accueil est mitigé. Ces blocs de texte générés par Gemini occupent le haut des pages de résultats, reléguant les liens classiques ...",
-      "url": "https://www.futura-sciences.com/tech/actualites/google-resumes-ia-google-peuvent-etre-masques-minute-astuce-ramene-resultats-classiques-k8p9-139931/",
-      "source": "Futura",
-      "publishedAt": "2026-12-08T17:00:00Z",
+      "title": "Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat",
+      "description": "Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...",
+      "url": "https://www.youtube.com/watch?v=17QTEAxncaE",
+      "source": "Intellipaat",
+      "publishedAt": "2026-11-26T12:30:30Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "17QTEAxncaE",
+      "thumbnail": "https://i.ytimg.com/vi/17QTEAxncaE/hqdefault.jpg"
+    },
+    {
+      "title": "SaaS : avec l'IA, croissance et rentabilité ne suffisent plus",
+      "description": "À l'ère de l'IA, la Rule of 40 ne suffit plus à évaluer les éditeurs SaaS. Au-delà de la croissance et de la rentabilité, les investisseurs recherchent des avantages concurrentiels durables.",
+      "url": "https://www.journaldunet.com/intelligence-artificielle/1560051-saas-avec-l-ia-croissance-et-rentabilite-ne-suffisent-plus/",
+      "source": "JDN",
+      "publishedAt": "2026-12-09T10:35:03Z",
       "category": "data",
       "hasVideo": false,
       "isYouTube": false,
@@ -242,47 +230,23 @@
       "thumbnail": ""
     },
     {
-      "title": "Apple Watch : les fonctions d’écoute IA inquiètent les autorités américaines",
-      "description": "Les nouvelles fonctions d’écoute permanente se reposant sur l’intelligence artificielle de l’Apple Watch font l’objet d’un examen par les autorités de l’État du New…\nLire la suite…\nFacebook · X · iAdd...",
-      "url": "https://iphoneaddict.fr/post/news-440847-apple-watch-fonctions-decoute-ia-inquietent-autorites-americaines",
-      "source": "Iphoneaddict.fr",
-      "publishedAt": "2026-12-08T14:22:23Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "title": "MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !",
+      "description": "MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...",
+      "url": "https://www.youtube.com/watch?v=pfDnucTFHPE",
+      "source": "Statistical Models for Social Sciences",
+      "publishedAt": "2026-11-01T16:30:28Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "pfDnucTFHPE",
+      "thumbnail": "https://i.ytimg.com/vi/pfDnucTFHPE/hqdefault.jpg"
     },
     {
-      "title": "L’identité éditoriale à l’ère de l’IA : comment structurer un récit de marque singulier même avec une petite équipe ?",
-      "description": "Produire dix publications en une heure est devenu possible. Trouver dix façons différentes de raconter ce qui rend une organisation unique reste beaucoup plus difficile. L'intelligence artificielle a ...",
-      "url": "https://www.webmarketing-com.com/identite-editoriale-recit-marque-ia",
-      "source": "Webmarketing-com.com",
-      "publishedAt": "2026-12-08T10:00:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Vibe coding : Anything ferme sa plateforme de création d’applications par IA après son conflit avec Apple",
-      "description": "La startup américaine Anything abandonne son activité de création d’applications par intelligence artificielle. Moins de deux ans après son lancement, la plateforme de vibe…\nLire la suite…\nFacebook · ...",
-      "url": "https://iphoneaddict.fr/post/news-440838-vibe-coding-anything-ferme-plateforme-creation-dapplications-ia-apres-conflit-apple",
-      "source": "Iphoneaddict.fr",
-      "publishedAt": "2026-12-08T15:50:15Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Marchés de Noël : ces affiches générées par IA qui commencent sérieusement à agacer",
-      "description": "Des petits chalets enneigés, de jolies guirlandes lumineuses, quelques sapins, un Père Noël et une bonne dose d’intelligence artificielle ! Après les brocantes estivales et les vides-greniers de l'aut...",
-      "url": "https://www.mac4ever.com/ia/199535-marches-de-noel-ces-affiches-generees-par-ia-qui-commencent-serieusement-a-agacer",
+      "title": "Canva dévoile Cora, une nouvelle IA qui continue de travailler même si vous fermez votre Mac !",
+      "description": "Après une première tentative qui n’aurait pas vraiment donné satisfaction, Canva revoit entièrement sa copie en matière d’intelligence artificielle. La plateforme australienne dévoile Cora, un nouvel ...",
+      "url": "https://www.mac4ever.com/ia/199591-canva-devoile-cora-une-nouvelle-ia-qui-continue-de-travailler-meme-si-vous-fermez-votre-mac",
       "source": "Mac4ever",
-      "publishedAt": "2026-12-08T17:15:00Z",
+      "publishedAt": "2026-12-09T17:11:00Z",
       "category": "tech",
       "hasVideo": false,
       "isYouTube": false,
@@ -290,11 +254,47 @@
       "thumbnail": ""
     },
     {
-      "title": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
-      "description": "Le World Economic Forum anticipe une profonde recomposition du marché mondial de l’emploi à l’horizon 2032. Si 217 millions de postes devraient être créés, 128 millions pourraient disparaître.",
-      "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
-      "source": "Lemondeinformatique.fr",
-      "publishedAt": "2026-12-08T14:13:21Z",
+      "title": "Canva tente de s’imposer face aux géants de l’IA avec son nouvel assistant gratuit",
+      "description": "Alors que Google a déployé Nano Banana 3 avec des fonctionnalités dignes d’un logiciel de création graphique, Canva riposte avec Cora, une nouvelle intelligence artificielle gratuite et plus performan...",
+      "url": "https://siecledigital.fr/2026/12/09/canva-tente-de-simposer-face-aux-geants-de-lia-avec-son-nouvel-assistant-gratuit/",
+      "source": "Siècle Digital",
+      "publishedAt": "2026-12-09T16:07:57Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Une IA découvre en moins de cinq heures un monde inconnu aux confins du Système solaire",
+      "description": "Près de deux siècles après la découverte de Neptune grâce aux calculs d'Urbain Le Verrier, l'intelligence artificielle pourrait ouvrir un nouveau chapitre de l'exploration du Système solaire, sans mêm...",
+      "url": "https://www.futura-sciences.com/sciences/actualites/systeme-solaire-ia-decouvre-moins-cinq-heures-monde-inconnu-confins-systeme-solaire-140024/",
+      "source": "Futura",
+      "publishedAt": "2026-12-09T20:07:34Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Nos comptes bancaires sont-ils assez protégés des pirates ?",
+      "description": "Les banques françaises et européennes sont de plus en plus ciblées par les pirates informatiques. Avec l’intelligence artificielle, ces attaques deviennent plus faciles à mener.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/nos-comptes-bancaires-sont-ils-assez-proteges-des-pirates_8322357.html",
+      "source": "Franceinfo.fr",
+      "publishedAt": "2026-12-09T21:23:15Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "MiniMax lance le M4, modèle d'IA multimodale pour environnements matériels limités, qui égale le Kimi K3.1 Pro comme meilleur modèle open source chinois, et réduit de moitié les coûts",
+      "description": "MiniMax lance le M4, modèle d'IA multimodale pour environnements matériels limités, qui égale le Kimi K3.1 Pro comme meilleur modèle open source chinois et réduit de moitié les coûtsLa société chinois...",
+      "url": "https://intelligence-artificielle.developpez.com/actu/389902/MiniMax-lance-le-M4-modele-d-IA-multimodale-pour-environnements-materiels-limites-qui-egale-le-Kimi-K3-1-Pro-comme-meilleur-modele-open-source-chinois-et-reduit-de-moitie-les-couts/",
+      "source": "Developpez.com",
+      "publishedAt": "2026-12-09T13:01:00Z",
       "category": "tech",
       "hasVideo": false,
       "isYouTube": false,
