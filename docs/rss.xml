@@ -5,29 +5,13 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Sat, 12 Dec 2026 01:17:41 -0000</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 23:51:38 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
             <title>Actualités Tech, IA et Data</title>
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
-        <item>
-            <title>La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eau</title>
-            <link>https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/</link>
-            <description><![CDATA[La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eauL'état ...]]></description>
-            <pubDate>Thu, 10 Dec 2026 17:32:00 -0000</pubDate>
-            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/</guid>
-            <source>Developpez.com</source>
-        </item>
-        <item>
-            <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
-            <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
-            <description><![CDATA[Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...]]></description>
-            <pubDate>Thu, 19 Nov 2026 09:19:03 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=pnC7CRD4WyY</guid>
-            <source>tpdemain - La chaine</source>
-        </item>
         <item>
             <title>Vidéo LONGUE avec l&amp;#39;IA : le tuto complet GRATUIT (ChatGPT + Google)</title>
             <link>https://www.youtube.com/watch?v=-3fftN_kmfY</link>
@@ -45,12 +29,12 @@
             <source>Entrepreneur 3.0</source>
         </item>
         <item>
-            <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
-            <link>https://www.youtube.com/watch?v=C0wcMnJXUSY</link>
-            <description><![CDATA[Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...]]></description>
-            <pubDate>Tue, 27 Oct 2026 20:02:31 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=C0wcMnJXUSY</guid>
-            <source>SkillHub Ai</source>
+            <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
+            <link>https://www.youtube.com/watch?v=eGlpnxTg5jk</link>
+            <description><![CDATA[Avant d'entraîner un modèle de Machine Learning, il faut préparer ses données. Dans cette vidéo, on apprend à distinguer les ...]]></description>
+            <pubDate>Sun, 06 Dec 2026 20:19:27 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=eGlpnxTg5jk</guid>
+            <source>OpenMind Academy</source>
         </item>
         <item>
             <title>C&amp;#39;est quoi le SQL ? | SQL, simplement #1</title>
@@ -69,20 +53,20 @@
             <source>Cookie connecté</source>
         </item>
         <item>
-            <title>Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine</title>
-            <link>https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html</link>
-            <description><![CDATA[Invité de franceinfo, le général Dominique Trinquant, ancien chef de la mission militaire française auprès de l’ONU, a évoqué la place grandissante des robots et de l’intelligence artificielle dans le...]]></description>
-            <pubDate>Thu, 10 Dec 2026 16:59:02 -0000</pubDate>
-            <guid isPermaLink="true">https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html</guid>
-            <source>Franceinfo.fr</source>
-        </item>
-        <item>
             <title>Clustering de variables avec le package « clustvartools » pour Python</title>
             <link>https://www.youtube.com/watch?v=feIiOQVPPuM</link>
             <description><![CDATA[Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...]]></description>
             <pubDate>Thu, 15 Oct 2026 14:33:41 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=feIiOQVPPuM</guid>
             <source>MASTER 2 SISE DATA SCIENCE</source>
+        </item>
+        <item>
+            <title>Data Science Full Course 2026 | Data Science Course Free | Intellipaat</title>
+            <link>https://www.youtube.com/watch?v=JPMjElMQQqk</link>
+            <description><![CDATA[Enroll for Data Science Course: https://intellipaat.com/data-scientist-course-training/ Book your Free ...]]></description>
+            <pubDate>Thu, 26 Nov 2026 17:34:11 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=JPMjElMQQqk</guid>
+            <source>Intellipaat</source>
         </item>
         <item>
             <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
@@ -93,20 +77,28 @@
             <source>metiers et ia</source>
         </item>
         <item>
+            <title>De l’Analyse Discriminante au Naive Bayes Classifier (scikit-learn / Python)</title>
+            <link>https://www.youtube.com/watch?v=BD6tRfaZOFU</link>
+            <description><![CDATA[Machine learning. Data science. Paramétrage de l'analyse discriminante linéaire (LinearDiscriminantAnalysis) avec l'option ...]]></description>
+            <pubDate>Thu, 26 Nov 2026 10:11:34 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=BD6tRfaZOFU</guid>
+            <source>MASTER 2 SISE DATA SCIENCE</source>
+        </item>
+        <item>
+            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
+            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
+            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
+            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
+            <source>Oscar Aksanti</source>
+        </item>
+        <item>
             <title>Filtrer une table avec Filter dans Power BI</title>
             <link>https://www.youtube.com/watch?v=Tmz4jXuBGdI</link>
             <description><![CDATA[Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...]]></description>
             <pubDate>Sun, 18 Oct 2026 18:54:42 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=Tmz4jXuBGdI</guid>
             <source>Devenir Expert Data</source>
-        </item>
-        <item>
-            <title>Malgré la colère des habitants et près de dix heures de débat, Elon Musk obtient le feu vert lors d'un vote pour son gigantesque centre de données IA à 45 milliards d'euros</title>
-            <link>https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html</link>
-            <description><![CDATA[Elon Musk a décroché une première autorisation pour son gigantesque centre de données IA Colossus 3 en Arizona, un projet à 50 milliards de dollars, soit environ 46 milliards d'euros. Et ce malgré prè...]]></description>
-            <pubDate>Thu, 10 Dec 2026 19:30:00 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html</guid>
-            <source>Les Numériques</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -157,6 +149,14 @@
             <source>informatique, technologie, autocad ...</source>
         </item>
         <item>
+            <title>Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat</title>
+            <link>https://www.youtube.com/watch?v=17QTEAxncaE</link>
+            <description><![CDATA[Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...]]></description>
+            <pubDate>Thu, 26 Nov 2026 12:30:30 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=17QTEAxncaE</guid>
+            <source>Intellipaat</source>
+        </item>
+        <item>
             <title>MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !</title>
             <link>https://www.youtube.com/watch?v=pfDnucTFHPE</link>
             <description><![CDATA[MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...]]></description>
@@ -165,12 +165,12 @@
             <source>Statistical Models for Social Sciences</source>
         </item>
         <item>
-            <title>Il peut monter les escaliers, rouler à près de 40 km/h et redresser son utilisateur : voici le fauteuil roulant imaginé avec BMW</title>
-            <link>https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/</link>
-            <description><![CDATA[Et si le fauteuil roulant entrait enfin dans une nouvelle ère technologique ? Une startup américaine s'est associée à une filiale de BMW pour concevoir un modèle haut de gamme qui entend repousser les...]]></description>
-            <pubDate>Thu, 10 Dec 2026 20:07:53 -0000</pubDate>
-            <guid isPermaLink="true">https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/</guid>
-            <source>Futura</source>
+            <title>Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?</title>
+            <link>https://www.youtube.com/watch?v=aR81ELiQ7iw</link>
+            <description><![CDATA[]]></description>
+            <pubDate>Thu, 12 Nov 2026 11:45:07 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=aR81ELiQ7iw</guid>
+            <source>Thotis</source>
         </item>
     </channel>
 </rss>

@@ -1,30 +1,6 @@
 {
-  "lastUpdate": "2026-12-12T01:17:41.641895",
+  "lastUpdate": "2026-12-12T23:51:38.364961",
   "articles": [
-    {
-      "title": "La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eau",
-      "description": "La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eauL'état ...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-10T17:32:00Z",
-      "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "La révolution de l&#39;IA. Machine et Deep Learning",
-      "description": "Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...",
-      "url": "https://www.youtube.com/watch?v=pnC7CRD4WyY",
-      "source": "tpdemain - La chaine",
-      "publishedAt": "2026-11-19T09:19:03Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "pnC7CRD4WyY",
-      "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
-    },
     {
       "title": "Vidéo LONGUE avec l&#39;IA : le tuto complet GRATUIT (ChatGPT + Google)",
       "description": "Le prompt complet du script et le tableau des quotas gratuits que j'ai mesurés ...",
@@ -50,16 +26,16 @@
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
     },
     {
-      "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
-      "description": "Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...",
-      "url": "https://www.youtube.com/watch?v=C0wcMnJXUSY",
-      "source": "SkillHub Ai",
-      "publishedAt": "2026-10-27T20:02:31Z",
+      "title": "Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant",
+      "description": "Avant d'entraîner un modèle de Machine Learning, il faut préparer ses données. Dans cette vidéo, on apprend à distinguer les ...",
+      "url": "https://www.youtube.com/watch?v=eGlpnxTg5jk",
+      "source": "OpenMind Academy",
+      "publishedAt": "2026-12-06T20:19:27Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "C0wcMnJXUSY",
-      "thumbnail": "https://i.ytimg.com/vi/C0wcMnJXUSY/hqdefault.jpg"
+      "videoId": "eGlpnxTg5jk",
+      "thumbnail": "https://i.ytimg.com/vi/eGlpnxTg5jk/hqdefault.jpg"
     },
     {
       "title": "C&#39;est quoi le SQL ? | SQL, simplement #1",
@@ -86,18 +62,6 @@
       "thumbnail": "https://i.ytimg.com/vi/XZDaI0YOaCM/hqdefault.jpg"
     },
     {
-      "title": "Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine",
-      "description": "Invité de franceinfo, le général Dominique Trinquant, ancien chef de la mission militaire française auprès de l’ONU, a évoqué la place grandissante des robots et de l’intelligence artificielle dans le...",
-      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html",
-      "source": "Franceinfo.fr",
-      "publishedAt": "2026-12-10T16:59:02Z",
-      "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
       "title": "Clustering de variables avec le package « clustvartools » pour Python",
       "description": "Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...",
       "url": "https://www.youtube.com/watch?v=feIiOQVPPuM",
@@ -108,6 +72,18 @@
       "isYouTube": true,
       "videoId": "feIiOQVPPuM",
       "thumbnail": "https://i.ytimg.com/vi/feIiOQVPPuM/hqdefault.jpg"
+    },
+    {
+      "title": "Data Science Full Course 2026 | Data Science Course Free | Intellipaat",
+      "description": "Enroll for Data Science Course: https://intellipaat.com/data-scientist-course-training/ Book your Free ...",
+      "url": "https://www.youtube.com/watch?v=JPMjElMQQqk",
+      "source": "Intellipaat",
+      "publishedAt": "2026-11-26T17:34:11Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "JPMjElMQQqk",
+      "thumbnail": "https://i.ytimg.com/vi/JPMjElMQQqk/hqdefault.jpg"
     },
     {
       "title": "Data scientist : c&#39;est quoi, concrètement ?",
@@ -122,6 +98,30 @@
       "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
     },
     {
+      "title": "De l’Analyse Discriminante au Naive Bayes Classifier (scikit-learn / Python)",
+      "description": "Machine learning. Data science. Paramétrage de l'analyse discriminante linéaire (LinearDiscriminantAnalysis) avec l'option ...",
+      "url": "https://www.youtube.com/watch?v=BD6tRfaZOFU",
+      "source": "MASTER 2 SISE DATA SCIENCE",
+      "publishedAt": "2026-11-26T10:11:34Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "BD6tRfaZOFU",
+      "thumbnail": "https://i.ytimg.com/vi/BD6tRfaZOFU/hqdefault.jpg"
+    },
+    {
+      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
+      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
+      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
+      "source": "Oscar Aksanti",
+      "publishedAt": "2026-10-23T21:54:45Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "U91pdTu-pzQ",
+      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
+    },
+    {
       "title": "Filtrer une table avec Filter dans Power BI",
       "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
       "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
@@ -132,18 +132,6 @@
       "isYouTube": true,
       "videoId": "Tmz4jXuBGdI",
       "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
-    },
-    {
-      "title": "Malgré la colère des habitants et près de dix heures de débat, Elon Musk obtient le feu vert lors d'un vote pour son gigantesque centre de données IA à 45 milliards d'euros",
-      "description": "Elon Musk a décroché une première autorisation pour son gigantesque centre de données IA Colossus 3 en Arizona, un projet à 50 milliards de dollars, soit environ 46 milliards d'euros. Et ce malgré prè...",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html",
-      "source": "Les Numériques",
-      "publishedAt": "2026-12-10T19:30:00Z",
-      "category": "data",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
     },
     {
       "title": "Les bases de SQL — Leçon 1: Votre première requête SQL",
@@ -218,6 +206,18 @@
       "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
     },
     {
+      "title": "Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat",
+      "description": "Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...",
+      "url": "https://www.youtube.com/watch?v=17QTEAxncaE",
+      "source": "Intellipaat",
+      "publishedAt": "2026-11-26T12:30:30Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "17QTEAxncaE",
+      "thumbnail": "https://i.ytimg.com/vi/17QTEAxncaE/hqdefault.jpg"
+    },
+    {
       "title": "MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !",
       "description": "MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...",
       "url": "https://www.youtube.com/watch?v=pfDnucTFHPE",
@@ -230,76 +230,16 @@
       "thumbnail": "https://i.ytimg.com/vi/pfDnucTFHPE/hqdefault.jpg"
     },
     {
-      "title": "Il peut monter les escaliers, rouler à près de 40 km/h et redresser son utilisateur : voici le fauteuil roulant imaginé avec BMW",
-      "description": "Et si le fauteuil roulant entrait enfin dans une nouvelle ère technologique ? Une startup américaine s'est associée à une filiale de BMW pour concevoir un modèle haut de gamme qui entend repousser les...",
-      "url": "https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/",
-      "source": "Futura",
-      "publishedAt": "2026-12-10T20:07:53Z",
+      "title": "Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=aR81ELiQ7iw",
+      "source": "Thotis",
+      "publishedAt": "2026-11-12T11:45:07Z",
       "category": "data",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Un avion de 1990 pour préparer la guerre de 2040 : l’IA militaire française décolle à Mont-de-Marsan",
-      "description": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai...",
-      "url": "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
-      "source": "Numerama",
-      "publishedAt": "2026-12-10T15:12:25Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Sévère repli de Wall Street, minée par la Fed et l'IA",
-      "description": "La Bourse de New York a encaissé un sérieux coup jeudi, prise en étau entre les perspectives de durcissement de politique monétaire et les inquiétudes autour du financement des infrastructures pour l'...",
-      "url": "https://www.lalibre.be/economie/conjoncture/2026/12/10/severe-repli-de-wall-street-minee-par-la-fed-et-lia-CDXO4SY5YVCSLDDT5K4LBQS7LE/",
-      "source": "Lalibre.be",
-      "publishedAt": "2026-12-10T22:05:35Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains et Spring",
-      "description": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains et SpringSpring AI es...",
-      "url": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-10T13:14:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Présidentielle 2027. « Ça m’aide à m’y retrouver » : l’IA, le nouveau « conseiller politique » des Français ?",
-      "description": "Selon une étude de Terra Nova publiée ce jeudi, 42 % des Français envisagent d’avoir recours à l’intelligence artificielle pour faire leur choix à la prochaine présidentielle. Un phénomène croissant, ...",
-      "url": "https://www.ledauphine.com/elections/2026/12/10/ca-m-aide-a-m-y-retrouver-l-ia-le-nouveau-conseiller-politique-des-francais",
-      "source": "Le Dauphiné Libéré",
-      "publishedAt": "2026-12-10T19:20:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Cinq ans de plus à Radio France pour Luc Julia, le cofondateur de Siri qui n’a pas cofondé Siri",
-      "description": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sérieusement abîmé le CV du « pape de l'IA »...",
-      "url": "https://www.numerama.com/tech/2397823-cinq-ans-de-plus-a-radio-france-pour-luc-julia-le-cofondateur-de-siri-qui-na-pas-cofonde-siri.html",
-      "source": "Numerama",
-      "publishedAt": "2026-12-10T14:43:36Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "aR81ELiQ7iw",
+      "thumbnail": "https://i.ytimg.com/vi/aR81ELiQ7iw/hqdefault.jpg"
     }
   ]
 }
