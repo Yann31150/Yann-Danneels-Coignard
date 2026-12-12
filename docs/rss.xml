@@ -5,13 +5,21 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Fri, 11 Dec 2026 01:17:32 -0000</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 01:17:41 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
             <title>Actualités Tech, IA et Data</title>
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
+        <item>
+            <title>La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eau</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/</link>
+            <description><![CDATA[La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eauL'état ...]]></description>
+            <pubDate>Thu, 10 Dec 2026 17:32:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/</guid>
+            <source>Developpez.com</source>
+        </item>
         <item>
             <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
             <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
@@ -53,22 +61,6 @@
             <source>datasimplement</source>
         </item>
         <item>
-            <title>Mollie et Nvidia développent Chopper, une IA pour mieux détecter la fraude aux paiements</title>
-            <link>https://www.lemondeinformatique.fr/donnees-ia/mollie-et-nvidia-developpent-chopper-une-ia-pour-mieux-detecter-la-fraude-aux-paiements</link>
-            <description><![CDATA[Le spécialiste européen des paiements Mollie a développé, avec Nvidia, un modèle d'intelligence artificielle capable d'analyser les transactions à l'échelle des marchands plutôt que des seuls acheteur...]]></description>
-            <pubDate>Wed, 09 Dec 2026 09:30:01 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lemondeinformatique.fr/donnees-ia/mollie-et-nvidia-developpent-chopper-une-ia-pour-mieux-detecter-la-fraude-aux-paiements</guid>
-            <source>Lemondeinformatique.fr</source>
-        </item>
-        <item>
-            <title>Avec Chopper, Mollie affine la détection des fraudes aux paiements</title>
-            <link>https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements</link>
-            <description><![CDATA[Le spécialiste européen des paiements Mollie a développé, avec Nvidia, un modèle d'intelligence artificielle capable d'analyser les transactions à l'échelle des marchands plutôt que des seuls acheteur...]]></description>
-            <pubDate>Wed, 09 Dec 2026 09:30:01 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements</guid>
-            <source>Lemondeinformatique.fr</source>
-        </item>
-        <item>
             <title>IA, Machine Learning &amp;amp; LLM expliqués en 8 minutes</title>
             <link>https://www.youtube.com/watch?v=XZDaI0YOaCM</link>
             <description><![CDATA[Pour en savoir plus sur AMD EPYC ...]]></description>
@@ -77,12 +69,12 @@
             <source>Cookie connecté</source>
         </item>
         <item>
-            <title>Intelligence artificielle : la CIA prête à mettre ses secrets au service des géants américains</title>
-            <link>https://www.lexpress.fr/economie/high-tech/intelligence-artificielle-la-cia-prete-a-mettre-ses-secrets-au-service-des-geants-americains-BWAINUNVRNHEVLKTVZASYLCK34/</link>
-            <description><![CDATA[Pour freiner Pékin dans la course à l’intelligence artificielle, l’agence de renseignement américaine envisagerait de transmettre des informations confidentielles sur leurs concurrents chinois à certa...]]></description>
-            <pubDate>Wed, 09 Dec 2026 16:45:59 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lexpress.fr/economie/high-tech/intelligence-artificielle-la-cia-prete-a-mettre-ses-secrets-au-service-des-geants-americains-BWAINUNVRNHEVLKTVZASYLCK34/</guid>
-            <source>L'Express</source>
+            <title>Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine</title>
+            <link>https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html</link>
+            <description><![CDATA[Invité de franceinfo, le général Dominique Trinquant, ancien chef de la mission militaire française auprès de l’ONU, a évoqué la place grandissante des robots et de l’intelligence artificielle dans le...]]></description>
+            <pubDate>Thu, 10 Dec 2026 16:59:02 -0000</pubDate>
+            <guid isPermaLink="true">https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html</guid>
+            <source>Franceinfo.fr</source>
         </item>
         <item>
             <title>Clustering de variables avec le package « clustvartools » pour Python</title>
@@ -93,12 +85,28 @@
             <source>MASTER 2 SISE DATA SCIENCE</source>
         </item>
         <item>
+            <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
+            <link>https://www.youtube.com/watch?v=Tt9evTUerTs</link>
+            <description><![CDATA[Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données &amp; Modèles, épisode 1/12. Chiffres et sources ...]]></description>
+            <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
+            <source>metiers et ia</source>
+        </item>
+        <item>
             <title>Filtrer une table avec Filter dans Power BI</title>
             <link>https://www.youtube.com/watch?v=Tmz4jXuBGdI</link>
             <description><![CDATA[Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...]]></description>
             <pubDate>Sun, 18 Oct 2026 18:54:42 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=Tmz4jXuBGdI</guid>
             <source>Devenir Expert Data</source>
+        </item>
+        <item>
+            <title>Malgré la colère des habitants et près de dix heures de débat, Elon Musk obtient le feu vert lors d'un vote pour son gigantesque centre de données IA à 45 milliards d'euros</title>
+            <link>https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html</link>
+            <description><![CDATA[Elon Musk a décroché une première autorisation pour son gigantesque centre de données IA Colossus 3 en Arizona, un projet à 50 milliards de dollars, soit environ 46 milliards d'euros. Et ce malgré prè...]]></description>
+            <pubDate>Thu, 10 Dec 2026 19:30:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html</guid>
+            <source>Les Numériques</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -149,28 +157,20 @@
             <source>informatique, technologie, autocad ...</source>
         </item>
         <item>
-            <title>Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat</title>
-            <link>https://www.youtube.com/watch?v=17QTEAxncaE</link>
-            <description><![CDATA[Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 12:30:30 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=17QTEAxncaE</guid>
-            <source>Intellipaat</source>
-        </item>
-        <item>
-            <title>SaaS : avec l'IA, croissance et rentabilité ne suffisent plus</title>
-            <link>https://www.journaldunet.com/intelligence-artificielle/1560051-saas-avec-l-ia-croissance-et-rentabilite-ne-suffisent-plus/</link>
-            <description><![CDATA[À l'ère de l'IA, la Rule of 40 ne suffit plus à évaluer les éditeurs SaaS. Au-delà de la croissance et de la rentabilité, les investisseurs recherchent des avantages concurrentiels durables.]]></description>
-            <pubDate>Wed, 09 Dec 2026 10:35:03 -0000</pubDate>
-            <guid isPermaLink="true">https://www.journaldunet.com/intelligence-artificielle/1560051-saas-avec-l-ia-croissance-et-rentabilite-ne-suffisent-plus/</guid>
-            <source>JDN</source>
-        </item>
-        <item>
             <title>MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !</title>
             <link>https://www.youtube.com/watch?v=pfDnucTFHPE</link>
             <description><![CDATA[MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...]]></description>
             <pubDate>Sun, 01 Nov 2026 16:30:28 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=pfDnucTFHPE</guid>
             <source>Statistical Models for Social Sciences</source>
+        </item>
+        <item>
+            <title>Il peut monter les escaliers, rouler à près de 40 km/h et redresser son utilisateur : voici le fauteuil roulant imaginé avec BMW</title>
+            <link>https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/</link>
+            <description><![CDATA[Et si le fauteuil roulant entrait enfin dans une nouvelle ère technologique ? Une startup américaine s'est associée à une filiale de BMW pour concevoir un modèle haut de gamme qui entend repousser les...]]></description>
+            <pubDate>Thu, 10 Dec 2026 20:07:53 -0000</pubDate>
+            <guid isPermaLink="true">https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/</guid>
+            <source>Futura</source>
         </item>
     </channel>
 </rss>
