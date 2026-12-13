@@ -5,13 +5,21 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Sat, 12 Dec 2026 23:51:38 -0000</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 23:35:49 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
             <title>Actualités Tech, IA et Data</title>
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
+        <item>
+            <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
+            <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
+            <description><![CDATA[Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...]]></description>
+            <pubDate>Thu, 19 Nov 2026 09:19:03 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=pnC7CRD4WyY</guid>
+            <source>tpdemain - La chaine</source>
+        </item>
         <item>
             <title>Vidéo LONGUE avec l&amp;#39;IA : le tuto complet GRATUIT (ChatGPT + Google)</title>
             <link>https://www.youtube.com/watch?v=-3fftN_kmfY</link>
@@ -37,6 +45,14 @@
             <source>OpenMind Academy</source>
         </item>
         <item>
+            <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
+            <link>https://www.youtube.com/watch?v=C0wcMnJXUSY</link>
+            <description><![CDATA[Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...]]></description>
+            <pubDate>Tue, 27 Oct 2026 20:02:31 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=C0wcMnJXUSY</guid>
+            <source>SkillHub Ai</source>
+        </item>
+        <item>
             <title>C&amp;#39;est quoi le SQL ? | SQL, simplement #1</title>
             <link>https://www.youtube.com/watch?v=QUQlcUQk5EM</link>
             <description><![CDATA[Le SQL, c'est juste parler à un bibliothécaire. Une base de données, c'est une immense bibliothèque. Le SQL, c'est la phrase que ...]]></description>
@@ -53,44 +69,28 @@
             <source>Cookie connecté</source>
         </item>
         <item>
-            <title>Clustering de variables avec le package « clustvartools » pour Python</title>
-            <link>https://www.youtube.com/watch?v=feIiOQVPPuM</link>
-            <description><![CDATA[Machine learning. Data science. Le package « clustvartools » pour Python propose une panoplie clé en main d'algorithmes de ...]]></description>
-            <pubDate>Thu, 15 Oct 2026 14:33:41 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=feIiOQVPPuM</guid>
-            <source>MASTER 2 SISE DATA SCIENCE</source>
+            <title>IA : la grande sous-estimée de la présidentielle</title>
+            <link>https://atlantico.fr/article/decryptage/ia-la-grande-sous-estimee-de-la-presidentielle</link>
+            <description><![CDATA[Pendant le prochain quinquennat, voire les deux suivants, l'intelligence artificielle va transformer la médecine, l'industrie, l'administration et le travail à une vitesse jamais vue. Pourtant, les ca...]]></description>
+            <pubDate>Sat, 12 Dec 2026 17:12:41 -0000</pubDate>
+            <guid isPermaLink="true">https://atlantico.fr/article/decryptage/ia-la-grande-sous-estimee-de-la-presidentielle</guid>
+            <source>Atlantico.fr</source>
         </item>
         <item>
-            <title>Data Science Full Course 2026 | Data Science Course Free | Intellipaat</title>
-            <link>https://www.youtube.com/watch?v=JPMjElMQQqk</link>
-            <description><![CDATA[Enroll for Data Science Course: https://intellipaat.com/data-scientist-course-training/ Book your Free ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 17:34:11 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=JPMjElMQQqk</guid>
-            <source>Intellipaat</source>
+            <title>Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielle</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/</link>
+            <description><![CDATA[Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manoeuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielleDepuis...]]></description>
+            <pubDate>Sat, 12 Dec 2026 12:15:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
-            <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
-            <link>https://www.youtube.com/watch?v=Tt9evTUerTs</link>
-            <description><![CDATA[Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données &amp; Modèles, épisode 1/12. Chiffres et sources ...]]></description>
-            <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
-            <source>metiers et ia</source>
-        </item>
-        <item>
-            <title>De l’Analyse Discriminante au Naive Bayes Classifier (scikit-learn / Python)</title>
-            <link>https://www.youtube.com/watch?v=BD6tRfaZOFU</link>
-            <description><![CDATA[Machine learning. Data science. Paramétrage de l'analyse discriminante linéaire (LinearDiscriminantAnalysis) avec l'option ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 10:11:34 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=BD6tRfaZOFU</guid>
-            <source>MASTER 2 SISE DATA SCIENCE</source>
-        </item>
-        <item>
-            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
-            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
-            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
-            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
-            <source>Oscar Aksanti</source>
+            <title>Comment les réseaux sociaux ont propulsé David Lisnard sur le devant de la scène : "Tous les ingrédients sont réunis pour que ça circule bien"</title>
+            <link>https://www.lalibre.be/international/europe/elections-france/2026/12/12/comment-les-reseaux-sociaux-ont-propulse-david-lisnard-sur-le-devant-de-la-scene-tous-les-ingredients-sont-reunis-pour-que-ca-circule-bien-YFG2GHNKK5FMLHSX2WFFNQOG7E/</link>
+            <description><![CDATA[Le candidat à l'élection présidentielle française a construit sa popularité par le biais d'une stratégie rodée et peu coûteuse, basée sur l'utilisation massive de l'intelligence artificielle par sa co...]]></description>
+            <pubDate>Sat, 12 Dec 2026 06:11:16 -0000</pubDate>
+            <guid isPermaLink="true">https://www.lalibre.be/international/europe/elections-france/2026/12/12/comment-les-reseaux-sociaux-ont-propulse-david-lisnard-sur-le-devant-de-la-scene-tous-les-ingredients-sont-reunis-pour-que-ca-circule-bien-YFG2GHNKK5FMLHSX2WFFNQOG7E/</guid>
+            <source>Lalibre.be</source>
         </item>
         <item>
             <title>Filtrer une table avec Filter dans Power BI</title>
@@ -117,6 +117,14 @@
             <source>Morpheus Formation | Excel, Power BI, Data</source>
         </item>
         <item>
+            <title>COURS 1 : LES BASES DE SQLITE 3</title>
+            <link>https://www.youtube.com/watch?v=sOQjzP7u6sM</link>
+            <description><![CDATA[SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...]]></description>
+            <pubDate>Sun, 01 Nov 2026 11:21:05 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=sOQjzP7u6sM</guid>
+            <source>python Lite Fr</source>
+        </item>
+        <item>
             <title>CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥</title>
             <link>https://www.youtube.com/watch?v=xBBe42pkYEI</link>
             <description><![CDATA[Testez votre niveau sur PowerBI et recevez des ressources exclusives ...]]></description>
@@ -141,14 +149,6 @@
             <source>Le Decodeur</source>
         </item>
         <item>
-            <title>Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾</title>
-            <link>https://www.youtube.com/watch?v=F7X0rCwCOiA</link>
-            <description><![CDATA[Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !]]></description>
-            <pubDate>Tue, 03 Nov 2026 08:51:34 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=F7X0rCwCOiA</guid>
-            <source>informatique, technologie, autocad ...</source>
-        </item>
-        <item>
             <title>Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat</title>
             <link>https://www.youtube.com/watch?v=17QTEAxncaE</link>
             <description><![CDATA[Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...]]></description>
@@ -165,12 +165,13 @@
             <source>Statistical Models for Social Sciences</source>
         </item>
         <item>
-            <title>Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?</title>
-            <link>https://www.youtube.com/watch?v=aR81ELiQ7iw</link>
-            <description><![CDATA[]]></description>
-            <pubDate>Thu, 12 Nov 2026 11:45:07 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=aR81ELiQ7iw</guid>
-            <source>Thotis</source>
+            <title>Analyse : Siri Recap met la confidentialité d’Apple à l’épreuve du consentement</title>
+            <link>https://iphoneaddict.fr/post/news-441095-analyse-siri-recap-confidentialite-apple-consentement</link>
+            <description><![CDATA[Le chiffrement protège les données de Siri Recap, mais ne règle pas le consentement des personnes alentour. L'Apple Watch doit encore apprendre à respecter les frontières d'une conversation.
+Lire la s...]]></description>
+            <pubDate>Sat, 12 Dec 2026 09:53:45 -0000</pubDate>
+            <guid isPermaLink="true">https://iphoneaddict.fr/post/news-441095-analyse-siri-recap-confidentialite-apple-consentement</guid>
+            <source>Iphoneaddict.fr</source>
         </item>
     </channel>
 </rss>
