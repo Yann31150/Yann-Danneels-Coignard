@@ -5,13 +5,21 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Sun, 13 Dec 2026 23:35:49 -0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 04:43:33 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
             <title>Actualités Tech, IA et Data</title>
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
+        <item>
+            <title>À 36 ans, Jonathan Stokes veut faire de l’intelligence artificielle une arme décisive contre l’une des grandes menaces sanitaires de notre siècle</title>
+            <link>https://www.futura-sciences.com/sciences/actualites/batisseurs-demain-36-ans-jonathan-stokes-veut-faire-intelligence-artificielle-arme-decisive-grandes-menaces-sanitaires-notre-siecle-138488/</link>
+            <description><![CDATA[Et si la solution à l’antibiorésistance était l’intelligence artificielle ? C’est un pari sur lequel le chercheur canadien Jonathan Stokes a misé depuis plusieurs années déjà. Il utilise des méthodes ...]]></description>
+            <pubDate>Sun, 13 Dec 2026 19:18:59 -0000</pubDate>
+            <guid isPermaLink="true">https://www.futura-sciences.com/sciences/actualites/batisseurs-demain-36-ans-jonathan-stokes-veut-faire-intelligence-artificielle-arme-decisive-grandes-menaces-sanitaires-notre-siecle-138488/</guid>
+            <source>Futura</source>
+        </item>
         <item>
             <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
             <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
@@ -27,14 +35,6 @@
             <pubDate>Sat, 05 Dec 2026 11:00:40 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=-3fftN_kmfY</guid>
             <source>Grégory Beyrouti</source>
-        </item>
-        <item>
-            <title>Power BI &amp;amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français</title>
-            <link>https://www.youtube.com/watch?v=c1HvPzunIug</link>
-            <description><![CDATA[Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...]]></description>
-            <pubDate>Fri, 06 Nov 2026 07:08:51 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=c1HvPzunIug</guid>
-            <source>Entrepreneur 3.0</source>
         </item>
         <item>
             <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
@@ -53,14 +53,6 @@
             <source>SkillHub Ai</source>
         </item>
         <item>
-            <title>C&amp;#39;est quoi le SQL ? | SQL, simplement #1</title>
-            <link>https://www.youtube.com/watch?v=QUQlcUQk5EM</link>
-            <description><![CDATA[Le SQL, c'est juste parler à un bibliothécaire. Une base de données, c'est une immense bibliothèque. Le SQL, c'est la phrase que ...]]></description>
-            <pubDate>Tue, 17 Nov 2026 21:02:59 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=QUQlcUQk5EM</guid>
-            <source>datasimplement</source>
-        </item>
-        <item>
             <title>IA, Machine Learning &amp;amp; LLM expliqués en 8 minutes</title>
             <link>https://www.youtube.com/watch?v=XZDaI0YOaCM</link>
             <description><![CDATA[Pour en savoir plus sur AMD EPYC ...]]></description>
@@ -69,109 +61,100 @@
             <source>Cookie connecté</source>
         </item>
         <item>
-            <title>IA : la grande sous-estimée de la présidentielle</title>
-            <link>https://atlantico.fr/article/decryptage/ia-la-grande-sous-estimee-de-la-presidentielle</link>
-            <description><![CDATA[Pendant le prochain quinquennat, voire les deux suivants, l'intelligence artificielle va transformer la médecine, l'industrie, l'administration et le travail à une vitesse jamais vue. Pourtant, les ca...]]></description>
-            <pubDate>Sat, 12 Dec 2026 17:12:41 -0000</pubDate>
-            <guid isPermaLink="true">https://atlantico.fr/article/decryptage/ia-la-grande-sous-estimee-de-la-presidentielle</guid>
-            <source>Atlantico.fr</source>
+            <title>Des vidéos générées par intelligence artificielle s'emparent de la campagne présidentielle</title>
+            <link>https://www.franceinfo.fr/elections/des-videos-generees-par-intelligence-artificielle-s-emparent-de-la-campagne-presidentielle_8328039.html</link>
+            <description><![CDATA[À l’approche de la présidentielle, des vidéos parodiques générées par intelligence artificielle mettant en scène les candidats dans des situations absurdes cumulent des millions de vues sur les réseau...]]></description>
+            <pubDate>Sun, 13 Dec 2026 20:00:16 -0000</pubDate>
+            <guid isPermaLink="true">https://www.franceinfo.fr/elections/des-videos-generees-par-intelligence-artificielle-s-emparent-de-la-campagne-presidentielle_8328039.html</guid>
+            <source>Franceinfo.fr</source>
         </item>
         <item>
-            <title>Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielle</title>
-            <link>https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/</link>
-            <description><![CDATA[Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manoeuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielleDepuis...]]></description>
-            <pubDate>Sat, 12 Dec 2026 12:15:00 -0000</pubDate>
-            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/</guid>
+            <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
+            <link>https://www.youtube.com/watch?v=Tt9evTUerTs</link>
+            <description><![CDATA[Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données &amp; Modèles, épisode 1/12. Chiffres et sources ...]]></description>
+            <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
+            <source>metiers et ia</source>
+        </item>
+        <item>
+            <title>Comment utiliser Ollama (IA locale gratuite)</title>
+            <link>https://www.youtube.com/watch?v=friDEWfA9E4</link>
+            <description><![CDATA[Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...]]></description>
+            <pubDate>Mon, 16 Nov 2026 17:00:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=friDEWfA9E4</guid>
+            <source>Ludovic Nédélec</source>
+        </item>
+        <item>
+            <title>Mot à Mot I Profession I Data scientist expert en mégadonnées</title>
+            <link>https://www.youtube.com/watch?v=aTPregW3tbQ</link>
+            <description><![CDATA[APPRENEZ LE FRANÇAIS AVEC VINCENT — FORMATION COMPLÈTE DE A0 À C1 **UNE FORMATION PROGRESSIVE ...]]></description>
+            <pubDate>Tue, 10 Nov 2026 13:04:36 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=aTPregW3tbQ</guid>
+            <source>LEARN FRENCH WITH VINCENT & FRIENDS</source>
+        </item>
+        <item>
+            <title>NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01</title>
+            <link>https://www.youtube.com/watch?v=Utu6XysVY7s</link>
+            <description><![CDATA[NumPy : les tableaux — Module 3 (Bibliothèques de science des données), vidéo 3.01 du cours complet de programmation et de ...]]></description>
+            <pubDate>Thu, 10 Dec 2026 18:00:10 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Utu6XysVY7s</guid>
+            <source>Maths et Code</source>
+        </item>
+        <item>
+            <title>Les prix des voitures devraient grimper, les centres de données d'IA accaparant des puces nécessaires aux constructeurs automobiles, pour les écrans tactiles et les systèmes d'aide à la conduite</title>
+            <link>https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/</link>
+            <description><![CDATA[Les prix des voitures devraient grimper, les centres de données d'IA accaparant des puces nécessaires aux constructeurs automobiles pour les écrans tactiles et les systèmes d'aide à la conduiteL'essor...]]></description>
+            <pubDate>Mon, 14 Dec 2026 01:53:00 -0000</pubDate>
+            <guid isPermaLink="true">https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/</guid>
             <source>Developpez.com</source>
         </item>
         <item>
-            <title>Comment les réseaux sociaux ont propulsé David Lisnard sur le devant de la scène : "Tous les ingrédients sont réunis pour que ça circule bien"</title>
-            <link>https://www.lalibre.be/international/europe/elections-france/2026/12/12/comment-les-reseaux-sociaux-ont-propulse-david-lisnard-sur-le-devant-de-la-scene-tous-les-ingredients-sont-reunis-pour-que-ca-circule-bien-YFG2GHNKK5FMLHSX2WFFNQOG7E/</link>
-            <description><![CDATA[Le candidat à l'élection présidentielle française a construit sa popularité par le biais d'une stratégie rodée et peu coûteuse, basée sur l'utilisation massive de l'intelligence artificielle par sa co...]]></description>
-            <pubDate>Sat, 12 Dec 2026 06:11:16 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lalibre.be/international/europe/elections-france/2026/12/12/comment-les-reseaux-sociaux-ont-propulse-david-lisnard-sur-le-devant-de-la-scene-tous-les-ingredients-sont-reunis-pour-que-ca-circule-bien-YFG2GHNKK5FMLHSX2WFFNQOG7E/</guid>
-            <source>Lalibre.be</source>
+            <title>Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?</title>
+            <link>https://www.youtube.com/watch?v=aR81ELiQ7iw</link>
+            <description><![CDATA[]]></description>
+            <pubDate>Thu, 12 Nov 2026 11:45:07 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=aR81ELiQ7iw</guid>
+            <source>Thotis</source>
         </item>
         <item>
-            <title>Filtrer une table avec Filter dans Power BI</title>
-            <link>https://www.youtube.com/watch?v=Tmz4jXuBGdI</link>
-            <description><![CDATA[Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...]]></description>
-            <pubDate>Sun, 18 Oct 2026 18:54:42 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tmz4jXuBGdI</guid>
-            <source>Devenir Expert Data</source>
+            <title>L'ancien président US Barack Obama affirme que des dirigeants de l'IA l'avaient averti il y a des années des dangers de l'IA : "Ce n'est pas une ruse", Sam Altman craint que l'IA ne détruise l'humanité</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390054/L-ancien-president-US-Barack-Obama-affirme-que-des-dirigeants-de-l-IA-l-avaient-averti-il-y-a-des-annees-des-dangers-de-l-IA-Ce-n-est-pas-une-ruse-Sam-Altman-craint-que-l-IA-ne-detruise-l-humanite/</link>
+            <description><![CDATA[L'ancien président américain affirme que des dirigeants du secteur technologique l'avaient mis en garde, il y a plusieurs années, contre les dangers de l'intelligence artificielle (IA), et que ces ave...]]></description>
+            <pubDate>Mon, 14 Dec 2026 01:57:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390054/L-ancien-president-US-Barack-Obama-affirme-que-des-dirigeants-de-l-IA-l-avaient-averti-il-y-a-des-annees-des-dangers-de-l-IA-Ce-n-est-pas-une-ruse-Sam-Altman-craint-que-l-IA-ne-detruise-l-humanite/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
-            <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
-            <link>https://www.youtube.com/watch?v=0NqAvWPGLgk</link>
-            <description><![CDATA[Les bases de SQL, leçon 1: Votre première requête SQL. Dans cette leçon : • Base de données, table, ligne et colonne • Ouvrir la ...]]></description>
-            <pubDate>Fri, 27 Nov 2026 12:38:16 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=0NqAvWPGLgk</guid>
-            <source>BitByStep Français</source>
+            <title>Anthropic affirme que les risques "catastrophiques" liés à l'IA se sont accrus depuis sa dernière évaluation, et interdit à ses clients d'utiliser Claude pour développer des techniques de cryptanalyse</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/</link>
+            <description><![CDATA[Anthropic affirme que les risques catastrophiques posés par ses modèles dintelligence artificielle (IA) ont augmenté depuis le mois daoût 2026 et interdit désormais à ses clients dutiliser Claude p...]]></description>
+            <pubDate>Mon, 14 Dec 2026 01:59:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
-            <title>Power BI : automatisez vos données avec Power Query ! #5/5</title>
-            <link>https://www.youtube.com/watch?v=zLnR5aZNlog</link>
-            <description><![CDATA[Testez votre niveau sur PowerBI et recevez des ressources exclusives ...]]></description>
-            <pubDate>Thu, 22 Oct 2026 09:00:30 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=zLnR5aZNlog</guid>
-            <source>Morpheus Formation | Excel, Power BI, Data</source>
+            <title>Le plus petit modèle de la gamme Muse de Meta, Muse Ember 1.1, est disponible sur Muse Code et via l'API Meta Model, avec des mises à jour des workflows des agents et des sous-tâches de codage</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/</link>
+            <description><![CDATA[Muse Ember 1.1 est désormais disponible sur Muse Code et l'API Meta Model, avec des mises à jour concernant les workflows des agents, les sous-tâches de codage et l'analyse multimodale de documents. C...]]></description>
+            <pubDate>Mon, 14 Dec 2026 01:55:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
-            <title>COURS 1 : LES BASES DE SQLITE 3</title>
-            <link>https://www.youtube.com/watch?v=sOQjzP7u6sM</link>
-            <description><![CDATA[SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...]]></description>
-            <pubDate>Sun, 01 Nov 2026 11:21:05 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=sOQjzP7u6sM</guid>
-            <source>python Lite Fr</source>
+            <title>La Californie instaure une loi obligeant les employeurs à divulguer le recours à l'IA lors de suppressions d'emplois, en précisant la technologie responsable des licenciements</title>
+            <link>https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/</link>
+            <description><![CDATA[À compter du 1er janvier 2027, la Californie exigera des employeurs qu'ils signalent les cas où l'IA ou l'automatisation est entièrement ou en grande partie responsable de licenciements collectifs, de...]]></description>
+            <pubDate>Mon, 14 Dec 2026 01:54:00 -0000</pubDate>
+            <guid isPermaLink="true">https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
-            <title>CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥</title>
-            <link>https://www.youtube.com/watch?v=xBBe42pkYEI</link>
-            <description><![CDATA[Testez votre niveau sur PowerBI et recevez des ressources exclusives ...]]></description>
-            <pubDate>Thu, 19 Nov 2026 10:00:03 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=xBBe42pkYEI</guid>
-            <source>Morpheus Formation | Excel, Power BI, Data</source>
-        </item>
-        <item>
-            <title>SQL pour débutants : comprends ta première requête SELECT | Partie 1</title>
-            <link>https://www.youtube.com/watch?v=ApeM-42SN5E</link>
-            <description><![CDATA[Ton application a la mémoire d'un poisson rouge ? Découvre où sont stockées les données et comment SQL permet de les ...]]></description>
-            <pubDate>Fri, 30 Oct 2026 08:02:40 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=ApeM-42SN5E</guid>
-            <source>dev-yeo</source>
-        </item>
-        <item>
-            <title>Guide complet pour apprendre SQL de A à Z | Formation Complète</title>
-            <link>https://www.youtube.com/watch?v=ReY_m8MUks0</link>
-            <description><![CDATA[Mes ressources DATA : https://linktr.ee/ledecodeur ​ Maîtrise SQL de A à Z : https://store.ledecodeur.fr/programme-sql ...]]></description>
-            <pubDate>Sun, 01 Nov 2026 17:00:27 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=ReY_m8MUks0</guid>
-            <source>Le Decodeur</source>
-        </item>
-        <item>
-            <title>Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat</title>
-            <link>https://www.youtube.com/watch?v=17QTEAxncaE</link>
-            <description><![CDATA[Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 12:30:30 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=17QTEAxncaE</guid>
-            <source>Intellipaat</source>
-        </item>
-        <item>
-            <title>MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !</title>
-            <link>https://www.youtube.com/watch?v=pfDnucTFHPE</link>
-            <description><![CDATA[MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...]]></description>
-            <pubDate>Sun, 01 Nov 2026 16:30:28 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=pfDnucTFHPE</guid>
-            <source>Statistical Models for Social Sciences</source>
-        </item>
-        <item>
-            <title>Analyse : Siri Recap met la confidentialité d’Apple à l’épreuve du consentement</title>
-            <link>https://iphoneaddict.fr/post/news-441095-analyse-siri-recap-confidentialite-apple-consentement</link>
-            <description><![CDATA[Le chiffrement protège les données de Siri Recap, mais ne règle pas le consentement des personnes alentour. L'Apple Watch doit encore apprendre à respecter les frontières d'une conversation.
-Lire la s...]]></description>
-            <pubDate>Sat, 12 Dec 2026 09:53:45 -0000</pubDate>
-            <guid isPermaLink="true">https://iphoneaddict.fr/post/news-441095-analyse-siri-recap-confidentialite-apple-consentement</guid>
-            <source>Iphoneaddict.fr</source>
+            <title>A Dunkerque, les résidus de betterave suscitent l'intérêt pour produire du carburant aérien plus durable</title>
+            <link>https://www.alternatives-economiques.fr/a-dunkerque-les-residus-de-betterave-suscitent-l-interet-pour-produire-du-carburant-aerien-plus_14</link>
+            <description><![CDATA[Dans le Nord, quatre géants industriels se lancent dans un nouveau projet de production du carburant d’aviation durable, alors que le règlement européen « ReFuelEU Aviation » en impose une part minima...]]></description>
+            <pubDate>Mon, 14 Dec 2026 04:05:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.alternatives-economiques.fr/a-dunkerque-les-residus-de-betterave-suscitent-l-interet-pour-produire-du-carburant-aerien-plus_14</guid>
+            <source>Alternatives-economiques.fr</source>
         </item>
     </channel>
 </rss>
