@@ -5,13 +5,21 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Wed, 16 Dec 2026 18:45:19 -0000</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:57:13 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
             <title>Actualités Tech, IA et Data</title>
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
+        <item>
+            <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
+            <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
+            <description><![CDATA[Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...]]></description>
+            <pubDate>Thu, 19 Nov 2026 09:19:03 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=pnC7CRD4WyY</guid>
+            <source>tpdemain - La chaine</source>
+        </item>
         <item>
             <title>Vidéo LONGUE avec l&amp;#39;IA : le tuto complet GRATUIT (ChatGPT + Google)</title>
             <link>https://www.youtube.com/watch?v=-3fftN_kmfY</link>
@@ -29,14 +37,6 @@
             <source>Entrepreneur 3.0</source>
         </item>
         <item>
-            <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
-            <link>https://www.youtube.com/watch?v=eGlpnxTg5jk</link>
-            <description><![CDATA[Avant d'entraîner un modèle de Machine Learning, il faut préparer ses données. Dans cette vidéo, on apprend à distinguer les ...]]></description>
-            <pubDate>Sun, 06 Dec 2026 20:19:27 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=eGlpnxTg5jk</guid>
-            <source>OpenMind Academy</source>
-        </item>
-        <item>
             <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
             <link>https://www.youtube.com/watch?v=C0wcMnJXUSY</link>
             <description><![CDATA[Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...]]></description>
@@ -45,20 +45,28 @@
             <source>SkillHub Ai</source>
         </item>
         <item>
-            <title>IA, Machine Learning &amp;amp; LLM expliqués en 8 minutes</title>
-            <link>https://www.youtube.com/watch?v=XZDaI0YOaCM</link>
-            <description><![CDATA[Pour en savoir plus sur AMD EPYC ...]]></description>
-            <pubDate>Sun, 18 Oct 2026 13:00:02 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=XZDaI0YOaCM</guid>
-            <source>Cookie connecté</source>
+            <title>C&amp;#39;est quoi le machine learning ? La réponse en dessin | L&amp;#39;IA en 90 sec et quelques</title>
+            <link>https://www.youtube.com/watch?v=mYdU6WlPmn8</link>
+            <description><![CDATA[C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...]]></description>
+            <pubDate>Thu, 29 Oct 2026 15:16:06 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=mYdU6WlPmn8</guid>
+            <source>IACTOI - IA</source>
         </item>
         <item>
-            <title>Data Science Full Course 2026 | Data Science Course Free | Intellipaat</title>
-            <link>https://www.youtube.com/watch?v=JPMjElMQQqk</link>
-            <description><![CDATA[Enroll for Data Science Course: https://intellipaat.com/data-scientist-course-training/ Book your Free ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 17:34:11 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=JPMjElMQQqk</guid>
-            <source>Intellipaat</source>
+            <title>Machine Learning #1 Introducaion</title>
+            <link>https://www.youtube.com/watch?v=-XbgqgnDQSo</link>
+            <description><![CDATA[MACHINE LEARNING DE A À Z — FORMATION COMPLÈTE ET GRATUITE EN FRANÇAIS | ÉPISODE 1** Tu souhaites ...]]></description>
+            <pubDate>Fri, 13 Nov 2026 11:39:50 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=-XbgqgnDQSo</guid>
+            <source>Eline Math</source>
+        </item>
+        <item>
+            <title>Apprendre SQL : ta première requête, pas à pas</title>
+            <link>https://www.youtube.com/watch?v=u7pk1GS7CIU</link>
+            <description><![CDATA[Apprendre SQL pas à pas : ta première requête SQL sur un vrai fichier de 724 645 lignes, dans un onglet de navigateur, sans rien ...]]></description>
+            <pubDate>Sun, 29 Nov 2026 19:54:29 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=u7pk1GS7CIU</guid>
+            <source>Panda Data</source>
         </item>
         <item>
             <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
@@ -77,20 +85,12 @@
             <source>Oscar Aksanti</source>
         </item>
         <item>
-            <title>EDA en 9 étapes avec Python : la méthode complète expliquée (code inclus)</title>
-            <link>https://www.youtube.com/watch?v=2k2HuGf0qL4</link>
-            <description><![CDATA[Ne te perds plus jamais face à un nouveau jeu de données ! Voici la méthode EDA en 9 étapes, avec le code Python prêt à ...]]></description>
-            <pubDate>Mon, 14 Dec 2026 21:16:54 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=2k2HuGf0qL4</guid>
-            <source>La Data en Français </source>
-        </item>
-        <item>
-            <title>FORMATION IA COMPLÈTE pour Débutants (MOOC)</title>
-            <link>https://www.youtube.com/watch?v=mnFPSMwHleM</link>
-            <description><![CDATA[Apprenez gratuitement toutes les bases de l'IA à partir de zéro avec cette formation IA (MOOC) de près de 7h. ⏬ Cliquez ...]]></description>
-            <pubDate>Sun, 18 Oct 2026 12:30:05 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=mnFPSMwHleM</guid>
-            <source>Michel Kartner</source>
+            <title>Comment utiliser Ollama (IA locale gratuite)</title>
+            <link>https://www.youtube.com/watch?v=friDEWfA9E4</link>
+            <description><![CDATA[Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...]]></description>
+            <pubDate>Mon, 16 Nov 2026 17:00:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=friDEWfA9E4</guid>
+            <source>Ludovic Nédélec</source>
         </item>
         <item>
             <title>NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01</title>

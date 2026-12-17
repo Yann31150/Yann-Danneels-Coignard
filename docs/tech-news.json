@@ -1,6 +1,18 @@
 {
-  "lastUpdate": "2026-12-16T18:45:19.319901",
+  "lastUpdate": "2026-12-17T14:57:13.421393",
   "articles": [
+    {
+      "title": "La révolution de l&#39;IA. Machine et Deep Learning",
+      "description": "Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...",
+      "url": "https://www.youtube.com/watch?v=pnC7CRD4WyY",
+      "source": "tpdemain - La chaine",
+      "publishedAt": "2026-11-19T09:19:03Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "pnC7CRD4WyY",
+      "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
+    },
     {
       "title": "Vidéo LONGUE avec l&#39;IA : le tuto complet GRATUIT (ChatGPT + Google)",
       "description": "Le prompt complet du script et le tableau des quotas gratuits que j'ai mesurés ...",
@@ -26,18 +38,6 @@
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
     },
     {
-      "title": "Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant",
-      "description": "Avant d'entraîner un modèle de Machine Learning, il faut préparer ses données. Dans cette vidéo, on apprend à distinguer les ...",
-      "url": "https://www.youtube.com/watch?v=eGlpnxTg5jk",
-      "source": "OpenMind Academy",
-      "publishedAt": "2026-12-06T20:19:27Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "eGlpnxTg5jk",
-      "thumbnail": "https://i.ytimg.com/vi/eGlpnxTg5jk/hqdefault.jpg"
-    },
-    {
       "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
       "description": "Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...",
       "url": "https://www.youtube.com/watch?v=C0wcMnJXUSY",
@@ -50,28 +50,40 @@
       "thumbnail": "https://i.ytimg.com/vi/C0wcMnJXUSY/hqdefault.jpg"
     },
     {
-      "title": "IA, Machine Learning &amp; LLM expliqués en 8 minutes",
-      "description": "Pour en savoir plus sur AMD EPYC ...",
-      "url": "https://www.youtube.com/watch?v=XZDaI0YOaCM",
-      "source": "Cookie connecté",
-      "publishedAt": "2026-10-18T13:00:02Z",
+      "title": "C&#39;est quoi le machine learning ? La réponse en dessin | L&#39;IA en 90 sec et quelques",
+      "description": "C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...",
+      "url": "https://www.youtube.com/watch?v=mYdU6WlPmn8",
+      "source": "IACTOI - IA",
+      "publishedAt": "2026-10-29T15:16:06Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "XZDaI0YOaCM",
-      "thumbnail": "https://i.ytimg.com/vi/XZDaI0YOaCM/hqdefault.jpg"
+      "videoId": "mYdU6WlPmn8",
+      "thumbnail": "https://i.ytimg.com/vi/mYdU6WlPmn8/hqdefault.jpg"
     },
     {
-      "title": "Data Science Full Course 2026 | Data Science Course Free | Intellipaat",
-      "description": "Enroll for Data Science Course: https://intellipaat.com/data-scientist-course-training/ Book your Free ...",
-      "url": "https://www.youtube.com/watch?v=JPMjElMQQqk",
-      "source": "Intellipaat",
-      "publishedAt": "2026-11-26T17:34:11Z",
+      "title": "Machine Learning #1 Introducaion",
+      "description": "MACHINE LEARNING DE A À Z — FORMATION COMPLÈTE ET GRATUITE EN FRANÇAIS | ÉPISODE 1** Tu souhaites ...",
+      "url": "https://www.youtube.com/watch?v=-XbgqgnDQSo",
+      "source": "Eline Math",
+      "publishedAt": "2026-11-13T11:39:50Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "JPMjElMQQqk",
-      "thumbnail": "https://i.ytimg.com/vi/JPMjElMQQqk/hqdefault.jpg"
+      "videoId": "-XbgqgnDQSo",
+      "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
+    },
+    {
+      "title": "Apprendre SQL : ta première requête, pas à pas",
+      "description": "Apprendre SQL pas à pas : ta première requête SQL sur un vrai fichier de 724 645 lignes, dans un onglet de navigateur, sans rien ...",
+      "url": "https://www.youtube.com/watch?v=u7pk1GS7CIU",
+      "source": "Panda Data",
+      "publishedAt": "2026-11-29T19:54:29Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "u7pk1GS7CIU",
+      "thumbnail": "https://i.ytimg.com/vi/u7pk1GS7CIU/hqdefault.jpg"
     },
     {
       "title": "Data scientist : c&#39;est quoi, concrètement ?",
@@ -98,28 +110,16 @@
       "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
     },
     {
-      "title": "EDA en 9 étapes avec Python : la méthode complète expliquée (code inclus)",
-      "description": "Ne te perds plus jamais face à un nouveau jeu de données ! Voici la méthode EDA en 9 étapes, avec le code Python prêt à ...",
-      "url": "https://www.youtube.com/watch?v=2k2HuGf0qL4",
-      "source": "La Data en Français ",
-      "publishedAt": "2026-12-14T21:16:54Z",
+      "title": "Comment utiliser Ollama (IA locale gratuite)",
+      "description": "Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...",
+      "url": "https://www.youtube.com/watch?v=friDEWfA9E4",
+      "source": "Ludovic Nédélec",
+      "publishedAt": "2026-11-16T17:00:00Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "2k2HuGf0qL4",
-      "thumbnail": "https://i.ytimg.com/vi/2k2HuGf0qL4/hqdefault.jpg"
-    },
-    {
-      "title": "FORMATION IA COMPLÈTE pour Débutants (MOOC)",
-      "description": "Apprenez gratuitement toutes les bases de l'IA à partir de zéro avec cette formation IA (MOOC) de près de 7h. ⏬ Cliquez ...",
-      "url": "https://www.youtube.com/watch?v=mnFPSMwHleM",
-      "source": "Michel Kartner",
-      "publishedAt": "2026-10-18T12:30:05Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "mnFPSMwHleM",
-      "thumbnail": "https://i.ytimg.com/vi/mnFPSMwHleM/hqdefault.jpg"
+      "videoId": "friDEWfA9E4",
+      "thumbnail": "https://i.ytimg.com/vi/friDEWfA9E4/hqdefault.jpg"
     },
     {
       "title": "NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01",
