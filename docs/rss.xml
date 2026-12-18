@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Thu, 17 Dec 2026 14:57:13 -0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 14:47:56 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -37,6 +37,14 @@
             <source>Entrepreneur 3.0</source>
         </item>
         <item>
+            <title>Le piège des tokens en français ⚠️ #ia  #prompt</title>
+            <link>https://www.youtube.com/watch?v=P6ZS2gA00Go</link>
+            <description><![CDATA[Un modèle d'IA ne lit pas des mots, il lit des tokens : des morceaux de mots. Et tu paies au token. #IA #ChatGPT #Claude #Prompt ...]]></description>
+            <pubDate>Mon, 14 Dec 2026 10:39:19 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=P6ZS2gA00Go</guid>
+            <source>iapourtous</source>
+        </item>
+        <item>
             <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
             <link>https://www.youtube.com/watch?v=C0wcMnJXUSY</link>
             <description><![CDATA[Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...]]></description>
@@ -61,6 +69,14 @@
             <source>Eline Math</source>
         </item>
         <item>
+            <title>Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI</title>
+            <link>https://www.youtube.com/watch?v=xiaqfhKIEsg</link>
+            <description><![CDATA[Tables de faits et de dimensions, schéma en étoile, relations, cardinalité, sens du filtrage, table de dates, colonnes masquées et ...]]></description>
+            <pubDate>Thu, 26 Nov 2026 22:00:11 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=xiaqfhKIEsg</guid>
+            <source>Maths Maroc Pro</source>
+        </item>
+        <item>
             <title>Apprendre SQL : ta première requête, pas à pas</title>
             <link>https://www.youtube.com/watch?v=u7pk1GS7CIU</link>
             <description><![CDATA[Apprendre SQL pas à pas : ta première requête SQL sur un vrai fichier de 724 645 lignes, dans un onglet de navigateur, sans rien ...]]></description>
@@ -69,28 +85,12 @@
             <source>Panda Data</source>
         </item>
         <item>
-            <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
-            <link>https://www.youtube.com/watch?v=Tt9evTUerTs</link>
-            <description><![CDATA[Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données &amp; Modèles, épisode 1/12. Chiffres et sources ...]]></description>
-            <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
-            <source>metiers et ia</source>
-        </item>
-        <item>
-            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
-            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
-            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
-            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
-            <source>Oscar Aksanti</source>
-        </item>
-        <item>
-            <title>Comment utiliser Ollama (IA locale gratuite)</title>
-            <link>https://www.youtube.com/watch?v=friDEWfA9E4</link>
-            <description><![CDATA[Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...]]></description>
-            <pubDate>Mon, 16 Nov 2026 17:00:00 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=friDEWfA9E4</guid>
-            <source>Ludovic Nédélec</source>
+            <title>Créer sa propre IA en Python, pas à pas : le cours complet pour débutants (scikit-learn)</title>
+            <link>https://www.youtube.com/watch?v=Pl28YwBs4mQ</link>
+            <description><![CDATA[Créer sa propre intelligence artificielle qui analyse des données, pas à pas, en Python. Un cours pour débutants : on part de zéro ...]]></description>
+            <pubDate>Sat, 14 Nov 2026 14:03:44 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Pl28YwBs4mQ</guid>
+            <source>lioncode</source>
         </item>
         <item>
             <title>NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01</title>
@@ -99,14 +99,6 @@
             <pubDate>Thu, 10 Dec 2026 18:00:10 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=Utu6XysVY7s</guid>
             <source>Maths et Code</source>
-        </item>
-        <item>
-            <title>Filtrer une table avec Filter dans Power BI</title>
-            <link>https://www.youtube.com/watch?v=Tmz4jXuBGdI</link>
-            <description><![CDATA[Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...]]></description>
-            <pubDate>Sun, 18 Oct 2026 18:54:42 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tmz4jXuBGdI</guid>
-            <source>Devenir Expert Data</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -171,6 +163,14 @@
             <pubDate>Sun, 01 Nov 2026 16:30:28 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=pfDnucTFHPE</guid>
             <source>Statistical Models for Social Sciences</source>
+        </item>
+        <item>
+            <title>Comment Coder en Python Sans Rien Installer [utiliser Google Colab]</title>
+            <link>https://www.youtube.com/watch?v=7Hmx6FRMows</link>
+            <description><![CDATA[Comment débuter sur Google Colab et coder en Python sans rien installer sur son ordinateur ? Dans ce tutoriel complet pour ...]]></description>
+            <pubDate>Tue, 27 Oct 2026 16:15:31 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=7Hmx6FRMows</guid>
+            <source>Gab JPM</source>
         </item>
     </channel>
 </rss>

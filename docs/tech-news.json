@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-17T14:57:13.421393",
+  "lastUpdate": "2026-12-18T14:47:56.774888",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -38,6 +38,18 @@
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
     },
     {
+      "title": "Le piège des tokens en français ⚠️ #ia  #prompt",
+      "description": "Un modèle d'IA ne lit pas des mots, il lit des tokens : des morceaux de mots. Et tu paies au token. #IA #ChatGPT #Claude #Prompt ...",
+      "url": "https://www.youtube.com/watch?v=P6ZS2gA00Go",
+      "source": "iapourtous",
+      "publishedAt": "2026-12-14T10:39:19Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "P6ZS2gA00Go",
+      "thumbnail": "https://i.ytimg.com/vi/P6ZS2gA00Go/hqdefault.jpg"
+    },
+    {
       "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
       "description": "Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...",
       "url": "https://www.youtube.com/watch?v=C0wcMnJXUSY",
@@ -74,6 +86,18 @@
       "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
     },
     {
+      "title": "Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI",
+      "description": "Tables de faits et de dimensions, schéma en étoile, relations, cardinalité, sens du filtrage, table de dates, colonnes masquées et ...",
+      "url": "https://www.youtube.com/watch?v=xiaqfhKIEsg",
+      "source": "Maths Maroc Pro",
+      "publishedAt": "2026-11-26T22:00:11Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "xiaqfhKIEsg",
+      "thumbnail": "https://i.ytimg.com/vi/xiaqfhKIEsg/hqdefault.jpg"
+    },
+    {
       "title": "Apprendre SQL : ta première requête, pas à pas",
       "description": "Apprendre SQL pas à pas : ta première requête SQL sur un vrai fichier de 724 645 lignes, dans un onglet de navigateur, sans rien ...",
       "url": "https://www.youtube.com/watch?v=u7pk1GS7CIU",
@@ -86,40 +110,16 @@
       "thumbnail": "https://i.ytimg.com/vi/u7pk1GS7CIU/hqdefault.jpg"
     },
     {
-      "title": "Data scientist : c&#39;est quoi, concrètement ?",
-      "description": "Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données & Modèles, épisode 1/12. Chiffres et sources ...",
-      "url": "https://www.youtube.com/watch?v=Tt9evTUerTs",
-      "source": "metiers et ia",
-      "publishedAt": "2026-11-27T11:00:32Z",
+      "title": "Créer sa propre IA en Python, pas à pas : le cours complet pour débutants (scikit-learn)",
+      "description": "Créer sa propre intelligence artificielle qui analyse des données, pas à pas, en Python. Un cours pour débutants : on part de zéro ...",
+      "url": "https://www.youtube.com/watch?v=Pl28YwBs4mQ",
+      "source": "lioncode",
+      "publishedAt": "2026-11-14T14:03:44Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "Tt9evTUerTs",
-      "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
-    },
-    {
-      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
-      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
-      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
-      "source": "Oscar Aksanti",
-      "publishedAt": "2026-10-23T21:54:45Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "U91pdTu-pzQ",
-      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
-    },
-    {
-      "title": "Comment utiliser Ollama (IA locale gratuite)",
-      "description": "Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...",
-      "url": "https://www.youtube.com/watch?v=friDEWfA9E4",
-      "source": "Ludovic Nédélec",
-      "publishedAt": "2026-11-16T17:00:00Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "friDEWfA9E4",
-      "thumbnail": "https://i.ytimg.com/vi/friDEWfA9E4/hqdefault.jpg"
+      "videoId": "Pl28YwBs4mQ",
+      "thumbnail": "https://i.ytimg.com/vi/Pl28YwBs4mQ/hqdefault.jpg"
     },
     {
       "title": "NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01",
@@ -132,18 +132,6 @@
       "isYouTube": true,
       "videoId": "Utu6XysVY7s",
       "thumbnail": "https://i.ytimg.com/vi/Utu6XysVY7s/hqdefault.jpg"
-    },
-    {
-      "title": "Filtrer une table avec Filter dans Power BI",
-      "description": "Série Power BI - Vidéo 18 : la fonction FILTER en DAX dans Power BI Dans cette vidéo de formation, nous allons découvrir ...",
-      "url": "https://www.youtube.com/watch?v=Tmz4jXuBGdI",
-      "source": "Devenir Expert Data",
-      "publishedAt": "2026-10-18T18:54:42Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Tmz4jXuBGdI",
-      "thumbnail": "https://i.ytimg.com/vi/Tmz4jXuBGdI/hqdefault.jpg"
     },
     {
       "title": "Les bases de SQL — Leçon 1: Votre première requête SQL",
@@ -240,6 +228,18 @@
       "isYouTube": true,
       "videoId": "pfDnucTFHPE",
       "thumbnail": "https://i.ytimg.com/vi/pfDnucTFHPE/hqdefault.jpg"
+    },
+    {
+      "title": "Comment Coder en Python Sans Rien Installer [utiliser Google Colab]",
+      "description": "Comment débuter sur Google Colab et coder en Python sans rien installer sur son ordinateur ? Dans ce tutoriel complet pour ...",
+      "url": "https://www.youtube.com/watch?v=7Hmx6FRMows",
+      "source": "Gab JPM",
+      "publishedAt": "2026-10-27T16:15:31Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "7Hmx6FRMows",
+      "thumbnail": "https://i.ytimg.com/vi/7Hmx6FRMows/hqdefault.jpg"
     }
   ]
 }
