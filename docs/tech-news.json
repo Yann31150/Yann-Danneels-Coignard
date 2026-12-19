@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18T14:47:56.774888",
+  "lastUpdate": "2026-12-19T13:56:08.410440",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -38,16 +38,28 @@
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
     },
     {
-      "title": "Le piège des tokens en français ⚠️ #ia  #prompt",
-      "description": "Un modèle d'IA ne lit pas des mots, il lit des tokens : des morceaux de mots. Et tu paies au token. #IA #ChatGPT #Claude #Prompt ...",
-      "url": "https://www.youtube.com/watch?v=P6ZS2gA00Go",
-      "source": "iapourtous",
-      "publishedAt": "2026-12-14T10:39:19Z",
+      "title": "Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant",
+      "description": "Avant d'entraîner un modèle de Machine Learning, il faut préparer ses données. Dans cette vidéo, on apprend à distinguer les ...",
+      "url": "https://www.youtube.com/watch?v=eGlpnxTg5jk",
+      "source": "OpenMind Academy",
+      "publishedAt": "2026-12-06T20:19:27Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "P6ZS2gA00Go",
-      "thumbnail": "https://i.ytimg.com/vi/P6ZS2gA00Go/hqdefault.jpg"
+      "videoId": "eGlpnxTg5jk",
+      "thumbnail": "https://i.ytimg.com/vi/eGlpnxTg5jk/hqdefault.jpg"
+    },
+    {
+      "title": "Il a empoché « plus d’argent qu’il n’y a d’étoiles dans l’univers » : GPT-6.3 Astra pulvérise un test de référence de l’IA et lui ôte tout intérêt",
+      "description": "GPT-6.2 puis GPT-6.3 Astra ont exploité une faille de Vending-Bench 2, le test d'Andon Labs où une IA gère un distributeur automatique. Leurs scores, absurdes, ont conduit le laboratoire à retirer le ...",
+      "url": "https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html",
+      "source": "Numerama",
+      "publishedAt": "2026-12-18T12:45:00Z",
+      "category": "ai",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
     },
     {
       "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
@@ -62,76 +74,52 @@
       "thumbnail": "https://i.ytimg.com/vi/C0wcMnJXUSY/hqdefault.jpg"
     },
     {
-      "title": "C&#39;est quoi le machine learning ? La réponse en dessin | L&#39;IA en 90 sec et quelques",
-      "description": "C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...",
-      "url": "https://www.youtube.com/watch?v=mYdU6WlPmn8",
-      "source": "IACTOI - IA",
-      "publishedAt": "2026-10-29T15:16:06Z",
+      "title": "Du jour au lendemain, l’Apple Watch devient plus intéressante grâce à ChatGPT, Muse et Claude",
+      "description": "L'Apple Watch pourrait devenir encore plus intéressante à l'ère des agents IA autonomes.",
+      "url": "https://www.presse-citron.net/du-jour-au-lendemain-lapple-watch-devient-plus-interessante-grace-a-chatgpt-muse-et-claude/",
+      "source": "Presse-citron",
+      "publishedAt": "2026-12-18T12:30:00Z",
+      "category": "ai",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "SQL, Python, Git : l&#39;ORDRE pour devenir data analyst",
+      "description": "AI MONEY MAKER — la data et l'IA au service de ta carrière « Un data analyst, c'est SQL. Après vient Python, et après vient Git.",
+      "url": "https://www.youtube.com/watch?v=pynCiXGZcuU",
+      "source": "DatascienceMLopsClub",
+      "publishedAt": "2026-11-30T15:02:59Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "mYdU6WlPmn8",
-      "thumbnail": "https://i.ytimg.com/vi/mYdU6WlPmn8/hqdefault.jpg"
+      "videoId": "pynCiXGZcuU",
+      "thumbnail": "https://i.ytimg.com/vi/pynCiXGZcuU/hqdefault.jpg"
     },
     {
-      "title": "Machine Learning #1 Introducaion",
-      "description": "MACHINE LEARNING DE A À Z — FORMATION COMPLÈTE ET GRATUITE EN FRANÇAIS | ÉPISODE 1** Tu souhaites ...",
-      "url": "https://www.youtube.com/watch?v=-XbgqgnDQSo",
-      "source": "Eline Math",
-      "publishedAt": "2026-11-13T11:39:50Z",
+      "title": "Comment connecter Power BI à KoboToolbox en temps réel (Guide complet)",
+      "description": "Découvrez dans ce tutoriel pas à pas comment connecter facilement vos formulaires KoboToolbox directement à Power BI pour ...",
+      "url": "https://www.youtube.com/watch?v=mrfA51Qb0dU",
+      "source": "Oscar Aksanti",
+      "publishedAt": "2026-10-24T05:08:26Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "-XbgqgnDQSo",
-      "thumbnail": "https://i.ytimg.com/vi/-XbgqgnDQSo/hqdefault.jpg"
+      "videoId": "mrfA51Qb0dU",
+      "thumbnail": "https://i.ytimg.com/vi/mrfA51Qb0dU/hqdefault.jpg"
     },
     {
-      "title": "Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI",
-      "description": "Tables de faits et de dimensions, schéma en étoile, relations, cardinalité, sens du filtrage, table de dates, colonnes masquées et ...",
-      "url": "https://www.youtube.com/watch?v=xiaqfhKIEsg",
-      "source": "Maths Maroc Pro",
-      "publishedAt": "2026-11-26T22:00:11Z",
+      "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+      "description": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes ...",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+      "source": "Lemondeinformatique.fr",
+      "publishedAt": "2026-12-18T12:03:45Z",
       "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "xiaqfhKIEsg",
-      "thumbnail": "https://i.ytimg.com/vi/xiaqfhKIEsg/hqdefault.jpg"
-    },
-    {
-      "title": "Apprendre SQL : ta première requête, pas à pas",
-      "description": "Apprendre SQL pas à pas : ta première requête SQL sur un vrai fichier de 724 645 lignes, dans un onglet de navigateur, sans rien ...",
-      "url": "https://www.youtube.com/watch?v=u7pk1GS7CIU",
-      "source": "Panda Data",
-      "publishedAt": "2026-11-29T19:54:29Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "u7pk1GS7CIU",
-      "thumbnail": "https://i.ytimg.com/vi/u7pk1GS7CIU/hqdefault.jpg"
-    },
-    {
-      "title": "Créer sa propre IA en Python, pas à pas : le cours complet pour débutants (scikit-learn)",
-      "description": "Créer sa propre intelligence artificielle qui analyse des données, pas à pas, en Python. Un cours pour débutants : on part de zéro ...",
-      "url": "https://www.youtube.com/watch?v=Pl28YwBs4mQ",
-      "source": "lioncode",
-      "publishedAt": "2026-11-14T14:03:44Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Pl28YwBs4mQ",
-      "thumbnail": "https://i.ytimg.com/vi/Pl28YwBs4mQ/hqdefault.jpg"
-    },
-    {
-      "title": "NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01",
-      "description": "NumPy : les tableaux — Module 3 (Bibliothèques de science des données), vidéo 3.01 du cours complet de programmation et de ...",
-      "url": "https://www.youtube.com/watch?v=Utu6XysVY7s",
-      "source": "Maths et Code",
-      "publishedAt": "2026-12-10T18:00:10Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "Utu6XysVY7s",
-      "thumbnail": "https://i.ytimg.com/vi/Utu6XysVY7s/hqdefault.jpg"
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
     },
     {
       "title": "Les bases de SQL — Leçon 1: Votre première requête SQL",
@@ -170,18 +158,6 @@
       "thumbnail": "https://i.ytimg.com/vi/mxXyviELh0s/hqdefault.jpg"
     },
     {
-      "title": "COURS 1 : LES BASES DE SQLITE 3",
-      "description": "SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...",
-      "url": "https://www.youtube.com/watch?v=sOQjzP7u6sM",
-      "source": "python Lite Fr",
-      "publishedAt": "2026-11-01T11:21:05Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "sOQjzP7u6sM",
-      "thumbnail": "https://i.ytimg.com/vi/sOQjzP7u6sM/hqdefault.jpg"
-    },
-    {
       "title": "CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥",
       "description": "Testez votre niveau sur PowerBI et recevez des ressources exclusives ...",
       "url": "https://www.youtube.com/watch?v=xBBe42pkYEI",
@@ -192,6 +168,18 @@
       "isYouTube": true,
       "videoId": "xBBe42pkYEI",
       "thumbnail": "https://i.ytimg.com/vi/xBBe42pkYEI/hqdefault.jpg"
+    },
+    {
+      "title": "« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic propose jusqu’à 100 millions de dollars pour les vérifier",
+      "description": "En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financ...",
+      "url": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
+      "source": "Numerama",
+      "publishedAt": "2026-12-18T10:15:59Z",
+      "category": "data",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
     },
     {
       "title": "SQL pour débutants : comprends ta première requête SELECT | Partie 1",
@@ -218,28 +206,100 @@
       "thumbnail": "https://i.ytimg.com/vi/ReY_m8MUks0/hqdefault.jpg"
     },
     {
-      "title": "MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !",
-      "description": "MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...",
-      "url": "https://www.youtube.com/watch?v=pfDnucTFHPE",
-      "source": "Statistical Models for Social Sciences",
-      "publishedAt": "2026-11-01T16:30:28Z",
+      "title": "Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾",
+      "description": "Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !",
+      "url": "https://www.youtube.com/watch?v=F7X0rCwCOiA",
+      "source": "informatique, technologie, autocad ...",
+      "publishedAt": "2026-11-03T08:51:34Z",
       "category": "data",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "pfDnucTFHPE",
-      "thumbnail": "https://i.ytimg.com/vi/pfDnucTFHPE/hqdefault.jpg"
+      "videoId": "F7X0rCwCOiA",
+      "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
     },
     {
-      "title": "Comment Coder en Python Sans Rien Installer [utiliser Google Colab]",
-      "description": "Comment débuter sur Google Colab et coder en Python sans rien installer sur son ordinateur ? Dans ce tutoriel complet pour ...",
-      "url": "https://www.youtube.com/watch?v=7Hmx6FRMows",
-      "source": "Gab JPM",
-      "publishedAt": "2026-10-27T16:15:31Z",
+      "title": "L'IA a détecté des erreurs ou des fraudes potentielles dans des centaines d'articles scientifiques, dont celui d'un lauréat du prix Nobel qui aurait présenté des chiffres aléatoires comme des données réelles",
+      "description": "L'IA a détecté des erreurs ou des fraudes potentielles dans des centaines d'articles scientifiques, dont celui d'un lauréat du prix Nobel qui aurait présenté des chiffres aléatoires comme des données ...",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390228/L-IA-a-detecte-des-erreurs-ou-des-fraudes-potentielles-dans-des-centaines-d-articles-scientifiques-dont-celui-d-un-laureat-du-prix-Nobel-qui-aurait-presente-des-chiffres-aleatoires-comme-des-donnees-reelles/",
+      "source": "Developpez.com",
+      "publishedAt": "2026-12-17T12:53:00Z",
       "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "7Hmx6FRMows",
-      "thumbnail": "https://i.ytimg.com/vi/7Hmx6FRMows/hqdefault.jpg"
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementale",
+      "description": "Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementaleC'est ce qui ressort de la récente analyse de ...",
+      "url": "https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/",
+      "source": "Developpez.com",
+      "publishedAt": "2026-12-18T07:34:00Z",
+      "category": "data",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "La start-up française spécialisée dans l'IA Mistral présente ses modèles 5 Nano et Flash, plus performants et 1/11 à 2/5 plus petits que ses précédents modèles phares, Nano tournant sur un seul GPU",
+      "description": "La start-up française spécialisée dans l'IA Mistral présente ses modèles 5 Nano et Flash, plus performants et 1/11 à 2/5 plus petits que ses précédents modèles phares, Nano tournant sur un seul GPUMis...",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390273/La-start-up-francaise-specialisee-dans-l-IA-Mistral-presente-ses-modeles-5-Nano-et-Flash-plus-performants-et-1-11-a-2-5-plus-petits-que-ses-precedents-modeles-phares-Nano-tournant-sur-un-seul-GPU/",
+      "source": "Developpez.com",
+      "publishedAt": "2026-12-18T13:34:00Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "En Afrique, des chauves-souris sont prélevées pour des collections scientifiques : des années plus tard, une IA y débusque 16 coronavirus différents",
+      "description": "En passant au crible des milliers d’échantillons de chauves-souris grâce à l’intelligence artificielle, des chercheurs ont découvert 16 coronavirus, dont un proche du SARS-CoV-2, prélevé en Afrique pl...",
+      "url": "https://www.futura-sciences.com/sante/actualites/coronavirus-afrique-chauves-souris-sont-prelevees-collections-scientifiques-annees-plus-tard-ia-y-debusque-16-coronavirus-differents-140236/",
+      "source": "Futura",
+      "publishedAt": "2026-12-17T12:33:39Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
+      "description": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe ...",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+      "source": "Lemondeinformatique.fr",
+      "publishedAt": "2026-12-18T13:00:00Z",
+      "category": "innovation",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Adobe cède aux réfractaires à l'IA générative avec Photoshop et Lightroom",
+      "description": "Adobe déploie une option permettant de désactiver l'ensemble des fonctions d'IA générative dans Photoshop et Lightroom. Une mise à jour pour répondre à des inquiétudes de créatifs et d'artistes.",
+      "url": "https://www.generation-nt.com/actualites/adobe-photoshop-lightroom-ia-generative-desactiver-2086301",
+      "source": "Génération NT",
+      "publishedAt": "2026-12-17T11:30:01Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Marchés publics : la part de l'IA a triplé en trois ans, mais l'achat public apprend encore",
+      "description": "59 consultations publiques sur l'IA au BOAMP en 2026, contre 23 en 2023. Mais la commande publique achète d'abord du conseil et de la formation.",
+      "url": "https://www.journaldunet.com/intelligence-artificielle/1560529-marches-publics-la-part-de-l-ia-a-triple-en-trois-ans-mais-l-achat-public-apprend-encore/",
+      "source": "JDN",
+      "publishedAt": "2026-12-17T17:00:02Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
     }
   ]
 }
