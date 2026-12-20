@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Sat, 19 Dec 2026 13:56:08 -0000</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:10:55 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -45,14 +45,6 @@
             <source>OpenMind Academy</source>
         </item>
         <item>
-            <title>Il a empoché « plus d’argent qu’il n’y a d’étoiles dans l’univers » : GPT-6.3 Astra pulvérise un test de référence de l’IA et lui ôte tout intérêt</title>
-            <link>https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html</link>
-            <description><![CDATA[GPT-6.2 puis GPT-6.3 Astra ont exploité une faille de Vending-Bench 2, le test d'Andon Labs où une IA gère un distributeur automatique. Leurs scores, absurdes, ont conduit le laboratoire à retirer le ...]]></description>
-            <pubDate>Fri, 18 Dec 2026 12:45:00 -0000</pubDate>
-            <guid isPermaLink="true">https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html</guid>
-            <source>Numerama</source>
-        </item>
-        <item>
             <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
             <link>https://www.youtube.com/watch?v=C0wcMnJXUSY</link>
             <description><![CDATA[Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...]]></description>
@@ -61,36 +53,44 @@
             <source>SkillHub Ai</source>
         </item>
         <item>
-            <title>Du jour au lendemain, l’Apple Watch devient plus intéressante grâce à ChatGPT, Muse et Claude</title>
-            <link>https://www.presse-citron.net/du-jour-au-lendemain-lapple-watch-devient-plus-interessante-grace-a-chatgpt-muse-et-claude/</link>
-            <description><![CDATA[L'Apple Watch pourrait devenir encore plus intéressante à l'ère des agents IA autonomes.]]></description>
-            <pubDate>Fri, 18 Dec 2026 12:30:00 -0000</pubDate>
-            <guid isPermaLink="true">https://www.presse-citron.net/du-jour-au-lendemain-lapple-watch-devient-plus-interessante-grace-a-chatgpt-muse-et-claude/</guid>
-            <source>Presse-citron</source>
+            <title>Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue "Claude Conjectures" repose sur des preuves, mais n'a pas encore été testé</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/</link>
+            <description><![CDATA[Anthropic a publié « Claude Conjectures », un catalogue ouvert qui regroupe plusieurs centaines de découvertes biologiques non confirmées, mises au jour par des équipes dagents d'intelligence artific...]]></description>
+            <pubDate>Sat, 19 Dec 2026 00:43:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
-            <title>SQL, Python, Git : l&amp;#39;ORDRE pour devenir data analyst</title>
-            <link>https://www.youtube.com/watch?v=pynCiXGZcuU</link>
-            <description><![CDATA[AI MONEY MAKER — la data et l'IA au service de ta carrière « Un data analyst, c'est SQL. Après vient Python, et après vient Git.]]></description>
-            <pubDate>Mon, 30 Nov 2026 15:02:59 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=pynCiXGZcuU</guid>
-            <source>DatascienceMLopsClub</source>
+            <title>Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI</title>
+            <link>https://www.youtube.com/watch?v=xiaqfhKIEsg</link>
+            <description><![CDATA[Tables de faits et de dimensions, schéma en étoile, relations, cardinalité, sens du filtrage, table de dates, colonnes masquées et ...]]></description>
+            <pubDate>Thu, 26 Nov 2026 22:00:11 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=xiaqfhKIEsg</guid>
+            <source>Maths Maroc Pro</source>
         </item>
         <item>
-            <title>Comment connecter Power BI à KoboToolbox en temps réel (Guide complet)</title>
-            <link>https://www.youtube.com/watch?v=mrfA51Qb0dU</link>
-            <description><![CDATA[Découvrez dans ce tutoriel pas à pas comment connecter facilement vos formulaires KoboToolbox directement à Power BI pour ...]]></description>
-            <pubDate>Sat, 24 Oct 2026 05:08:26 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=mrfA51Qb0dU</guid>
+            <title>Analyse de données avec Python pour débutants, semaine 1 : les bases de Python | Cours gratuit</title>
+            <link>https://www.youtube.com/watch?v=koCaw3-bsDs</link>
+            <description><![CDATA[Analyse de données avec Python, un cours gratuit pour débutants. Semaine 1 : les bases de Python, sans avoir jamais ...]]></description>
+            <pubDate>Sat, 19 Dec 2026 19:47:53 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=koCaw3-bsDs</guid>
+            <source>Hard Skills Lab</source>
+        </item>
+        <item>
+            <title>Data scientist : c&amp;#39;est quoi, concrètement ?</title>
+            <link>https://www.youtube.com/watch?v=Tt9evTUerTs</link>
+            <description><![CDATA[Données, modèle, décision : le métier expliqué avec un vrai calcul. Série Données &amp; Modèles, épisode 1/12. Chiffres et sources ...]]></description>
+            <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
+            <source>metiers et ia</source>
+        </item>
+        <item>
+            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
+            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
+            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
+            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
             <source>Oscar Aksanti</source>
-        </item>
-        <item>
-            <title>Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC</title>
-            <link>https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc</link>
-            <description><![CDATA[Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes ...]]></description>
-            <pubDate>Fri, 18 Dec 2026 12:03:45 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc</guid>
-            <source>Lemondeinformatique.fr</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -109,14 +109,6 @@
             <source>Morpheus Formation | Excel, Power BI, Data</source>
         </item>
         <item>
-            <title>Les 4 Types d&amp;#39;Analyse de Données en Python Avec Projets</title>
-            <link>https://www.youtube.com/watch?v=mxXyviELh0s</link>
-            <description><![CDATA[Découvrez les 4 types d'analyse de données en Python à travers des projets concrets et pratiques ! De l'analyse descriptive à ...]]></description>
-            <pubDate>Fri, 30 Oct 2026 00:15:20 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=mxXyviELh0s</guid>
-            <source>RifOudka</source>
-        </item>
-        <item>
             <title>CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥</title>
             <link>https://www.youtube.com/watch?v=xBBe42pkYEI</link>
             <description><![CDATA[Testez votre niveau sur PowerBI et recevez des ressources exclusives ...]]></description>
@@ -125,12 +117,12 @@
             <source>Morpheus Formation | Excel, Power BI, Data</source>
         </item>
         <item>
-            <title>« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic propose jusqu’à 100 millions de dollars pour les vérifier</title>
-            <link>https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html</link>
-            <description><![CDATA[En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financ...]]></description>
-            <pubDate>Fri, 18 Dec 2026 10:15:59 -0000</pubDate>
-            <guid isPermaLink="true">https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html</guid>
-            <source>Numerama</source>
+            <title>MATPLOTLIB  avec Python | Apprenez à créer des graphiques professionnels pour l&amp;#39;analyse de données</title>
+            <link>https://www.youtube.com/watch?v=JnQmSzfF49U</link>
+            <description><![CDATA[FORMATION PYTHON POUR L'ANALYSE DE DONNÉES | MATPLOTLIB Dans cette vidéo, découvrez Matplotlib, une ...]]></description>
+            <pubDate>Sat, 28 Nov 2026 20:20:25 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=JnQmSzfF49U</guid>
+            <source>Ceemtic Analytics</source>
         </item>
         <item>
             <title>SQL pour débutants : comprends ta première requête SELECT | Partie 1</title>
@@ -157,12 +149,20 @@
             <source>informatique, technologie, autocad ...</source>
         </item>
         <item>
-            <title>L'IA a détecté des erreurs ou des fraudes potentielles dans des centaines d'articles scientifiques, dont celui d'un lauréat du prix Nobel qui aurait présenté des chiffres aléatoires comme des données réelles</title>
-            <link>https://intelligence-artificielle.developpez.com/actu/390228/L-IA-a-detecte-des-erreurs-ou-des-fraudes-potentielles-dans-des-centaines-d-articles-scientifiques-dont-celui-d-un-laureat-du-prix-Nobel-qui-aurait-presente-des-chiffres-aleatoires-comme-des-donnees-reelles/</link>
-            <description><![CDATA[L'IA a détecté des erreurs ou des fraudes potentielles dans des centaines d'articles scientifiques, dont celui d'un lauréat du prix Nobel qui aurait présenté des chiffres aléatoires comme des données ...]]></description>
-            <pubDate>Thu, 17 Dec 2026 12:53:00 -0000</pubDate>
-            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390228/L-IA-a-detecte-des-erreurs-ou-des-fraudes-potentielles-dans-des-centaines-d-articles-scientifiques-dont-celui-d-un-laureat-du-prix-Nobel-qui-aurait-presente-des-chiffres-aleatoires-comme-des-donnees-reelles/</guid>
-            <source>Developpez.com</source>
+            <title>Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat</title>
+            <link>https://www.youtube.com/watch?v=17QTEAxncaE</link>
+            <description><![CDATA[Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...]]></description>
+            <pubDate>Thu, 26 Nov 2026 12:30:30 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=17QTEAxncaE</guid>
+            <source>Intellipaat</source>
+        </item>
+        <item>
+            <title>SpaceX veut construire un mur de six étages pour réduire le bruit de ses turbines</title>
+            <link>https://www.journaldugeek.com/2026/12/19/spacex-veut-construire-un-mur-de-six-etages-pour-reduire-le-bruit-de-ses-turbines/</link>
+            <description><![CDATA[Dans le sud des États-Unis, les voisins d’une centrale électrique qui alimente les centres de données de SpaceX se plaignent depuis plus d’un an du bruit de ses turbines à gaz. L’entreprise d’Elon Mus...]]></description>
+            <pubDate>Sat, 19 Dec 2026 13:02:23 -0000</pubDate>
+            <guid isPermaLink="true">https://www.journaldugeek.com/2026/12/19/spacex-veut-construire-un-mur-de-six-etages-pour-reduire-le-bruit-de-ses-turbines/</guid>
+            <source>Journal du geek</source>
         </item>
         <item>
             <title>Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementale</title>
