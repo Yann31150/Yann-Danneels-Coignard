@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Sun, 20 Dec 2026 14:10:55 -0000</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 17:42:39 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -21,20 +21,20 @@
             <source>tpdemain - La chaine</source>
         </item>
         <item>
-            <title>Vidéo LONGUE avec l&amp;#39;IA : le tuto complet GRATUIT (ChatGPT + Google)</title>
-            <link>https://www.youtube.com/watch?v=-3fftN_kmfY</link>
-            <description><![CDATA[Le prompt complet du script et le tableau des quotas gratuits que j'ai mesurés ...]]></description>
-            <pubDate>Sat, 05 Dec 2026 11:00:40 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=-3fftN_kmfY</guid>
-            <source>Grégory Beyrouti</source>
-        </item>
-        <item>
             <title>Power BI &amp;amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français</title>
             <link>https://www.youtube.com/watch?v=c1HvPzunIug</link>
             <description><![CDATA[Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...]]></description>
             <pubDate>Fri, 06 Nov 2026 07:08:51 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=c1HvPzunIug</guid>
             <source>Entrepreneur 3.0</source>
+        </item>
+        <item>
+            <title>Guerre en Ukraine : comment la Russie détourne ChatGPT et les réseaux sociaux pour recruter des soldats étrangers</title>
+            <link>https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/</link>
+            <description><![CDATA[Les plateformes Anthropic, OpenAI et Meta se sont aperçues que leurs services avaient été utilisés par une société russe à des fins de recrutement militaire. L'essentiel des processus n'auraient toute...]]></description>
+            <pubDate>Sun, 20 Dec 2026 16:34:40 -0000</pubDate>
+            <guid isPermaLink="true">https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/</guid>
+            <source>L'Express</source>
         </item>
         <item>
             <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
@@ -53,12 +53,20 @@
             <source>SkillHub Ai</source>
         </item>
         <item>
-            <title>Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue "Claude Conjectures" repose sur des preuves, mais n'a pas encore été testé</title>
-            <link>https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/</link>
-            <description><![CDATA[Anthropic a publié « Claude Conjectures », un catalogue ouvert qui regroupe plusieurs centaines de découvertes biologiques non confirmées, mises au jour par des équipes dagents d'intelligence artific...]]></description>
-            <pubDate>Sat, 19 Dec 2026 00:43:00 -0000</pubDate>
-            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/</guid>
-            <source>Developpez.com</source>
+            <title>C&amp;#39;est quoi le SQL ? | SQL, simplement #1</title>
+            <link>https://www.youtube.com/watch?v=QUQlcUQk5EM</link>
+            <description><![CDATA[Le SQL, c'est juste parler à un bibliothécaire. Une base de données, c'est une immense bibliothèque. Le SQL, c'est la phrase que ...]]></description>
+            <pubDate>Tue, 17 Nov 2026 21:02:59 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=QUQlcUQk5EM</guid>
+            <source>datasimplement</source>
+        </item>
+        <item>
+            <title>OPINION. « 450.000 agents publics non remplacés : avec l’IA, un objectif déjà caduc » : Par Xavier Schällebaum, enseignant en IA et gestion des crises</title>
+            <link>https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises</link>
+            <description><![CDATA[De l’hôpital à l’école, de la gendarmerie au fisc, l’intelligence artificielle est déjà à l’œuvre dans le service public. Selon cet expert de l’intelligence artificielle, elle rend largement atteignab...]]></description>
+            <pubDate>Sat, 19 Dec 2026 21:39:22 -0000</pubDate>
+            <guid isPermaLink="true">https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises</guid>
+            <source>La Tribune.fr</source>
         </item>
         <item>
             <title>Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI</title>
@@ -85,28 +93,12 @@
             <source>metiers et ia</source>
         </item>
         <item>
-            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
-            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
-            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
-            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
-            <source>Oscar Aksanti</source>
-        </item>
-        <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
             <link>https://www.youtube.com/watch?v=0NqAvWPGLgk</link>
             <description><![CDATA[Les bases de SQL, leçon 1: Votre première requête SQL. Dans cette leçon : • Base de données, table, ligne et colonne • Ouvrir la ...]]></description>
             <pubDate>Fri, 27 Nov 2026 12:38:16 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=0NqAvWPGLgk</guid>
             <source>BitByStep Français</source>
-        </item>
-        <item>
-            <title>Power BI : automatisez vos données avec Power Query ! #5/5</title>
-            <link>https://www.youtube.com/watch?v=zLnR5aZNlog</link>
-            <description><![CDATA[Testez votre niveau sur PowerBI et recevez des ressources exclusives ...]]></description>
-            <pubDate>Thu, 22 Oct 2026 09:00:30 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=zLnR5aZNlog</guid>
-            <source>Morpheus Formation | Excel, Power BI, Data</source>
         </item>
         <item>
             <title>CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥</title>
@@ -141,36 +133,47 @@
             <source>Le Decodeur</source>
         </item>
         <item>
-            <title>Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾</title>
-            <link>https://www.youtube.com/watch?v=F7X0rCwCOiA</link>
-            <description><![CDATA[Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !]]></description>
-            <pubDate>Tue, 03 Nov 2026 08:51:34 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=F7X0rCwCOiA</guid>
-            <source>informatique, technologie, autocad ...</source>
-        </item>
-        <item>
-            <title>Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat</title>
-            <link>https://www.youtube.com/watch?v=17QTEAxncaE</link>
-            <description><![CDATA[Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 12:30:30 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=17QTEAxncaE</guid>
-            <source>Intellipaat</source>
-        </item>
-        <item>
-            <title>SpaceX veut construire un mur de six étages pour réduire le bruit de ses turbines</title>
-            <link>https://www.journaldugeek.com/2026/12/19/spacex-veut-construire-un-mur-de-six-etages-pour-reduire-le-bruit-de-ses-turbines/</link>
-            <description><![CDATA[Dans le sud des États-Unis, les voisins d’une centrale électrique qui alimente les centres de données de SpaceX se plaignent depuis plus d’un an du bruit de ses turbines à gaz. L’entreprise d’Elon Mus...]]></description>
-            <pubDate>Sat, 19 Dec 2026 13:02:23 -0000</pubDate>
-            <guid isPermaLink="true">https://www.journaldugeek.com/2026/12/19/spacex-veut-construire-un-mur-de-six-etages-pour-reduire-le-bruit-de-ses-turbines/</guid>
+            <title>Une IA découvre des données inventées dans 500 études scientifiques, dont une d’un prix Nobel</title>
+            <link>https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/</link>
+            <description><![CDATA[Une start-up américaine a analysé les données de plus d'un million d'articles scientifiques et en a signalé 500 dont les mesures correspondent à des nombres générés au hasard par un ordinateur. Parmi ...]]></description>
+            <pubDate>Sun, 20 Dec 2026 10:05:07 -0000</pubDate>
+            <guid isPermaLink="true">https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/</guid>
             <source>Journal du geek</source>
         </item>
         <item>
-            <title>Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementale</title>
-            <link>https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/</link>
-            <description><![CDATA[Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementaleC'est ce qui ressort de la récente analyse de ...]]></description>
-            <pubDate>Fri, 18 Dec 2026 07:34:00 -0000</pubDate>
-            <guid isPermaLink="true">https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/</guid>
-            <source>Developpez.com</source>
+            <title>DAX pour débutants : mesures, colonnes calculées et contexte de filtre | Formation Power BI</title>
+            <link>https://www.youtube.com/watch?v=iy85kzcpUzk</link>
+            <description><![CDATA[Le langage DAX, colonnes calculées et mesures, SUM, COUNTROWS, DISTINCTCOUNT, AVERAGE, DIVIDE, RELATED, les ...]]></description>
+            <pubDate>Fri, 27 Nov 2026 10:00:10 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=iy85kzcpUzk</guid>
+            <source>Maths Maroc Pro</source>
+        </item>
+        <item>
+            <title>SQL en pratique — Leçon 1: Du tableur à la base : la normalisation</title>
+            <link>https://www.youtube.com/watch?v=BGKndi4r1fA</link>
+            <description><![CDATA[SQL en pratique, leçon 1: Du tableur à la base : la normalisation. Dans cette leçon : • Une seule grande table, comme dans un ...]]></description>
+            <pubDate>Wed, 16 Dec 2026 01:59:01 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=BGKndi4r1fA</guid>
+            <source>BitByStep Français</source>
+        </item>
+        <item>
+            <title>Avec le projet Vellum, Meta détruit des millions de livres papier pour entraîner ses modèles</title>
+            <link>https://www.generation-nt.com/actualites/meta-vellum-intelligence-artificielle-entrainement-livre-destruction-2086124</link>
+            <description><![CDATA[Face à la pénurie de données propres et aux menaces de sanctions judiciaires, les géants de la tech passent du pillage numérique au pilonnage industriel d'ouvrages physiques.]]></description>
+            <pubDate>Sat, 19 Dec 2026 18:30:01 -0000</pubDate>
+            <guid isPermaLink="true">https://www.generation-nt.com/actualites/meta-vellum-intelligence-artificielle-entrainement-livre-destruction-2086124</guid>
+            <source>Génération NT</source>
+        </item>
+        <item>
+            <title>France - NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE LEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA</title>
+            <link>https://www.camer.be/camerounais-du-monde/diaspora/france-noel-des-enfants-balengou-une-magnifique-lecon-de-transmission-culturelle-au-coeur-de-la-diaspora</link>
+            <description><![CDATA[FRANCE – PANTIN : LE NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE
+LEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA
+
+BIEN AU-DELÀ DE LA TRADITIONNELLE DISTRI...]]></description>
+            <pubDate>Sun, 20 Dec 2026 08:25:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.camer.be/camerounais-du-monde/diaspora/france-noel-des-enfants-balengou-une-magnifique-lecon-de-transmission-culturelle-au-coeur-de-la-diaspora</guid>
+            <source>Camer.be</source>
         </item>
     </channel>
 </rss>

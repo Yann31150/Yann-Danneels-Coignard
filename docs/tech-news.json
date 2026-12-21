@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20T14:10:55.227686",
+  "lastUpdate": "2026-12-21T17:42:39.987073",
   "articles": [
     {
       "title": "La révolution de l&#39;IA. Machine et Deep Learning",
@@ -14,18 +14,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
     },
     {
-      "title": "Vidéo LONGUE avec l&#39;IA : le tuto complet GRATUIT (ChatGPT + Google)",
-      "description": "Le prompt complet du script et le tableau des quotas gratuits que j'ai mesurés ...",
-      "url": "https://www.youtube.com/watch?v=-3fftN_kmfY",
-      "source": "Grégory Beyrouti",
-      "publishedAt": "2026-12-05T11:00:40Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "-3fftN_kmfY",
-      "thumbnail": "https://i.ytimg.com/vi/-3fftN_kmfY/hqdefault.jpg"
-    },
-    {
       "title": "Power BI &amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français",
       "description": "Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...",
       "url": "https://www.youtube.com/watch?v=c1HvPzunIug",
@@ -36,6 +24,18 @@
       "isYouTube": true,
       "videoId": "c1HvPzunIug",
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
+    },
+    {
+      "title": "Guerre en Ukraine : comment la Russie détourne ChatGPT et les réseaux sociaux pour recruter des soldats étrangers",
+      "description": "Les plateformes Anthropic, OpenAI et Meta se sont aperçues que leurs services avaient été utilisés par une société russe à des fins de recrutement militaire. L'essentiel des processus n'auraient toute...",
+      "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/",
+      "source": "L'Express",
+      "publishedAt": "2026-12-20T16:34:40Z",
+      "category": "ai",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
     },
     {
       "title": "Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant",
@@ -62,11 +62,23 @@
       "thumbnail": "https://i.ytimg.com/vi/C0wcMnJXUSY/hqdefault.jpg"
     },
     {
-      "title": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas encore été testé",
-      "description": "Anthropic a publié « Claude Conjectures », un catalogue ouvert qui regroupe plusieurs centaines de découvertes biologiques non confirmées, mises au jour par des équipes dagents d'intelligence artific...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-19T00:43:00Z",
+      "title": "C&#39;est quoi le SQL ? | SQL, simplement #1",
+      "description": "Le SQL, c'est juste parler à un bibliothécaire. Une base de données, c'est une immense bibliothèque. Le SQL, c'est la phrase que ...",
+      "url": "https://www.youtube.com/watch?v=QUQlcUQk5EM",
+      "source": "datasimplement",
+      "publishedAt": "2026-11-17T21:02:59Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "QUQlcUQk5EM",
+      "thumbnail": "https://i.ytimg.com/vi/QUQlcUQk5EM/hqdefault.jpg"
+    },
+    {
+      "title": "OPINION. « 450.000 agents publics non remplacés : avec l’IA, un objectif déjà caduc » : Par Xavier Schällebaum, enseignant en IA et gestion des crises",
+      "description": "De l’hôpital à l’école, de la gendarmerie au fisc, l’intelligence artificielle est déjà à l’œuvre dans le service public. Selon cet expert de l’intelligence artificielle, elle rend largement atteignab...",
+      "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises",
+      "source": "La Tribune.fr",
+      "publishedAt": "2026-12-19T21:39:22Z",
       "category": "ai",
       "hasVideo": false,
       "isYouTube": false,
@@ -110,18 +122,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
     },
     {
-      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
-      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
-      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
-      "source": "Oscar Aksanti",
-      "publishedAt": "2026-10-23T21:54:45Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "U91pdTu-pzQ",
-      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
-    },
-    {
       "title": "Les bases de SQL — Leçon 1: Votre première requête SQL",
       "description": "Les bases de SQL, leçon 1: Votre première requête SQL. Dans cette leçon : • Base de données, table, ligne et colonne • Ouvrir la ...",
       "url": "https://www.youtube.com/watch?v=0NqAvWPGLgk",
@@ -132,18 +132,6 @@
       "isYouTube": true,
       "videoId": "0NqAvWPGLgk",
       "thumbnail": "https://i.ytimg.com/vi/0NqAvWPGLgk/hqdefault.jpg"
-    },
-    {
-      "title": "Power BI : automatisez vos données avec Power Query ! #5/5",
-      "description": "Testez votre niveau sur PowerBI et recevez des ressources exclusives ...",
-      "url": "https://www.youtube.com/watch?v=zLnR5aZNlog",
-      "source": "Morpheus Formation | Excel, Power BI, Data",
-      "publishedAt": "2026-10-22T09:00:30Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "zLnR5aZNlog",
-      "thumbnail": "https://i.ytimg.com/vi/zLnR5aZNlog/hqdefault.jpg"
     },
     {
       "title": "CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥",
@@ -194,35 +182,11 @@
       "thumbnail": "https://i.ytimg.com/vi/ReY_m8MUks0/hqdefault.jpg"
     },
     {
-      "title": "Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾",
-      "description": "Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !",
-      "url": "https://www.youtube.com/watch?v=F7X0rCwCOiA",
-      "source": "informatique, technologie, autocad ...",
-      "publishedAt": "2026-11-03T08:51:34Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "F7X0rCwCOiA",
-      "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
-    },
-    {
-      "title": "Data Science Full Course 2026–27 | Learn Data Science in 9 Hours | Intellipaat",
-      "description": "Book your Free Masterclass: https://forms.gle/g5tExa7e54xpYZW97 Enroll for Data Science Course: ...",
-      "url": "https://www.youtube.com/watch?v=17QTEAxncaE",
-      "source": "Intellipaat",
-      "publishedAt": "2026-11-26T12:30:30Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "17QTEAxncaE",
-      "thumbnail": "https://i.ytimg.com/vi/17QTEAxncaE/hqdefault.jpg"
-    },
-    {
-      "title": "SpaceX veut construire un mur de six étages pour réduire le bruit de ses turbines",
-      "description": "Dans le sud des États-Unis, les voisins d’une centrale électrique qui alimente les centres de données de SpaceX se plaignent depuis plus d’un an du bruit de ses turbines à gaz. L’entreprise d’Elon Mus...",
-      "url": "https://www.journaldugeek.com/2026/12/19/spacex-veut-construire-un-mur-de-six-etages-pour-reduire-le-bruit-de-ses-turbines/",
+      "title": "Une IA découvre des données inventées dans 500 études scientifiques, dont une d’un prix Nobel",
+      "description": "Une start-up américaine a analysé les données de plus d'un million d'articles scientifiques et en a signalé 500 dont les mesures correspondent à des nombres générés au hasard par un ordinateur. Parmi ...",
+      "url": "https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/",
       "source": "Journal du geek",
-      "publishedAt": "2026-12-19T13:02:23Z",
+      "publishedAt": "2026-12-20T10:05:07Z",
       "category": "data",
       "hasVideo": false,
       "isYouTube": false,
@@ -230,11 +194,35 @@
       "thumbnail": ""
     },
     {
-      "title": "Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementale",
-      "description": "Les centres de données américains en projet devraient polluer davantage que l'ensemble du Canada, selon les estimations d'une association environnementaleC'est ce qui ressort de la récente analyse de ...",
-      "url": "https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-18T07:34:00Z",
+      "title": "DAX pour débutants : mesures, colonnes calculées et contexte de filtre | Formation Power BI",
+      "description": "Le langage DAX, colonnes calculées et mesures, SUM, COUNTROWS, DISTINCTCOUNT, AVERAGE, DIVIDE, RELATED, les ...",
+      "url": "https://www.youtube.com/watch?v=iy85kzcpUzk",
+      "source": "Maths Maroc Pro",
+      "publishedAt": "2026-11-27T10:00:10Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "iy85kzcpUzk",
+      "thumbnail": "https://i.ytimg.com/vi/iy85kzcpUzk/hqdefault.jpg"
+    },
+    {
+      "title": "SQL en pratique — Leçon 1: Du tableur à la base : la normalisation",
+      "description": "SQL en pratique, leçon 1: Du tableur à la base : la normalisation. Dans cette leçon : • Une seule grande table, comme dans un ...",
+      "url": "https://www.youtube.com/watch?v=BGKndi4r1fA",
+      "source": "BitByStep Français",
+      "publishedAt": "2026-12-16T01:59:01Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "BGKndi4r1fA",
+      "thumbnail": "https://i.ytimg.com/vi/BGKndi4r1fA/hqdefault.jpg"
+    },
+    {
+      "title": "Avec le projet Vellum, Meta détruit des millions de livres papier pour entraîner ses modèles",
+      "description": "Face à la pénurie de données propres et aux menaces de sanctions judiciaires, les géants de la tech passent du pillage numérique au pilonnage industriel d'ouvrages physiques.",
+      "url": "https://www.generation-nt.com/actualites/meta-vellum-intelligence-artificielle-entrainement-livre-destruction-2086124",
+      "source": "Génération NT",
+      "publishedAt": "2026-12-19T18:30:01Z",
       "category": "data",
       "hasVideo": false,
       "isYouTube": false,
@@ -242,47 +230,23 @@
       "thumbnail": ""
     },
     {
-      "title": "VRAI OU FAUX. La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
-      "description": "Des vidéos virales mettent en lumière les nouvelles capacités du modèle GPT-6.3 Astra d'OpenAI. Si ces démonstrations impressionnent, les experts en cybersécurité appellent à relativiser les risques.",
-      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html",
-      "source": "Franceinfo.fr",
-      "publishedAt": "2026-12-19T13:42:48Z",
-      "category": "tech",
+      "title": "France - NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE LEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA",
+      "description": "FRANCE – PANTIN : LE NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE\nLEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA\n\nBIEN AU-DELÀ DE LA TRADITIONNELLE DISTRI...",
+      "url": "https://www.camer.be/camerounais-du-monde/diaspora/france-noel-des-enfants-balengou-une-magnifique-lecon-de-transmission-culturelle-au-coeur-de-la-diaspora",
+      "source": "Camer.be",
+      "publishedAt": "2026-12-20T08:25:00Z",
+      "category": "data",
       "hasVideo": false,
       "isYouTube": false,
       "videoId": "",
       "thumbnail": ""
     },
     {
-      "title": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
-      "description": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise améric...",
-      "url": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
-      "source": "Numerama",
-      "publishedAt": "2026-12-19T11:00:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Vingt ans après le coup de boule de Zidane, l'IA confirme les mots exacts prononcé par Materazzi",
-      "description": "Grâce à l'intelligence artificielle, un outil de lecture sur les lèvres a décypté l'échange tendu entre Zidane et Materazzi en finale de la Coupe du monde 2006. Une analyse qui éclaire un peu plus sur...",
-      "url": "https://rmcsport.bfmtv.com/football/zinedine-zidane/vingt-ans-apres-le-coup-de-boule-de-zidane-l-ia-confirme-les-mots-exacts-prononce-par-materazzi_AV-202612190213.html",
-      "source": "BFMTV",
-      "publishedAt": "2026-12-19T11:31:51Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "À l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle",
-      "description": "Les escrocs utilisent des logos connus pour vendre des articles qui n’existent pas ou dont les performances moindres",
-      "url": "https://www.20minutes.fr/high-tech/by-the-web/4271084-20261219-approche-noel-gare-fausses-pubs-jouets-generees-intelligence-artificielle",
-      "source": "20 Minutes",
-      "publishedAt": "2026-12-19T10:32:59Z",
+      "title": "Une intelligence artificielle prédit un supraconducteur inédit parmi 185 000 cristaux",
+      "description": "Un modèle prédictif développé par l'université Cornell a guidé avec succès la synthèse d'un matériau supraconducteur totalement inédit à l'université de Princeton. L'écart entre la température calculé...",
+      "url": "https://www.generation-nt.com/actualites/intelligence-artificielle-materiau-supraconducteur-screening-2086392",
+      "source": "Génération NT",
+      "publishedAt": "2026-12-20T16:35:01Z",
       "category": "tech",
       "hasVideo": false,
       "isYouTube": false,
@@ -295,6 +259,42 @@
       "url": "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
       "source": "Developpez.com",
       "publishedAt": "2026-12-19T11:53:00Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Timothée Chalamet sort du script du « SNL » pour aborder un sujet qui lui tient visiblement à cœur",
+      "description": "En toute fin d’émission, qu’il présentait pour l’occasion, l’acteur à l’affiche de « Dune 3 » a évoqué l’intelligence artificielle et ses « garde-fous » nécessaires.",
+      "url": "https://www.huffingtonpost.fr/divertissement/article/timothee-chalamet-sort-du-script-du-snl-pour-aborder-un-sujet-qui-lui-tient-visiblement-a-c-ur_376268.html",
+      "source": "Le HuffPost",
+      "publishedAt": "2026-12-20T14:20:04Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Apple dit préparer la prochaine génération d’agents IA pour Siri AI",
+      "description": "Apple travaille sur une nouvelle génération d’agents IA capables de raisonner et d’accomplir des tâches directement sur iPhone, Mac et les autres produits. C’est…\nLire la suite…\nFacebook · X · iAddict...",
+      "url": "https://iphoneaddict.fr/post/news-441518-apple-dit-preparer-prochaine-generation-dagents-ia-siri-ai",
+      "source": "Iphoneaddict.fr",
+      "publishedAt": "2026-12-20T06:08:45Z",
+      "category": "tech",
+      "hasVideo": false,
+      "isYouTube": false,
+      "videoId": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Sans l’open source, personne ne peut rivaliser avec les États-Unis dans l’IA",
+      "description": "Pendant trois ans, la guerre de l'IA s'est jouée sur les performances. En 2026, le vrai sujet a changé : derrière la bataille entre modèles fermés et poids ouverts, on décide désormais qui tient l'int...",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372323_sans-lopen-source-personne-ne-peut-rivaliser-avec-les-etats-unis-dans-lia",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-20T10:15:51Z",
       "category": "tech",
       "hasVideo": false,
       "isYouTube": false,
