@@ -5,21 +5,13 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Mon, 21 Dec 2026 17:42:39 -0000</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 15:40:19 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
             <title>Actualités Tech, IA et Data</title>
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
-        <item>
-            <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
-            <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
-            <description><![CDATA[Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...]]></description>
-            <pubDate>Thu, 19 Nov 2026 09:19:03 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=pnC7CRD4WyY</guid>
-            <source>tpdemain - La chaine</source>
-        </item>
         <item>
             <title>Power BI &amp;amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français</title>
             <link>https://www.youtube.com/watch?v=c1HvPzunIug</link>
@@ -29,12 +21,12 @@
             <source>Entrepreneur 3.0</source>
         </item>
         <item>
-            <title>Guerre en Ukraine : comment la Russie détourne ChatGPT et les réseaux sociaux pour recruter des soldats étrangers</title>
-            <link>https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/</link>
-            <description><![CDATA[Les plateformes Anthropic, OpenAI et Meta se sont aperçues que leurs services avaient été utilisés par une société russe à des fins de recrutement militaire. L'essentiel des processus n'auraient toute...]]></description>
-            <pubDate>Sun, 20 Dec 2026 16:34:40 -0000</pubDate>
-            <guid isPermaLink="true">https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/</guid>
-            <source>L'Express</source>
+            <title>Le piège des tokens en français ⚠️ #ia  #prompt</title>
+            <link>https://www.youtube.com/watch?v=P6ZS2gA00Go</link>
+            <description><![CDATA[Un modèle d'IA ne lit pas des mots, il lit des tokens : des morceaux de mots. Et tu paies au token. #IA #ChatGPT #Claude #Prompt ...]]></description>
+            <pubDate>Mon, 14 Dec 2026 10:39:19 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=P6ZS2gA00Go</guid>
+            <source>iapourtous</source>
         </item>
         <item>
             <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
@@ -45,28 +37,12 @@
             <source>OpenMind Academy</source>
         </item>
         <item>
-            <title>C&amp;#39;est quoi le machine learning ? Expliqué simplement</title>
-            <link>https://www.youtube.com/watch?v=C0wcMnJXUSY</link>
-            <description><![CDATA[Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...]]></description>
-            <pubDate>Tue, 27 Oct 2026 20:02:31 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=C0wcMnJXUSY</guid>
-            <source>SkillHub Ai</source>
-        </item>
-        <item>
-            <title>C&amp;#39;est quoi le SQL ? | SQL, simplement #1</title>
-            <link>https://www.youtube.com/watch?v=QUQlcUQk5EM</link>
-            <description><![CDATA[Le SQL, c'est juste parler à un bibliothécaire. Une base de données, c'est une immense bibliothèque. Le SQL, c'est la phrase que ...]]></description>
-            <pubDate>Tue, 17 Nov 2026 21:02:59 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=QUQlcUQk5EM</guid>
-            <source>datasimplement</source>
-        </item>
-        <item>
-            <title>OPINION. « 450.000 agents publics non remplacés : avec l’IA, un objectif déjà caduc » : Par Xavier Schällebaum, enseignant en IA et gestion des crises</title>
-            <link>https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises</link>
-            <description><![CDATA[De l’hôpital à l’école, de la gendarmerie au fisc, l’intelligence artificielle est déjà à l’œuvre dans le service public. Selon cet expert de l’intelligence artificielle, elle rend largement atteignab...]]></description>
-            <pubDate>Sat, 19 Dec 2026 21:39:22 -0000</pubDate>
-            <guid isPermaLink="true">https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises</guid>
-            <source>La Tribune.fr</source>
+            <title>C&amp;#39;est quoi le machine learning ? La réponse en dessin | L&amp;#39;IA en 90 sec et quelques</title>
+            <link>https://www.youtube.com/watch?v=mYdU6WlPmn8</link>
+            <description><![CDATA[C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...]]></description>
+            <pubDate>Thu, 29 Oct 2026 15:16:06 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=mYdU6WlPmn8</guid>
+            <source>IACTOI - IA</source>
         </item>
         <item>
             <title>Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI</title>
@@ -91,6 +67,38 @@
             <pubDate>Fri, 27 Nov 2026 11:00:32 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=Tt9evTUerTs</guid>
             <source>metiers et ia</source>
+        </item>
+        <item>
+            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
+            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
+            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
+            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
+            <source>Oscar Aksanti</source>
+        </item>
+        <item>
+            <title>Comment utiliser Ollama (IA locale gratuite)</title>
+            <link>https://www.youtube.com/watch?v=friDEWfA9E4</link>
+            <description><![CDATA[Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...]]></description>
+            <pubDate>Mon, 16 Nov 2026 17:00:00 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=friDEWfA9E4</guid>
+            <source>Ludovic Nédélec</source>
+        </item>
+        <item>
+            <title>EDA en 9 étapes avec Python : la méthode complète expliquée (code inclus)</title>
+            <link>https://www.youtube.com/watch?v=2k2HuGf0qL4</link>
+            <description><![CDATA[Ne te perds plus jamais face à un nouveau jeu de données ! Voici la méthode EDA en 9 étapes, avec le code Python prêt à ...]]></description>
+            <pubDate>Mon, 14 Dec 2026 21:16:54 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=2k2HuGf0qL4</guid>
+            <source>La Data en Français </source>
+        </item>
+        <item>
+            <title>Pandas : Series et DataFrame (read_csv, head, describe) | Science des données 3.04</title>
+            <link>https://www.youtube.com/watch?v=Dgs09YjeFoI</link>
+            <description><![CDATA[Pandas : Series et DataFrame — Module 3 (Bibliothèques de science des données), vidéo 3.04 du cours complet de ...]]></description>
+            <pubDate>Sun, 13 Dec 2026 18:00:08 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=Dgs09YjeFoI</guid>
+            <source>Maths et Code</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -133,12 +141,12 @@
             <source>Le Decodeur</source>
         </item>
         <item>
-            <title>Une IA découvre des données inventées dans 500 études scientifiques, dont une d’un prix Nobel</title>
-            <link>https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/</link>
-            <description><![CDATA[Une start-up américaine a analysé les données de plus d'un million d'articles scientifiques et en a signalé 500 dont les mesures correspondent à des nombres générés au hasard par un ordinateur. Parmi ...]]></description>
-            <pubDate>Sun, 20 Dec 2026 10:05:07 -0000</pubDate>
-            <guid isPermaLink="true">https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/</guid>
-            <source>Journal du geek</source>
+            <title>Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾</title>
+            <link>https://www.youtube.com/watch?v=F7X0rCwCOiA</link>
+            <description><![CDATA[Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !]]></description>
+            <pubDate>Tue, 03 Nov 2026 08:51:34 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=F7X0rCwCOiA</guid>
+            <source>informatique, technologie, autocad ...</source>
         </item>
         <item>
             <title>DAX pour débutants : mesures, colonnes calculées et contexte de filtre | Formation Power BI</title>
@@ -157,23 +165,12 @@
             <source>BitByStep Français</source>
         </item>
         <item>
-            <title>Avec le projet Vellum, Meta détruit des millions de livres papier pour entraîner ses modèles</title>
-            <link>https://www.generation-nt.com/actualites/meta-vellum-intelligence-artificielle-entrainement-livre-destruction-2086124</link>
-            <description><![CDATA[Face à la pénurie de données propres et aux menaces de sanctions judiciaires, les géants de la tech passent du pillage numérique au pilonnage industriel d'ouvrages physiques.]]></description>
-            <pubDate>Sat, 19 Dec 2026 18:30:01 -0000</pubDate>
-            <guid isPermaLink="true">https://www.generation-nt.com/actualites/meta-vellum-intelligence-artificielle-entrainement-livre-destruction-2086124</guid>
-            <source>Génération NT</source>
-        </item>
-        <item>
-            <title>France - NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE LEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA</title>
-            <link>https://www.camer.be/camerounais-du-monde/diaspora/france-noel-des-enfants-balengou-une-magnifique-lecon-de-transmission-culturelle-au-coeur-de-la-diaspora</link>
-            <description><![CDATA[FRANCE – PANTIN : LE NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE
-LEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA
-
-BIEN AU-DELÀ DE LA TRADITIONNELLE DISTRI...]]></description>
-            <pubDate>Sun, 20 Dec 2026 08:25:00 -0000</pubDate>
-            <guid isPermaLink="true">https://www.camer.be/camerounais-du-monde/diaspora/france-noel-des-enfants-balengou-une-magnifique-lecon-de-transmission-culturelle-au-coeur-de-la-diaspora</guid>
-            <source>Camer.be</source>
+            <title>Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?</title>
+            <link>https://www.youtube.com/watch?v=aR81ELiQ7iw</link>
+            <description><![CDATA[]]></description>
+            <pubDate>Thu, 12 Nov 2026 11:45:07 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=aR81ELiQ7iw</guid>
+            <source>Thotis</source>
         </item>
     </channel>
 </rss>

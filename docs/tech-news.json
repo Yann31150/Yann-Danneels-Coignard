@@ -1,18 +1,6 @@
 {
-  "lastUpdate": "2026-12-21T17:42:39.987073",
+  "lastUpdate": "2026-12-22T15:40:19.511485",
   "articles": [
-    {
-      "title": "La révolution de l&#39;IA. Machine et Deep Learning",
-      "description": "Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...",
-      "url": "https://www.youtube.com/watch?v=pnC7CRD4WyY",
-      "source": "tpdemain - La chaine",
-      "publishedAt": "2026-11-19T09:19:03Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "pnC7CRD4WyY",
-      "thumbnail": "https://i.ytimg.com/vi/pnC7CRD4WyY/hqdefault.jpg"
-    },
     {
       "title": "Power BI &amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français",
       "description": "Vous souhaitez apprendre Power BI et Power Query pour nettoyer, transformer et préparer des données professionnelles avant ...",
@@ -26,16 +14,16 @@
       "thumbnail": "https://i.ytimg.com/vi/c1HvPzunIug/hqdefault.jpg"
     },
     {
-      "title": "Guerre en Ukraine : comment la Russie détourne ChatGPT et les réseaux sociaux pour recruter des soldats étrangers",
-      "description": "Les plateformes Anthropic, OpenAI et Meta se sont aperçues que leurs services avaient été utilisés par une société russe à des fins de recrutement militaire. L'essentiel des processus n'auraient toute...",
-      "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/",
-      "source": "L'Express",
-      "publishedAt": "2026-12-20T16:34:40Z",
+      "title": "Le piège des tokens en français ⚠️ #ia  #prompt",
+      "description": "Un modèle d'IA ne lit pas des mots, il lit des tokens : des morceaux de mots. Et tu paies au token. #IA #ChatGPT #Claude #Prompt ...",
+      "url": "https://www.youtube.com/watch?v=P6ZS2gA00Go",
+      "source": "iapourtous",
+      "publishedAt": "2026-12-14T10:39:19Z",
       "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "P6ZS2gA00Go",
+      "thumbnail": "https://i.ytimg.com/vi/P6ZS2gA00Go/hqdefault.jpg"
     },
     {
       "title": "Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant",
@@ -50,40 +38,16 @@
       "thumbnail": "https://i.ytimg.com/vi/eGlpnxTg5jk/hqdefault.jpg"
     },
     {
-      "title": "C&#39;est quoi le machine learning ? Expliqué simplement",
-      "description": "Le machine learning (apprentissage automatique) expliqué simplement : l'informatique classique suit des règles écrites à la main, ...",
-      "url": "https://www.youtube.com/watch?v=C0wcMnJXUSY",
-      "source": "SkillHub Ai",
-      "publishedAt": "2026-10-27T20:02:31Z",
+      "title": "C&#39;est quoi le machine learning ? La réponse en dessin | L&#39;IA en 90 sec et quelques",
+      "description": "C'est quoi, le machine learning ? Une branche de l'IA où un programme apprend à repérer des régularités dans les données, ...",
+      "url": "https://www.youtube.com/watch?v=mYdU6WlPmn8",
+      "source": "IACTOI - IA",
+      "publishedAt": "2026-10-29T15:16:06Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "C0wcMnJXUSY",
-      "thumbnail": "https://i.ytimg.com/vi/C0wcMnJXUSY/hqdefault.jpg"
-    },
-    {
-      "title": "C&#39;est quoi le SQL ? | SQL, simplement #1",
-      "description": "Le SQL, c'est juste parler à un bibliothécaire. Une base de données, c'est une immense bibliothèque. Le SQL, c'est la phrase que ...",
-      "url": "https://www.youtube.com/watch?v=QUQlcUQk5EM",
-      "source": "datasimplement",
-      "publishedAt": "2026-11-17T21:02:59Z",
-      "category": "ai",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "QUQlcUQk5EM",
-      "thumbnail": "https://i.ytimg.com/vi/QUQlcUQk5EM/hqdefault.jpg"
-    },
-    {
-      "title": "OPINION. « 450.000 agents publics non remplacés : avec l’IA, un objectif déjà caduc » : Par Xavier Schällebaum, enseignant en IA et gestion des crises",
-      "description": "De l’hôpital à l’école, de la gendarmerie au fisc, l’intelligence artificielle est déjà à l’œuvre dans le service public. Selon cet expert de l’intelligence artificielle, elle rend largement atteignab...",
-      "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises",
-      "source": "La Tribune.fr",
-      "publishedAt": "2026-12-19T21:39:22Z",
-      "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "videoId": "mYdU6WlPmn8",
+      "thumbnail": "https://i.ytimg.com/vi/mYdU6WlPmn8/hqdefault.jpg"
     },
     {
       "title": "Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI",
@@ -120,6 +84,54 @@
       "isYouTube": true,
       "videoId": "Tt9evTUerTs",
       "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
+    },
+    {
+      "title": "Formation Power BI Boosté par l&#39;IA - Leçon 1/3",
+      "description": "Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...",
+      "url": "https://www.youtube.com/watch?v=U91pdTu-pzQ",
+      "source": "Oscar Aksanti",
+      "publishedAt": "2026-10-23T21:54:45Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "U91pdTu-pzQ",
+      "thumbnail": "https://i.ytimg.com/vi/U91pdTu-pzQ/hqdefault.jpg"
+    },
+    {
+      "title": "Comment utiliser Ollama (IA locale gratuite)",
+      "description": "Le guide gratuit : protéger ses données en utilisant l'IA https://www.aelabsolution.com/go/ollama-ia-locale-ressource Tester ...",
+      "url": "https://www.youtube.com/watch?v=friDEWfA9E4",
+      "source": "Ludovic Nédélec",
+      "publishedAt": "2026-11-16T17:00:00Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "friDEWfA9E4",
+      "thumbnail": "https://i.ytimg.com/vi/friDEWfA9E4/hqdefault.jpg"
+    },
+    {
+      "title": "EDA en 9 étapes avec Python : la méthode complète expliquée (code inclus)",
+      "description": "Ne te perds plus jamais face à un nouveau jeu de données ! Voici la méthode EDA en 9 étapes, avec le code Python prêt à ...",
+      "url": "https://www.youtube.com/watch?v=2k2HuGf0qL4",
+      "source": "La Data en Français ",
+      "publishedAt": "2026-12-14T21:16:54Z",
+      "category": "ai",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "2k2HuGf0qL4",
+      "thumbnail": "https://i.ytimg.com/vi/2k2HuGf0qL4/hqdefault.jpg"
+    },
+    {
+      "title": "Pandas : Series et DataFrame (read_csv, head, describe) | Science des données 3.04",
+      "description": "Pandas : Series et DataFrame — Module 3 (Bibliothèques de science des données), vidéo 3.04 du cours complet de ...",
+      "url": "https://www.youtube.com/watch?v=Dgs09YjeFoI",
+      "source": "Maths et Code",
+      "publishedAt": "2026-12-13T18:00:08Z",
+      "category": "data",
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "Dgs09YjeFoI",
+      "thumbnail": "https://i.ytimg.com/vi/Dgs09YjeFoI/hqdefault.jpg"
     },
     {
       "title": "Les bases de SQL — Leçon 1: Votre première requête SQL",
@@ -182,16 +194,16 @@
       "thumbnail": "https://i.ytimg.com/vi/ReY_m8MUks0/hqdefault.jpg"
     },
     {
-      "title": "Une IA découvre des données inventées dans 500 études scientifiques, dont une d’un prix Nobel",
-      "description": "Une start-up américaine a analysé les données de plus d'un million d'articles scientifiques et en a signalé 500 dont les mesures correspondent à des nombres générés au hasard par un ordinateur. Parmi ...",
-      "url": "https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/",
-      "source": "Journal du geek",
-      "publishedAt": "2026-12-20T10:05:07Z",
+      "title": "Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾",
+      "description": "Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !",
+      "url": "https://www.youtube.com/watch?v=F7X0rCwCOiA",
+      "source": "informatique, technologie, autocad ...",
+      "publishedAt": "2026-11-03T08:51:34Z",
       "category": "data",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "F7X0rCwCOiA",
+      "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
     },
     {
       "title": "DAX pour débutants : mesures, colonnes calculées et contexte de filtre | Formation Power BI",
@@ -218,88 +230,16 @@
       "thumbnail": "https://i.ytimg.com/vi/BGKndi4r1fA/hqdefault.jpg"
     },
     {
-      "title": "Avec le projet Vellum, Meta détruit des millions de livres papier pour entraîner ses modèles",
-      "description": "Face à la pénurie de données propres et aux menaces de sanctions judiciaires, les géants de la tech passent du pillage numérique au pilonnage industriel d'ouvrages physiques.",
-      "url": "https://www.generation-nt.com/actualites/meta-vellum-intelligence-artificielle-entrainement-livre-destruction-2086124",
-      "source": "Génération NT",
-      "publishedAt": "2026-12-19T18:30:01Z",
+      "title": "Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=aR81ELiQ7iw",
+      "source": "Thotis",
+      "publishedAt": "2026-11-12T11:45:07Z",
       "category": "data",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "France - NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE LEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA",
-      "description": "FRANCE – PANTIN : LE NOËL DES ENFANTS BALENGOU, UNE MAGNIFIQUE\nLEÇON DE TRANSMISSION CULTURELLE AU CŒUR DE LA DIASPORA\n\nBIEN AU-DELÀ DE LA TRADITIONNELLE DISTRI...",
-      "url": "https://www.camer.be/camerounais-du-monde/diaspora/france-noel-des-enfants-balengou-une-magnifique-lecon-de-transmission-culturelle-au-coeur-de-la-diaspora",
-      "source": "Camer.be",
-      "publishedAt": "2026-12-20T08:25:00Z",
-      "category": "data",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Une intelligence artificielle prédit un supraconducteur inédit parmi 185 000 cristaux",
-      "description": "Un modèle prédictif développé par l'université Cornell a guidé avec succès la synthèse d'un matériau supraconducteur totalement inédit à l'université de Princeton. L'écart entre la température calculé...",
-      "url": "https://www.generation-nt.com/actualites/intelligence-artificielle-materiau-supraconducteur-screening-2086392",
-      "source": "Génération NT",
-      "publishedAt": "2026-12-20T16:35:01Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Quels sont selon vous les métiers d'avenir ? Des internautes ironisent en citant des métiers absurdes de l'ère de l'intelligence artificielle comme « psychologue pour serveurs en surchauffe »",
-      "description": "La question se pose en particulier pour les travailleurs de la filière informatique sur un forum (developpez.com) qui leur est réservé. En effet, au terme de lannée qui tire à son terme, les publicat...",
-      "url": "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-19T11:53:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Timothée Chalamet sort du script du « SNL » pour aborder un sujet qui lui tient visiblement à cœur",
-      "description": "En toute fin d’émission, qu’il présentait pour l’occasion, l’acteur à l’affiche de « Dune 3 » a évoqué l’intelligence artificielle et ses « garde-fous » nécessaires.",
-      "url": "https://www.huffingtonpost.fr/divertissement/article/timothee-chalamet-sort-du-script-du-snl-pour-aborder-un-sujet-qui-lui-tient-visiblement-a-c-ur_376268.html",
-      "source": "Le HuffPost",
-      "publishedAt": "2026-12-20T14:20:04Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Apple dit préparer la prochaine génération d’agents IA pour Siri AI",
-      "description": "Apple travaille sur une nouvelle génération d’agents IA capables de raisonner et d’accomplir des tâches directement sur iPhone, Mac et les autres produits. C’est…\nLire la suite…\nFacebook · X · iAddict...",
-      "url": "https://iphoneaddict.fr/post/news-441518-apple-dit-preparer-prochaine-generation-dagents-ia-siri-ai",
-      "source": "Iphoneaddict.fr",
-      "publishedAt": "2026-12-20T06:08:45Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Sans l’open source, personne ne peut rivaliser avec les États-Unis dans l’IA",
-      "description": "Pendant trois ans, la guerre de l'IA s'est jouée sur les performances. En 2026, le vrai sujet a changé : derrière la bataille entre modèles fermés et poids ouverts, on décide désormais qui tient l'int...",
-      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372323_sans-lopen-source-personne-ne-peut-rivaliser-avec-les-etats-unis-dans-lia",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-20T10:15:51Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "aR81ELiQ7iw",
+      "thumbnail": "https://i.ytimg.com/vi/aR81ELiQ7iw/hqdefault.jpg"
     }
   ]
 }
