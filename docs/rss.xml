@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Tue, 22 Dec 2026 15:40:19 -0000</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 15:37:32 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -19,14 +19,6 @@
             <pubDate>Fri, 06 Nov 2026 07:08:51 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=c1HvPzunIug</guid>
             <source>Entrepreneur 3.0</source>
-        </item>
-        <item>
-            <title>Le piège des tokens en français ⚠️ #ia  #prompt</title>
-            <link>https://www.youtube.com/watch?v=P6ZS2gA00Go</link>
-            <description><![CDATA[Un modèle d'IA ne lit pas des mots, il lit des tokens : des morceaux de mots. Et tu paies au token. #IA #ChatGPT #Claude #Prompt ...]]></description>
-            <pubDate>Mon, 14 Dec 2026 10:39:19 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=P6ZS2gA00Go</guid>
-            <source>iapourtous</source>
         </item>
         <item>
             <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
@@ -43,6 +35,14 @@
             <pubDate>Thu, 29 Oct 2026 15:16:06 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=mYdU6WlPmn8</guid>
             <source>IACTOI - IA</source>
+        </item>
+        <item>
+            <title>Analyser vos données avec Power BI : du fichier au rapport interactif · Leçon d&amp;#39;essai</title>
+            <link>https://www.youtube.com/watch?v=2r4C50BczCE</link>
+            <description><![CDATA[https://www.yuzutrace.com/fr/power-bi-course Vous recevez des fichiers chaque mois et refaites le rapport à la main ? Le cours ...]]></description>
+            <pubDate>Tue, 08 Dec 2026 04:53:24 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=2r4C50BczCE</guid>
+            <source>YuzuTrace</source>
         </item>
         <item>
             <title>Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI</title>
@@ -69,12 +69,12 @@
             <source>metiers et ia</source>
         </item>
         <item>
-            <title>Formation Power BI Boosté par l&amp;#39;IA - Leçon 1/3</title>
-            <link>https://www.youtube.com/watch?v=U91pdTu-pzQ</link>
-            <description><![CDATA[Accédez à la plateforme ici : https://datalendo.com Pour toute question et/ou préoccupation, rejoignez le groupe de discussion ici ...]]></description>
-            <pubDate>Fri, 23 Oct 2026 21:54:45 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=U91pdTu-pzQ</guid>
-            <source>Oscar Aksanti</source>
+            <title>JàngCode arrive bientôt : apprenez Python, la data et l&amp;#39;IA en français 🚀</title>
+            <link>https://www.youtube.com/watch?v=HWtST74-_S8</link>
+            <description><![CDATA[Envie d'apprendre à coder ? JàngCode arrive bientôt ! Des cours en français, pas à pas et à votre rythme, même si vous débutez.]]></description>
+            <pubDate>Wed, 23 Dec 2026 13:50:25 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=HWtST74-_S8</guid>
+            <source>JàngCode</source>
         </item>
         <item>
             <title>Comment utiliser Ollama (IA locale gratuite)</title>
@@ -91,14 +91,6 @@
             <pubDate>Mon, 14 Dec 2026 21:16:54 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=2k2HuGf0qL4</guid>
             <source>La Data en Français </source>
-        </item>
-        <item>
-            <title>Pandas : Series et DataFrame (read_csv, head, describe) | Science des données 3.04</title>
-            <link>https://www.youtube.com/watch?v=Dgs09YjeFoI</link>
-            <description><![CDATA[Pandas : Series et DataFrame — Module 3 (Bibliothèques de science des données), vidéo 3.04 du cours complet de ...]]></description>
-            <pubDate>Sun, 13 Dec 2026 18:00:08 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Dgs09YjeFoI</guid>
-            <source>Maths et Code</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -125,12 +117,12 @@
             <source>Ceemtic Analytics</source>
         </item>
         <item>
-            <title>SQL pour débutants : comprends ta première requête SELECT | Partie 1</title>
-            <link>https://www.youtube.com/watch?v=ApeM-42SN5E</link>
-            <description><![CDATA[Ton application a la mémoire d'un poisson rouge ? Découvre où sont stockées les données et comment SQL permet de les ...]]></description>
-            <pubDate>Fri, 30 Oct 2026 08:02:40 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=ApeM-42SN5E</guid>
-            <source>dev-yeo</source>
+            <title>Bibliothèques Python — Leçon 21: pandas : regroupement et fusion</title>
+            <link>https://www.youtube.com/watch?v=iL03lcBvWmI</link>
+            <description><![CDATA[Bibliothèques Python, leçon 21: pandas : regroupement et fusion. Dans cette leçon : • groupby() : des groupes et un total pour ...]]></description>
+            <pubDate>Wed, 09 Dec 2026 23:19:17 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=iL03lcBvWmI</guid>
+            <source>BitByStep Français</source>
         </item>
         <item>
             <title>Guide complet pour apprendre SQL de A à Z | Formation Complète</title>
@@ -165,12 +157,12 @@
             <source>BitByStep Français</source>
         </item>
         <item>
-            <title>Pourquoi le métier de Data Scientist est-il de plus en plus recherché chez VINCI ?</title>
-            <link>https://www.youtube.com/watch?v=aR81ELiQ7iw</link>
-            <description><![CDATA[]]></description>
-            <pubDate>Thu, 12 Nov 2026 11:45:07 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=aR81ELiQ7iw</guid>
-            <source>Thotis</source>
+            <title>Comment Coder en Python Sans Rien Installer [utiliser Google Colab]</title>
+            <link>https://www.youtube.com/watch?v=7Hmx6FRMows</link>
+            <description><![CDATA[Comment débuter sur Google Colab et coder en Python sans rien installer sur son ordinateur ? Dans ce tutoriel complet pour ...]]></description>
+            <pubDate>Tue, 27 Oct 2026 16:15:31 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=7Hmx6FRMows</guid>
+            <source>Gab JPM</source>
         </item>
     </channel>
 </rss>
