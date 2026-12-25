@@ -5,7 +5,7 @@
         <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         <description>Les dernières actualités sur la tech, l'IA, la data et l'innovation, sélectionnées et analysées par intelligence artificielle. Mises à jour quotidiennes.</description>
         <language>fr-FR</language>
-        <lastBuildDate>Thu, 24 Dec 2026 15:32:29 -0000</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 15:33:37 -0000</lastBuildDate>
         <atom:link href="https://www.yanndanneelscoignard.fr/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
             <url>https://www.yanndanneelscoignard.fr/og-image.svg</url>
@@ -13,20 +13,20 @@
             <link>https://www.yanndanneelscoignard.fr/actualites-tech.html</link>
         </image>
         <item>
-            <title>Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé</title>
-            <link>https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/</link>
-            <description><![CDATA[Alors que de plus en plus d’internautes utilisent des outils comme ChatGPT pour des questions de santé, l’Assurance maladie prépare son propre assistant IA gratuit, dont le lancement est envisagé au p...]]></description>
-            <pubDate>Wed, 23 Dec 2026 15:04:37 -0000</pubDate>
-            <guid isPermaLink="true">https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/</guid>
-            <source>Siècle Digital</source>
+            <title>C&amp;#39;est quoi le Deep Learning ? Différence avec le Machine Learning | Deep Learning #2</title>
+            <link>https://www.youtube.com/watch?v=vKjUtahMbh0</link>
+            <description><![CDATA[C'est quoi le deep learning, et quelle est la différence avec le machine learning ? Dans cette vidéo, je vous explique simplement ...]]></description>
+            <pubDate>Wed, 23 Dec 2026 11:30:02 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=vKjUtahMbh0</guid>
+            <source>liafacile</source>
         </item>
         <item>
-            <title>La révolution de l&amp;#39;IA. Machine et Deep Learning</title>
-            <link>https://www.youtube.com/watch?v=pnC7CRD4WyY</link>
-            <description><![CDATA[Dans cette vidéo, il est expliqué comment le machine learning a transformé le développement de l'intelligence artificielle, ...]]></description>
-            <pubDate>Thu, 19 Nov 2026 09:19:03 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=pnC7CRD4WyY</guid>
-            <source>tpdemain - La chaine</source>
+            <title>OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche sélectionnés</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/</link>
+            <description><![CDATA[OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche sélectionnésOpenAI a ...]]></description>
+            <pubDate>Thu, 24 Dec 2026 13:14:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/</guid>
+            <source>Developpez.com</source>
         </item>
         <item>
             <title>Power BI &amp;amp; Power Query : Nettoyer et Transformer des Données de A à Z | Tutoriel Complet en Français</title>
@@ -37,12 +37,28 @@
             <source>Entrepreneur 3.0</source>
         </item>
         <item>
-            <title>Alors que Claude surclasse désormais ChatGPT, la fronde contre Anthropic prend de l'ampleur</title>
-            <link>https://www.futura-sciences.com/tech/actualites/anthropic-alors-claude-surclasse-desormais-chatgpt-fronde-anthropic-prend-ampleur-140464/</link>
-            <description><![CDATA[Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic promet des progrès importants en matière de performances et de fiabilité. Mais ces nouveautés arrivent au moment où la firme fait face à une contestation ...]]></description>
-            <pubDate>Wed, 23 Dec 2026 15:01:01 -0000</pubDate>
-            <guid isPermaLink="true">https://www.futura-sciences.com/tech/actualites/anthropic-alors-claude-surclasse-desormais-chatgpt-fronde-anthropic-prend-ampleur-140464/</guid>
-            <source>Futura</source>
+            <title>Power BI Desktop : Comment publier un rapport sur Power BI Service – Power BI #20</title>
+            <link>https://www.youtube.com/watch?v=ue239lwcf7s</link>
+            <description><![CDATA[Bonjour à toutes et à tous, J'espère que vous vous portez très bien. **Vous souhaitez publier et partager vos rapports Power BI ...]]></description>
+            <pubDate>Fri, 06 Nov 2026 18:00:25 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=ue239lwcf7s</guid>
+            <source>Martinien Adda</source>
+        </item>
+        <item>
+            <title>Anthropic critiqué après avoir annoncé que son prochain modèle Claude Opus bloquera les travaux liés au pré-entraînement des LLM, y compris données, tokeniseurs, architectures et mise à l'échelle</title>
+            <link>https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/</link>
+            <description><![CDATA[Anthropic critiqué après avoir annoncé que son prochain modèle Claude Opus bloquera les travaux liés au pré-entraînement des LLM, y compris données, tokeniseurs, architectures et mise à l'échelleAnthr...]]></description>
+            <pubDate>Thu, 24 Dec 2026 13:07:00 -0000</pubDate>
+            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/</guid>
+            <source>Developpez.com</source>
+        </item>
+        <item>
+            <title>Payer son IA à l’année ? En 2026, les abonnés de ChatGPT, Claude et Gemini l’ont regretté</title>
+            <link>https://www.frandroid.com/marques/3377415_payer-son-ia-a-lannee-en-2026-les-abonnes-de-chatgpt-claude-et-gemini-lont-regrette</link>
+            <description><![CDATA[Ce mercredi 23 décembre, Adam Holter, un testeur de modèles d'IA suivi sur X, a conseillé de ne jamais s'abonner à un service d'IA à l'année. En 2026, Anthropic, OpenAI et Google ont tous trois dominé...]]></description>
+            <pubDate>Thu, 24 Dec 2026 14:52:10 -0000</pubDate>
+            <guid isPermaLink="true">https://www.frandroid.com/marques/3377415_payer-son-ia-a-lannee-en-2026-les-abonnes-de-chatgpt-claude-et-gemini-lont-regrette</guid>
+            <source>Frandroid</source>
         </item>
         <item>
             <title>Machine Learning avec Python : préparer ses données (features, target et train_test_split), débutant</title>
@@ -69,60 +85,12 @@
             <source>Parlons Cyber</source>
         </item>
         <item>
-            <title>Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers</title>
-            <link>https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/</link>
-            <description><![CDATA[Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers Ledit phénomène est désormais doc...]]></description>
-            <pubDate>Wed, 23 Dec 2026 10:27:00 -0000</pubDate>
-            <guid isPermaLink="true">https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/</guid>
-            <source>Developpez.com</source>
-        </item>
-        <item>
-            <title>Analyser vos données avec Power BI : du fichier au rapport interactif · Leçon d&amp;#39;essai</title>
-            <link>https://www.youtube.com/watch?v=2r4C50BczCE</link>
-            <description><![CDATA[https://www.yuzutrace.com/fr/power-bi-course Vous recevez des fichiers chaque mois et refaites le rapport à la main ? Le cours ...]]></description>
-            <pubDate>Tue, 08 Dec 2026 04:53:24 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=2r4C50BczCE</guid>
-            <source>YuzuTrace</source>
-        </item>
-        <item>
-            <title>Power BI : le schéma en étoile, les relations et la table de dates | Formation Power BI</title>
-            <link>https://www.youtube.com/watch?v=xiaqfhKIEsg</link>
-            <description><![CDATA[Tables de faits et de dimensions, schéma en étoile, relations, cardinalité, sens du filtrage, table de dates, colonnes masquées et ...]]></description>
-            <pubDate>Thu, 26 Nov 2026 22:00:11 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=xiaqfhKIEsg</guid>
-            <source>Maths Maroc Pro</source>
-        </item>
-        <item>
-            <title>NumPy : les tableaux (array, zeros, arange, linspace) | Science des données 3.01</title>
-            <link>https://www.youtube.com/watch?v=Utu6XysVY7s</link>
-            <description><![CDATA[NumPy : les tableaux — Module 3 (Bibliothèques de science des données), vidéo 3.01 du cours complet de programmation et de ...]]></description>
-            <pubDate>Thu, 10 Dec 2026 18:00:10 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Utu6XysVY7s</guid>
-            <source>Maths et Code</source>
-        </item>
-        <item>
-            <title>NumPy : indexation, masques et broadcasting | Science des données 3.02</title>
-            <link>https://www.youtube.com/watch?v=x5R930_6KTQ</link>
-            <description><![CDATA[NumPy : indexation — Module 3 (Bibliothèques de science des données), vidéo 3.02 du cours complet de programmation et de ...]]></description>
-            <pubDate>Fri, 11 Dec 2026 18:00:33 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=x5R930_6KTQ</guid>
-            <source>Maths et Code</source>
-        </item>
-        <item>
-            <title>Pandas : Series et DataFrame (read_csv, head, describe) | Science des données 3.04</title>
-            <link>https://www.youtube.com/watch?v=Dgs09YjeFoI</link>
-            <description><![CDATA[Pandas : Series et DataFrame — Module 3 (Bibliothèques de science des données), vidéo 3.04 du cours complet de ...]]></description>
-            <pubDate>Sun, 13 Dec 2026 18:00:08 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Dgs09YjeFoI</guid>
-            <source>Maths et Code</source>
-        </item>
-        <item>
-            <title>Pandas : sélectionner et filtrer (loc, iloc, sort_values) | Science des données 3.05</title>
-            <link>https://www.youtube.com/watch?v=Hh3bn25FB5M</link>
-            <description><![CDATA[Pandas : sélection et filtrage — Module 3 (Bibliothèques de science des données), vidéo 3.05 du cours complet de ...]]></description>
-            <pubDate>Mon, 14 Dec 2026 18:00:31 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=Hh3bn25FB5M</guid>
-            <source>Maths et Code</source>
+            <title>ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité</title>
+            <link>https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm</link>
+            <description><![CDATA[En 20 minutes, un étudiant de Stanford a reconstitué 90 % de documents déchiquetés de l'affaire Epstein grâce à GPT 6.3 Astra d'OpenAI. Si la détection de codes PIN par vidéo reste contestée par The V...]]></description>
+            <pubDate>Thu, 24 Dec 2026 06:50:41 -0000</pubDate>
+            <guid isPermaLink="true">https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm</guid>
+            <source>ZDNet France</source>
         </item>
         <item>
             <title>Les bases de SQL — Leçon 1: Votre première requête SQL</title>
@@ -133,20 +101,20 @@
             <source>BitByStep Français</source>
         </item>
         <item>
+            <title>Data analyst ou data science : quelle formation choisir ?</title>
+            <link>https://www.youtube.com/watch?v=j8lH2zTYkwg</link>
+            <description><![CDATA[Data analyst ou data science : quelle formation choisir ? Bases solides en maths ? Vise la data science, pour prédire le futur.]]></description>
+            <pubDate>Mon, 21 Dec 2026 09:57:50 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=j8lH2zTYkwg</guid>
+            <source>Data & IA Facile</source>
+        </item>
+        <item>
             <title>Tout le plaisir d’une bière avec l’alcool en moins : l’intelligence artificielle a trouvé la recette</title>
             <link>https://www.futura-sciences.com/sante/actualites/alcoolisme-tout-plaisir-biere-alcool-moins-intelligence-artificielle-trouve-recette-139948/</link>
             <description><![CDATA[Pourquoi le vin, la bière et les boissons sans alcool procurent-ils moins de satisfaction que leurs équivalents alcoolisés ? C’est pour répondre à cette question que des chercheurs ont couplé analyses...]]></description>
             <pubDate>Wed, 23 Dec 2026 14:01:15 -0000</pubDate>
             <guid isPermaLink="true">https://www.futura-sciences.com/sante/actualites/alcoolisme-tout-plaisir-biere-alcool-moins-intelligence-artificielle-trouve-recette-139948/</guid>
             <source>Futura</source>
-        </item>
-        <item>
-            <title>COURS 1 : LES BASES DE SQLITE 3</title>
-            <link>https://www.youtube.com/watch?v=sOQjzP7u6sM</link>
-            <description><![CDATA[SQLite3 est un système de gestion de bases de données intégré à Python grâce au module sqlite3. Il permet de stocker et de ...]]></description>
-            <pubDate>Sun, 01 Nov 2026 11:21:05 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=sOQjzP7u6sM</guid>
-            <source>python Lite Fr</source>
         </item>
         <item>
             <title>CALCULATE Power BI : LA fonction INDISPENSABLE pour vos tableaux de bord ! 🔥</title>
@@ -157,20 +125,52 @@
             <source>Morpheus Formation | Excel, Power BI, Data</source>
         </item>
         <item>
-            <title>Exercice DAX corrigé : vos premières mesures Power BI | Formation Power BI</title>
-            <link>https://www.youtube.com/watch?v=D0uhi8CZjT4</link>
-            <description><![CDATA[Créer les mesures Total Montant, Nb Commandes, Nb Fournisseurs et Panier moyen, les formater, observer le contexte de filtre ...]]></description>
-            <pubDate>Fri, 27 Nov 2026 16:00:15 -0000</pubDate>
-            <guid isPermaLink="true">https://www.youtube.com/watch?v=D0uhi8CZjT4</guid>
-            <source>Maths Maroc Pro</source>
-        </item>
-        <item>
             <title>MATPLOTLIB  avec Python | Apprenez à créer des graphiques professionnels pour l&amp;#39;analyse de données</title>
             <link>https://www.youtube.com/watch?v=JnQmSzfF49U</link>
             <description><![CDATA[FORMATION PYTHON POUR L'ANALYSE DE DONNÉES | MATPLOTLIB Dans cette vidéo, découvrez Matplotlib, une ...]]></description>
             <pubDate>Sat, 28 Nov 2026 20:20:25 -0000</pubDate>
             <guid isPermaLink="true">https://www.youtube.com/watch?v=JnQmSzfF49U</guid>
             <source>Ceemtic Analytics</source>
+        </item>
+        <item>
+            <title>Bibliothèques Python — Leçon 21: pandas : regroupement et fusion</title>
+            <link>https://www.youtube.com/watch?v=iL03lcBvWmI</link>
+            <description><![CDATA[Bibliothèques Python, leçon 21: pandas : regroupement et fusion. Dans cette leçon : • groupby() : des groupes et un total pour ...]]></description>
+            <pubDate>Wed, 09 Dec 2026 23:19:17 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=iL03lcBvWmI</guid>
+            <source>BitByStep Français</source>
+        </item>
+        <item>
+            <title>Guide complet pour apprendre SQL de A à Z | Formation Complète</title>
+            <link>https://www.youtube.com/watch?v=ReY_m8MUks0</link>
+            <description><![CDATA[Mes ressources DATA : https://linktr.ee/ledecodeur ​ Maîtrise SQL de A à Z : https://store.ledecodeur.fr/programme-sql ...]]></description>
+            <pubDate>Sun, 01 Nov 2026 17:00:27 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=ReY_m8MUks0</guid>
+            <source>Le Decodeur</source>
+        </item>
+        <item>
+            <title>Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾</title>
+            <link>https://www.youtube.com/watch?v=F7X0rCwCOiA</link>
+            <description><![CDATA[Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !]]></description>
+            <pubDate>Tue, 03 Nov 2026 08:51:34 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=F7X0rCwCOiA</guid>
+            <source>informatique, technologie, autocad ...</source>
+        </item>
+        <item>
+            <title>Des cyberattaques à base d'IA sont à l'origine de la panne massive subie par Allstate. Elles font suite à la suppression de centaines de postes dont ceux de membres de ses équipes de support IT</title>
+            <link>https://securite.developpez.com/actu/390493/Des-cyberattaques-a-base-d-IA-sont-a-l-origine-de-la-panne-massive-subie-par-Allstate-Elles-font-suite-a-la-suppression-de-centaines-de-postes-dont-ceux-de-membres-de-ses-equipes-de-support-IT/</link>
+            <description><![CDATA[Des cyberattaques à base d'IA sont à l'origine de la panne massive subie par Allstate. Elles font suite à la suppression de centaines de postes dont ceux de membres de ses équipes de support ITLes sup...]]></description>
+            <pubDate>Thu, 24 Dec 2026 12:28:00 -0000</pubDate>
+            <guid isPermaLink="true">https://securite.developpez.com/actu/390493/Des-cyberattaques-a-base-d-IA-sont-a-l-origine-de-la-panne-massive-subie-par-Allstate-Elles-font-suite-a-la-suppression-de-centaines-de-postes-dont-ceux-de-membres-de-ses-equipes-de-support-IT/</guid>
+            <source>Developpez.com</source>
+        </item>
+        <item>
+            <title>MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données !</title>
+            <link>https://www.youtube.com/watch?v=pfDnucTFHPE</link>
+            <description><![CDATA[MATPLOTLIB PYTHON : 12 graphiques essentiels pour visualiser et analyser vos données ! Quels graphiques choisir pour ...]]></description>
+            <pubDate>Sun, 01 Nov 2026 16:30:28 -0000</pubDate>
+            <guid isPermaLink="true">https://www.youtube.com/watch?v=pfDnucTFHPE</guid>
+            <source>Statistical Models for Social Sciences</source>
         </item>
     </channel>
 </rss>
