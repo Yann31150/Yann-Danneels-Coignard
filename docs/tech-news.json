@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2027-01-01T16:28:43.190916",
+  "lastUpdate": "2027-01-02T15:11:45.391467",
   "articles": [
     {
       "title": "C&#39;est quoi le Deep Learning ? Différence avec le Machine Learning | Deep Learning #2",
@@ -38,16 +38,16 @@
       "thumbnail": "https://i.ytimg.com/vi/eGlpnxTg5jk/hqdefault.jpg"
     },
     {
-      "title": "Comment Avoir une IA NON CENSURÉE qui ne Refuse RIEN (Guide Ultime)",
-      "description": "Découvrez le ChatLLM d'Abacus AI pour accéder à des modèles depuis une seule plateforme : https://chatllm.abacus.ai/par Et si ...",
-      "url": "https://www.youtube.com/watch?v=Jq7TQDLDfIM",
-      "source": "Parlons Cyber",
-      "publishedAt": "2026-12-19T17:00:01Z",
+      "title": "Analyser vos données avec Power BI : du fichier au rapport interactif · Leçon d&#39;essai",
+      "description": "https://www.yuzutrace.com/fr/power-bi-course Vous recevez des fichiers chaque mois et refaites le rapport à la main ? Le cours ...",
+      "url": "https://www.youtube.com/watch?v=2r4C50BczCE",
+      "source": "YuzuTrace",
+      "publishedAt": "2026-12-08T04:53:24Z",
       "category": "ai",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "Jq7TQDLDfIM",
-      "thumbnail": "https://i.ytimg.com/vi/Jq7TQDLDfIM/hqdefault.jpg"
+      "videoId": "2r4C50BczCE",
+      "thumbnail": "https://i.ytimg.com/vi/2r4C50BczCE/hqdefault.jpg"
     },
     {
       "title": "8 bibliothèques Python EXPLIQUÉES en 30 secondes !",
@@ -86,16 +86,16 @@
       "thumbnail": "https://i.ytimg.com/vi/koCaw3-bsDs/hqdefault.jpg"
     },
     {
-      "title": "La société française Mistral AI confirme une intrusion dans les environnements de test cloud de Vibe, son assistant IA de programmation et de bureautique, exposant le code client et les données de session",
-      "description": "La société française Mistral AI confirme une intrusion dans les environnements de test cloud de Vibe, son assistant IA de programmation et de bureautique, exposant le code client et les données de ses...",
-      "url": "https://securite.developpez.com/actu/390694/La-societe-francaise-Mistral-AI-confirme-une-intrusion-dans-les-environnements-de-test-cloud-de-Vibe-son-assistant-IA-de-programmation-et-de-bureautique-exposant-le-code-client-et-les-donnees-de-session/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-31T09:49:00Z",
+      "title": "&quot;Non, l&#39;IA ne va pas seulement nous tuer. Ce sera bien pire&quot; (Scientifiques de l&#39;IA)",
+      "description": "Voici à quoi ressemble le futur de l'IA d'après les plus grands chercheurs du domaine. Tu verras ce que l'intelligence artificielle ...",
+      "url": "https://www.youtube.com/watch?v=EE279ZIn6wU",
+      "source": "Alexis Entreprend",
+      "publishedAt": "2027-01-01T18:00:26Z",
       "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "EE279ZIn6wU",
+      "thumbnail": "https://i.ytimg.com/vi/EE279ZIn6wU/hqdefault.jpg"
     },
     {
       "title": "Data scientist : c&#39;est quoi, concrètement ?",
@@ -110,16 +110,16 @@
       "thumbnail": "https://i.ytimg.com/vi/Tt9evTUerTs/hqdefault.jpg"
     },
     {
-      "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
-      "description": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12BMarl...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-31T14:04:00Z",
+      "title": "JàngCode arrive bientôt : apprenez Python, la data et l&#39;IA en français 🚀",
+      "description": "Envie d'apprendre à coder ? JàngCode arrive bientôt ! Des cours en français, pas à pas et à votre rythme, même si vous débutez.",
+      "url": "https://www.youtube.com/watch?v=HWtST74-_S8",
+      "source": "Les Gens de la Data",
+      "publishedAt": "2026-12-23T13:50:25Z",
       "category": "ai",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
+      "hasVideo": true,
+      "isYouTube": true,
+      "videoId": "HWtST74-_S8",
+      "thumbnail": "https://i.ytimg.com/vi/HWtST74-_S8/hqdefault.jpg"
     },
     {
       "title": "Formation Power BI : transformez vos données en tableaux de bord",
@@ -182,18 +182,6 @@
       "thumbnail": "https://i.ytimg.com/vi/xBBe42pkYEI/hqdefault.jpg"
     },
     {
-      "title": "Exercice DAX corrigé : vos premières mesures Power BI | Formation Power BI",
-      "description": "Créer les mesures Total Montant, Nb Commandes, Nb Fournisseurs et Panier moyen, les formater, observer le contexte de filtre ...",
-      "url": "https://www.youtube.com/watch?v=D0uhi8CZjT4",
-      "source": "Maths Maroc Pro",
-      "publishedAt": "2026-11-27T16:00:15Z",
-      "category": "data",
-      "hasVideo": true,
-      "isYouTube": true,
-      "videoId": "D0uhi8CZjT4",
-      "thumbnail": "https://i.ytimg.com/vi/D0uhi8CZjT4/hqdefault.jpg"
-    },
-    {
       "title": "MATPLOTLIB  avec Python | Apprenez à créer des graphiques professionnels pour l&#39;analyse de données",
       "description": "FORMATION PYTHON POUR L'ANALYSE DE DONNÉES | MATPLOTLIB Dans cette vidéo, découvrez Matplotlib, une ...",
       "url": "https://www.youtube.com/watch?v=JnQmSzfF49U",
@@ -218,16 +206,16 @@
       "thumbnail": "https://i.ytimg.com/vi/iL03lcBvWmI/hqdefault.jpg"
     },
     {
-      "title": "Comprendre les Bases de Données Relationnelles (SGBD, SQL, Clés) 💾",
-      "description": "Aujourd'hui, on s'attaque au cœur invisible de notre monde numérique : les Systèmes de Gestion de Bases de Données (SGBD) !",
-      "url": "https://www.youtube.com/watch?v=F7X0rCwCOiA",
-      "source": "informatique, technologie, autocad ...",
-      "publishedAt": "2026-11-03T08:51:34Z",
+      "title": "Les bases de SQL — Leçon 10: Fonctions de texte",
+      "description": "Les bases de SQL, leçon 10: Fonctions de texte. Dans cette leçon : • Coller du texte : || • Coller avec NULL • UPPER et LOWER ...",
+      "url": "https://www.youtube.com/watch?v=53HV3Tx3fU4",
+      "source": "BitByStep Français",
+      "publishedAt": "2026-11-27T12:55:05Z",
       "category": "data",
       "hasVideo": true,
       "isYouTube": true,
-      "videoId": "F7X0rCwCOiA",
-      "thumbnail": "https://i.ytimg.com/vi/F7X0rCwCOiA/hqdefault.jpg"
+      "videoId": "53HV3Tx3fU4",
+      "thumbnail": "https://i.ytimg.com/vi/53HV3Tx3fU4/hqdefault.jpg"
     },
     {
       "title": "SQL en pratique — Leçon 1: Du tableur à la base : la normalisation",
@@ -240,66 +228,6 @@
       "isYouTube": true,
       "videoId": "BGKndi4r1fA",
       "thumbnail": "https://i.ytimg.com/vi/BGKndi4r1fA/hqdefault.jpg"
-    },
-    {
-      "title": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échappera au contrôle humain",
-      "description": "Mustafa Suleyman, PDG de Microsoft AI, a averti que lannée 2027 pourrait voir lémergence dagents autosuffisants (SSA) : des systèmes dintelligence artificielle capables de gérer des entreprises en...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-31T14:02:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Le déploiement d'outils d'IA sans repenser les flux de travail et les structures des effectifs s'avère insuffisant pour générer des gains de productivité significatifs, selon un rapport de McKinsey",
-      "description": "Un rapport de McKinsey affirme que les entreprises qui ne parviennent pas à repenser leurs processus de travail et la structure de leurs effectifs autour de l'intelligence artificielle (IA) risquent d...",
-      "url": "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/",
-      "source": "Developpez.com",
-      "publishedAt": "2026-12-31T14:00:00Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Cybersécurité : pendant que nous nous réunissons pour décider, l'intelligence artificielle attaque déjà",
-      "description": "L'IA accélère les cyberattaques. Pour garder la main, entreprises et collectivités doivent décider dès aujourd'hui qui pourra agir en pleine nuit, sans attendre la réunion d'une cellule de crise.",
-      "url": "https://www.journaldunet.com/cybersecurite/1561149-cybersecurite-pendant-que-nous-nous-reunissons-pour-decider-l-intelligence-artificielle-attaque-deja/",
-      "source": "JDN",
-      "publishedAt": "2026-12-30T15:56:58Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Cette intelligence artificielle transforme vos PowerPoint en vidéos avec un présentateur virtuel",
-      "description": "Vous avez passé des heures à développer un PowerPoint ? Pourquoi le limiter à une seule présentation ? Une fois converti en vidéo, il peut devenir un cours, un tutoriel YouTube ou un contenu pour les ...",
-      "url": "https://www.futura-sciences.com/tech/questions-reponses/intelligence-artificielle-cette-intelligence-artificielle-transforme-vos-powerpoint-videos-presentateur-virtuel-26914/",
-      "source": "Futura",
-      "publishedAt": "2026-12-31T11:00:04Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
-      "description": "Deux jours après l'appel de Satya Nadella à mieux contrôler les agents IA, le patron de Microsoft AI livre quinze prédictions pour 2027. Mustafa Suleyman maintient que la majorité des tâches de bureau...",
-      "url": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle",
-      "source": "Lemondeinformatique.fr",
-      "publishedAt": "2026-12-31T09:13:45Z",
-      "category": "tech",
-      "hasVideo": false,
-      "isYouTube": false,
-      "videoId": "",
-      "thumbnail": ""
     }
   ]
 }
